@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "26/11/2026",
+      "last_report": "30/11/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "O cobre apresenta primeiros indícios de estabilização após uma queda intensa : o Doji de 25/11 sugere dip-buying próximo a US$ 11.571/t e o RSI 22 segue em sobrevenda. Entretanto, o death cross 55/100 DMA , a posição reduzida de fundos,..."
+      "note": "O cobre está tentando recuperar terreno, não confirmando uma reversão . O sentimento financeiro melhora e a oferta mineira permanece restrita, mas o prêmio de Xangai caiu 42,5% na semana e estoques voltam a crescer. A pergunta agora é se..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "26/11/2026",
-      "bias": "Bearish",
+      "last_report": "30/11/2026",
+      "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O rebound de 26/11 mostra que o zinco já encontra compradores em níveis deprimidos, mas ainda não mostra que a tendência virou. A estrutura permanece bearish, o preço continua abaixo de todas as médias e os fundos seguem reduzindo exposi..."
+      "note": "A recuperação ganhou suporte de oferta, mas ainda não virou tendência. A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica..."
     },
     {
       "id": "nickel",
@@ -44,10 +44,10 @@
       "english": "Nickel",
       "status": "available",
       "path": "./nickel/",
-      "last_report": "26/11/2026",
-      "bias": "Curto neutro / lateral a moderadamente altista; médio bearish; longo neutro (26/11); mensal bearish (25/11)",
-      "physical": "LME+SHFE 380.846 t em 26/11, +26,1% vs início de 2026; Classe 1 difere de Classe 2",
-      "note": "Research diário William Adams 26/11; mensal Andy Farida 25/11 preservado; preços e riscos por horizonte; sem cotação ou Cash–3M novos no PDF do dia."
+      "last_report": "30/11/2026",
+      "bias": "Curto neutro/lateral a mais firme; médio bearish; longo neutro (30/11); mensal bearish (25/11)",
+      "physical": "LME+SHFE 377.380 t em 30/11, -3.466 t vs 26/11 e +25,0% vs início 2026; Classe 1 difere de Classe 2",
+      "note": "Research diário William Adams 30/11, histórico 26/11 e mensal 25/11. Quotas, cortes, participação estatal e investigação não são impactos quantificados. Sem preço exato, spread ou COT novo."
     },
     {
       "id": "tungsten",

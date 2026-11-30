@@ -1,9 +1,10 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#2c918b" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#2c918b" name="theme-color"/>
 <title>Auricchio | Observatório do Zinco — LME</title>
 <style>
   :root{
@@ -274,409 +275,269 @@
   @media(max-width:560px){
     .flow.zinc-flow,.timeline.zinc-timeline{grid-template-columns:1fr}
   }
+
+.timeline.zinc-timeline{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.compare-row{grid-template-columns:minmax(68px,auto) minmax(0,1fr) minmax(72px,auto)}.compare-row b{text-align:right}.section-head>div,.grid>*,.flow>*,.metricbox{min-width:0}section[id]{scroll-margin-top:95px}@media(max-width:560px){.timeline.zinc-timeline,.evidence-grid,.two-paths,.demand-map{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.guided-menu{max-width:calc(100vw - 44px)}.compare-row{font-size:12px}.nav-shell{min-width:0}}
 </style>
 </head>
 <body>
-
 <header class="topbar">
-  <div class="wrap">
-    <a class="brand-lockup" href="#comece" aria-label="Auricchio Market Intelligence">
-      <span class="brand-accent" aria-hidden="true"></span>
-      <span class="brand-copy">
-        <span class="brand-name">AURICCHIO</span>
-        <span class="brand-sub">Market Intelligence · Zinco</span>
-      </span>
-    </a>
-
-    <div class="nav-shell">
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
-      <nav class="main-nav" id="mainNav">
-        <a class="primary-nav" href="#guia">Visão geral</a>
-        <a href="#macro">Macro</a>
-        <a href="#niveis">Técnico</a>
-        <a href="#fisico">Físico</a>
-        <a href="#oferta">Oferta</a>
-        <a href="#demanda">Demanda</a>
-        <details class="more-menu">
-          <summary>Mais</summary>
-          <div class="more-dropdown">
-            <a href="#panorama">Panorama</a>
-            <a href="#forcas">Forças</a>
-            <a href="#posicionamento">Fundos</a>
-            <a href="#timeline">Linha do tempo</a>
-            <a href="#glossario">Glossário</a>
-            <a href="#fontes">Fontes e limites</a>
-          </div>
-        </details>
-      </nav>
-    </div>
-  </div>
+<div class="wrap">
+<a aria-label="Auricchio Market Intelligence" class="brand-lockup" href="#comece">
+<span aria-hidden="true" class="brand-accent"></span>
+<span class="brand-copy">
+<span class="brand-name">AURICCHIO</span>
+<span class="brand-sub">Market Intelligence · Zinco</span>
+</span>
+</a>
+<div class="nav-shell">
+<button aria-controls="mainNav" aria-expanded="false" class="menu-toggle" type="button">Menu</button>
+<nav class="main-nav" id="mainNav">
+<a class="primary-nav" href="#guia">Visão geral</a>
+<a href="#macro">Macro</a>
+<a href="#niveis">Técnico</a>
+<a href="#fisico">Físico</a>
+<a href="#oferta">Oferta</a>
+<a href="#demanda">Demanda</a>
+<details class="more-menu">
+<summary>Mais</summary>
+<div class="more-dropdown">
+<a href="#panorama">Panorama</a>
+<a href="#forcas">Forças</a>
+<a href="#posicionamento">Fundos</a>
+<a href="#timeline">Linha do tempo</a>
+<a href="#glossario">Glossário</a>
+<a href="#fontes">Fontes e limites</a>
+</div>
+</details>
+</nav>
+</div>
+</div>
 </header>
-
 <div class="hero">
-  <div class="wrap">
-    <div class="brand-rule"></div>
-    <div class="eyebrow">AURICCHIO · MARKET INTELLIGENCE · LME · 26 NOVEMBRO 2026</div>
-    <h1>O rebound apareceu — mas o mercado já encontrou um piso?</h1>
-    <div class="lede">
-      O zinco abriu em <b>US$ 3.444/t</b> e reagiu para perto de <b>US$ 3.470/t</b>, mostrando interesse comprador depois do sell-off.
-      Ainda assim, <b>a estrutura continua bearish</b>: preço abaixo de todas as principais médias, lower highs desde setembro e nenhuma base confirmada.
-      O físico segue oferecendo suporte, mas <b>o backwardation estreitou para US$ 126,50/t</b> e os fundos continuaram liquidando longs.
-    </div>
-    <div class="hero-actions">
-      <button class="primary" onclick="document.querySelector('#guia').scrollIntoView()">Entender em 5 minutos</button>
-      <button onclick="document.querySelector('#panorama').scrollIntoView()">Ir direto aos dados</button>
-      <button onclick="exportResumo()">↓ Exportar resumo</button>
-    </div>
-  </div>
+<div class="wrap">
+<div class="brand-rule"></div>
+<div class="eyebrow">AURICCHIO · MARKET INTELLIGENCE · LME · 30 NOVEMBRO 2026</div>
+<h1>A parada de Budel pode transformar a recuperação do zinco em algo maior?</h1>
+<div class="lede">O zinco abriu em <b>US$ 3.565/t</b> e recuperou para cerca de <b>US$ 3.580/t</b>, testando a 200 DMA. A paralisação anunciada de Budel, TCs mais negativos e prêmios europeus firmes reforçam o suporte de oferta. <b>A estrutura de médio prazo ainda é bearish</b>, com demanda chinesa fraca e política monetária restritiva.</div>
+<div class="hero-actions">
+<button class="primary" onclick="document.querySelector('#guia').scrollIntoView()">Entender em 5 minutos</button>
+<button onclick="document.querySelector('#panorama').scrollIntoView()">Ir direto aos dados</button>
+<button onclick="exportResumo()">↓ Exportar resumo</button>
 </div>
-
+</div>
+</div>
 <div class="question">
-  <div class="question-card">
-    <div>
-      <h2>Pergunta simples</h2>
-      <p>O físico ainda consegue transformar essa reação em estabilização — ou o rebound continua sendo apenas corretivo?</p>
-    </div>
-    <div class="tag">RELATÓRIO-BASE · 26/11/2026 · DIÁRIO</div>
-  </div>
+<div class="question-card">
+<div>
+<h2>Pergunta simples</h2>
+<p>Por que o preço sobe enquanto o backwardation diminui? O mercado pode estar reavaliando a oferta futura, não apenas a entrega imediata.</p>
 </div>
-
+<div class="tag">RELATÓRIO-BASE · 30/11/2026 · DIÁRIO</div>
+</div>
+</div>
 <main>
 <section style="margin-top:8px">
-  <div class="industrial-band">
-    <b>Inteligência de mercado aplicada à cadeia de metais não ferrosos</b>
-    <p>Leitura dos drivers de preço, concentrado, fundições, estoques, exportações e demanda do zinco para apoiar acompanhamento de mercado e tomada de decisão.</p>
-  </div>
+<div class="industrial-band">
+<b>Inteligência de mercado aplicada à cadeia de metais não ferrosos</b>
+<p>Leitura dos drivers de preço, concentrado, fundições, estoques, exportações e demanda do zinco para apoiar acompanhamento de mercado e tomada de decisão.</p>
+</div>
 </section>
-
 <section id="comece">
-  <div class="starter">
-    <div class="starter-grid">
-      <div>
-        <div class="eyebrow">Antes de analisar os gráficos</div>
-        <h3>O preço reagiu, mas ainda precisa provar que a venda perdeu força</h3>
-        <p>O rebound de 26/11 melhora o curto prazo marginalmente, porém a Fastmarkets ainda exige recuperação sustentada acima da 200 DMA para falar em estabilização mais firme. Até lá, oversold rebound e tendência bearish podem coexistir.</p>
-      </div>
-      <div class="four-blocks">
-        <div class="block"><div class="num">1</div><b>Técnico</b><span>Suportes, resistências, triângulo descendente, momentum e tendência.</span></div>
-        <div class="block"><div class="num">2</div><b>Macro</b><span>Fraqueza do cobre e sentimento entre metais podem contaminar o zinco.</span></div>
-        <div class="block"><div class="num">3</div><b>Físico</b><span>Estoques LME/SHFE, Cash–3M e disponibilidade imediata.</span></div>
-        <div class="block"><div class="num">4</div><b>Oferta & demanda</b><span>Concentrado, smelters, exportações chinesas e consumo refinado.</span></div>
-      </div>
-    </div>
-  </div>
+<div class="starter">
+<div class="starter-grid">
+<div>
+<div class="eyebrow">Antes de analisar os gráficos</div>
+<h3>Da escassez de concentrado à restrição de metal refinado</h3>
+<p>A parada anunciada de Budel torna concreto um risco que aparecia nos relatórios anteriores. O físico ganha um novo vetor de oferta, mas o preço ainda precisa recuperar referências técnicas para confirmar uma mudança de tendência.</p>
+</div>
+<div class="four-blocks">
+<div class="block"><div class="num">1</div><b>Técnico</b><span>Preço, médias móveis, RSI e recuperação do canal.</span></div>
+<div class="block"><div class="num">2</div><b>Macro</b><span>Fed, juros, dólar e emprego nos EUA.</span></div>
+<div class="block"><div class="num">3</div><b>Físico</b><span>Estoques, Cash–3M e prêmios regionais.</span></div>
+<div class="block"><div class="num">4</div><b>Oferta &amp; demanda</b><span>Concentrado, fundições, exportações chinesas e consumo.</span></div>
+</div>
+</div>
+</div>
 </section>
-
 <section id="guia">
-  <div class="section-head">
-    <div>
-      <h2>Entenda este relatório em 5 minutos</h2>
-      <p>Uma leitura guiada para quem não abriu o documento original.</p>
-    </div>
-  </div>
-  <div class="guided">
-    <div class="guided-menu">
-      <button class="active" data-step="0">1. O que aconteceu?</button>
-      <button data-step="1">2. Por que importa?</button>
-      <button data-step="2">3. O que segura?</button>
-      <button data-step="3">4. O que pode mudar?</button>
-      <button data-step="4">5. O que acompanhar?</button>
-    </div>
-    <div class="guided-panel" id="guidedPanel"></div>
-  </div>
+<div class="section-head">
+<div>
+<h2>Entenda este relatório em 5 minutos</h2>
+<p>Uma leitura guiada para quem não abriu o documento original.</p>
+</div>
+</div>
+<div class="guided">
+<div class="guided-menu">
+<button class="active" data-step="0">1. O que aconteceu?</button>
+<button data-step="1">2. Por que importa?</button>
+<button data-step="2">3. O que segura?</button>
+<button data-step="3">4. O que pode mudar?</button>
+<button data-step="4">5. O que acompanhar?</button>
+</div>
+<div class="guided-panel" id="guidedPanel"></div>
+</div>
 </section>
-
 <section>
-  <div class="section-head">
-    <div>
-      <h2>Se você lembrar de apenas 3 coisas</h2>
-      <p>Essa é a versão de memória do relatório.</p>
-    </div>
-  </div>
-  <div class="memory3">
-    <div class="memory"><strong>01</strong><b>Rebound, não reversão</b><p>O preço reagiu de US$ 3.430–3.470, mas segue abaixo de todas as médias e sem base confirmada.</p></div>
-    <div class="memory"><strong>02</strong><b>O físico perdeu um pouco de força</b><p>Backwardation caiu para US$ 126,50/t e a LME teve pequena entrada de 25 t após cinco sessões de retirada.</p></div>
-    <div class="memory"><strong>03</strong><b>Fundos continuam saindo</b><p>Net long caiu para 31.455 lots; long liquidation novamente superou o short-covering.</p></div>
-  </div>
+<div class="section-head">
+<div>
+<h2>Se você lembrar de apenas 3 coisas</h2>
+<p>Essa é a versão de memória do relatório.</p>
+</div>
+</div>
+<div class="memory3"><div class="memory"><strong>01</strong><b>Budel: restrição anunciada</b><p>315 mil t/ano de capacidade; perda efetiva depende da duração e utilização anterior.</p></div><div class="memory"><strong>02</strong><b>Preço testa a 200 DMA</b><p>US$ 3.576/t é a referência imediata. RSI sobe a 46, mas ainda abaixo de 50.</p></div><div class="memory"><strong>03</strong><b>Oferta, não demanda</b><p>Prêmio europeu sobe e Shanghai fica estável; o backwardation recua para US$ 112/t.</p></div></div>
 </section>
-
 <section id="evidencias">
-  <div class="section-head">
-    <div><h2>Como ler as afirmações do observatório</h2><p>Nem tudo tem o mesmo grau de certeza.</p></div>
-  </div>
-  <div class="evidence-grid">
-    <div class="evidence">
-      <div class="mini-labels" style="margin-top:0"><span class="label fact">Fato</span></div>
-      <h3>O relatório observou</h3>
-      <p>Ex.: abertura em US$ 3.444/t; baixa em US$ 3.430/t; 200 DMA em ~US$ 3.573/t; backwardation em US$ 126,50/t.</p>
-    </div>
-    <div class="evidence">
-      <div class="mini-labels" style="margin-top:0"><span class="label interp">Interpretação</span></div>
-      <h3>O que isso pode significar</h3>
-      <p>O rebound mostra que compradores reapareceram, mas só uma recuperação sustentada acima da 200 DMA daria evidência mais firme de estabilização.</p>
-    </div>
-    <div class="evidence">
-      <div class="mini-labels" style="margin-top:0"><span class="label hyp">Hipótese / risco</span></div>
-      <h3>O que ainda precisa acontecer</h3>
-      <p>Ex.: perda sustentada de US$ 3.380–3.400/t exporia US$ 3.350 e depois US$ 3.300/t; isso continua sendo cenário, não fato consumado.</p>
-    </div>
-  </div>
+<div class="section-head">
+<div><h2>Como ler as afirmações do observatório</h2><p>Nem tudo tem o mesmo grau de certeza.</p></div>
+</div>
+<div class="evidence-grid">
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label fact">Fato</span></div>
+<h3>O relatório observou</h3>
+<p>A Nyrstar anunciou parada a partir de 30/11; TC CIF China: −US$ 175/t (ponto médio, 27/11).</p>
+</div>
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label interp">Interpretação</span></div>
+<h3>O que isso pode significar</h3>
+<p>A alta com spread em queda é compatível com preocupação sobre oferta futura; não prova causalidade exclusiva.</p>
+</div>
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label hyp">Hipótese / risco</span></div>
+<h3>O que ainda precisa acontecer</h3>
+<p>A perda efetiva de metal de Budel e a capacidade chinesa de compensá-la ainda dependem de dados futuros.</p>
+</div>
+</div>
 </section>
-
 <section id="mensal">
-  <div class="section-head"><div><h2>Lente mensal — contexto estrutural de 25/11</h2><p>O relatório mensal permanece como camada de horizonte maior; o relatório-base atual é o diário de 26/11.</p></div></div>
-  <div class="grid cards4">
-    <div class="card"><small>Curto prazo mensal</small><div class="value bear">Bearish</div><p>A deterioração técnica de novembro continua compatível com a leitura diária atual.</p></div>
-    <div class="card"><small>Médio prazo mensal</small><div class="value bear">Bearish</div><p>A postura tática continua cautious-to-bearish enquanto a base não for reconstruída.</p></div>
-    <div class="card"><small>Longo prazo mensal</small><div class="value bull">Bullish</div><p>O painel mensal ainda preserva viés bullish de longo prazo.</p></div>
-    <div class="card"><small>Gatilho mensal</small><div class="value">~US$ 3.450</div><p>A perda desse nível foi destacada em 25/11 como risco de correção mais profunda.</p></div>
-  </div>
-  <div class="rating-note"><b>Separação de horizontes:</b> o diário de 26/11 atualiza preço, macro, fundos e físico. O monthly chart de 25/11 é mantido apenas como contexto estrutural de prazo maior.</div>
+<div class="section-head"><div><h2>Lente mensal — contexto estrutural de 25/11</h2><p>Relatório mensal de 25/11: camada estrutural distinta do diário de 30/11.</p></div></div>
+<div class="grid cards4">
+<div class="card"><small>Curto prazo mensal</small><div class="value bear">Bearish</div><p>A deterioração técnica de novembro continua compatível com a leitura diária atual.</p></div>
+<div class="card"><small>Médio prazo mensal</small><div class="value bear">Bearish</div><p>A postura tática continua cautious-to-bearish enquanto a base não for reconstruída.</p></div>
+<div class="card"><small>Longo prazo mensal</small><div class="value bull">Bullish</div><p>O painel mensal ainda preserva viés bullish de longo prazo.</p></div>
+<div class="card"><small>Gatilho mensal</small><div class="value">~US$ 3.450</div><p>A perda desse nível foi destacada em 25/11 como risco de correção mais profunda.</p></div>
+</div>
+<div class="rating-note"><b>Separação de horizontes:</b> o diário de 30/11 indica curto neutro, médio bearish e longo neutro; o mensal de 25/11 mantém curto e médio bearish, longo bullish. Referências mensais: US$ 3.236/t (20 MMA) e US$ 3.024,50/t (mínima anual).</div>
 </section>
-
 <section id="panorama">
-  <div class="section-head">
-    <div><h2>Panorama do mercado</h2><p>Selecione o horizonte para mudar a leitura.</p></div>
-    <div class="controls">
-      <button class="seg active" data-h="curto">Curto prazo</button>
-      <button class="seg" data-h="medio">Médio prazo</button>
-      <button class="seg" data-h="longo">Longo prazo</button>
-    </div>
-  </div>
-  <div class="grid cards4" id="horizonCards"></div>
-  <div class="rating-note">
-    <b>Nota de leitura:</b> o diário de 26/11 mantém o viés de curto prazo bearish. O rebound é compatível com condição oversold, mas a Fastmarkets exige recuperação sustentada acima da 200 DMA (~US$ 3.573/t) para falar em estabilização mais convincente.
-  </div>
+<div class="section-head">
+<div><h2>Panorama do mercado</h2><p>Selecione o horizonte para mudar a leitura.</p></div>
+<div class="controls">
+<button class="seg active" data-h="curto">Curto prazo</button>
+<button class="seg" data-h="medio">Médio prazo</button>
+<button class="seg" data-h="longo">Longo prazo</button>
+</div>
+</div>
+<div class="grid cards4" id="horizonCards"></div>
+<div class="rating-note"><b>Nota de leitura:</b> o painel diário muda o curto prazo de bearish para neutro. A estrutura de médio prazo permanece bearish. O viés mensal de longo prazo bullish é apresentado separadamente.</div>
 </section>
-
 <section id="forcas">
-  <div class="section-head">
-    <div><h2>O que está puxando o mercado?</h2><p>Clique em cada driver para entender fato, leitura e limitação.</p></div>
-  </div>
-  <div class="grid columns">
-    <div class="card">
-      <small>Pressiona o preço</small>
-      <div class="driver-list" id="bearDrivers"></div>
-    </div>
-    <div class="card">
-      <small>Dá suporte ao preço</small>
-      <div class="driver-list" id="bullDrivers"></div>
-    </div>
-  </div>
-
-  <div class="market-conflict" style="margin-top:14px">
-    <div class="card">
-      <small>Pressão visível</small>
-      <div class="value bear">Estrutura continua bearish</div>
-      <p>Preço abaixo de todas as médias, lower highs desde setembro e long liquidation mantêm rallies vulneráveis.</p>
-    </div>
-    <div class="versus">VERSUS</div>
-    <div class="card">
-      <small>Contrapeso</small>
-      <div class="value bull">Físico ainda dá suporte</div>
-      <p>Estoques permanecem relativamente baixos, backwardation segue elevada e concentrado continua apertado — mas o suporte físico perdeu intensidade recente.</p>
-    </div>
-  </div>
+<div class="section-head">
+<div><h2>O que está puxando o mercado?</h2><p>Clique em cada driver para entender fato, leitura e limitação.</p></div>
+</div>
+<div class="grid columns">
+<div class="card">
+<small>Pressiona o preço</small>
+<div class="driver-list" id="bearDrivers"></div>
+</div>
+<div class="card">
+<small>Dá suporte ao preço</small>
+<div class="driver-list" id="bullDrivers"></div>
+</div>
+</div>
+<div class="market-conflict" style="margin-top:14px">
+<div class="card">
+<small>Pressão visível</small>
+<div class="value bear">Canal rompido + demanda fraca</div>
+<p>Preço ainda abaixo do canal e das médias de 20, 50 e 100 dias. Fed restritivo e PMI chinês abaixo de 50 limitam a convicção.</p>
+</div>
+<div class="versus">VERSUS</div>
+<div class="card">
+<small>Contrapeso</small>
+<div class="value bull">Budel + concentrado apertado</div>
+<p>A parada anunciada, TCs mais negativos e prêmio europeu maior reforçam o risco de disponibilidade futura.</p>
+</div>
+</div>
 </section>
-
-<section id="macro">
-  <div class="section-head"><div><h2>Macro: inflação ainda dificulta uma recuperação convincente</h2><p>O relatório de 26/11 volta a colocar política monetária e dólar como pressão sobre metais.</p></div></div>
-  <div class="big-callout">
-    <h3>PCE não trouxe o alívio que o mercado precisava</h3>
-    <p>Headline e core PCE subiram 0,3% m/m em outubro, levando a inflação anual a 3,8% e 3,3%. O gasto real do consumidor ficou praticamente estável, combinação pouco favorável: inflação elevada sem melhora correspondente nos volumes de consumo.</p>
-    <div class="mini-labels"><span class="label fact">Fato</span><span class="label interp">Interpretação</span></div>
-  </div>
-  <div class="relation" style="margin-top:14px">
-    <div class="relation-card">
-      <h3>Canal monetário</h3>
-      <div class="relation-row"><div class="relation-box">Inflação segue alta</div><div class="relation-arrow">→</div><div class="relation-box">Fed mantém aperto</div></div>
-      <div class="relation-row" style="margin-top:8px"><div class="relation-box">Dólar ~103,8</div><div class="relation-arrow">→</div><div class="relation-box">Buying em metais fica limitado</div></div>
-      <div class="mini-labels"><span class="label interp">Interpretação</span></div>
-    </div>
-    <div class="relation-card">
-      <h3>O que poderia ajudar</h3>
-      <p style="margin:0;color:var(--muted);font-size:13px;line-height:1.6">Uma alta de 25 bp em dezembro já amplamente esperada poderia abrir espaço para relief rally se a orientação posterior do Fed vier menos hawkish que o temido. O relatório não trata isso como fato, apenas possibilidade.</p>
-      <div class="mini-labels"><span class="label hyp">Cenário</span></div>
-    </div>
-  </div>
-  <div class="note-box" style="margin-top:12px"><b>Cautela:</b> Thanksgiving reduz a participação dos EUA; movimentos de curto prazo em 26/11 podem ter menor representatividade.</div>
-</section>
-
+<section id="macro"><div class="section-head"><div><h2>Macro: emprego dos EUA é o próximo teste</h2><p>Expectativas monetárias seguem restritivas, segundo o relatório.</p></div></div><div class="big-callout" style="margin-top:14px"><h3>Fed: 99% de probabilidade precificada</h3><p>Em 30/11, o mercado atribuía cerca de 99% de probabilidade a uma alta de 25 pontos-base em dezembro. Trata-se de expectativa de mercado, não decisão confirmada.</p></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Cenário favorável</small><div class="value">Desaceleração moderada</div><p>Emprego e salários mais fracos podem aliviar expectativas de aperto futuro e ajudar metais.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div><div class="card"><small>Cenário desfavorável</small><div class="value">Dados extremos</div><p>Emprego forte pode pressionar juros e dólar; desaceleração acentuada pode levantar preocupações sobre demanda industrial.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div></div><div class="note-box" style="margin-top:12px">O relatório aponta a divulgação de emprego dos EUA na sexta-feira como principal catalisador da semana. Não informa novo valor do DXY.</div></section>
 <section id="niveis">
-  <div class="section-head">
-    <div><h2>Preço e níveis que mudam a narrativa</h2><p>O rebound só ganha credibilidade conforme recupera resistências progressivamente mais importantes.</p></div>
-    <div class="controls"><button class="seg active" data-s="base">Cenário-base</button><button class="seg" data-s="bear">Se enfraquecer</button><button class="seg" data-s="bull">Se recuperar</button></div>
-  </div>
-  <div class="level-wrap">
-    <div class="card">
-      <div class="level-ladder">
-        <div class="level-line"></div>
-        <div class="level"><b>US$ 3.730–3.750</b><span>Piso rompido do canal + cluster das médias de 50/100 dias. Recuperação abaixo disso segue corretiva.</span></div>
-        <div class="level"><b>US$ 3.665</b><span>20 DMA descendente — resistência técnica intermediária.</span></div>
-        <div class="level"><b>US$ 3.550–3.575</b><span>200 DMA (~US$ 3.573). Recuperação sustentada acima daqui seria evidência mais firme de estabilização.</span></div>
-        <div class="level"><b>US$ 3.485–3.500</b><span>Máxima do dia + resistência psicológica imediata.</span></div>
-        <div class="level critical"><b>US$ 3.430</b><span>Mínima do dia e primeiro suporte após o rebound.</span></div>
-        <div class="level"><b>US$ 3.380–3.400</b><span>Mínimas recentes + suporte psicológico.</span></div>
-        <div class="level"><b>US$ 3.350</b><span>Suporte inferior.</span></div>
-        <div class="level support"><b>US$ 3.300</b><span>Próximo suporte psicológico em caso de nova perna de baixa.</span></div>
-      </div>
-    </div>
-    <div class="card">
-      <small>Leitura do cenário</small>
-      <div class="value" id="scenarioTitle">Oversold rebound dentro de estrutura bearish</div>
-      <p id="scenarioText">A reação melhora o curto prazo, mas ainda não cria base. A 200 DMA é a primeira referência capaz de dar evidência mais firme de estabilização.</p>
-      <div class="mini-labels"><span class="label interp">Interpretação</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="fisico">
-  <div class="section-head"><div><h2>Mercado físico: ainda suporta, mas com menos intensidade</h2><p>O backwardation continua elevado, porém estreitou; a LME interrompeu a sequência de retiradas com uma pequena entrada.</p></div></div>
-
-  <div class="grid cards4">
-    <div class="card"><small>Cash–3M · 25/11</small><div class="value bull">US$ 126,50/t</div><p>Backwardation ainda forte, mas abaixo de US$ 157/t em 24/11 e US$ 167,50/t em 20/11.</p></div>
-    <div class="card"><small>LME stocks · 25/11</small><div class="value">143.450 t</div><p>+25 t no dia, após cinco sessões consecutivas de retirada.</p></div>
-    <div class="card"><small>Vs. 20/11</small><div class="value bull">−2.225 t</div><p>Apesar da pequena entrada diária, o estoque segue abaixo do nível de 20/11.</p></div>
-    <div class="card"><small>SHFE · 20/11</small><div class="value bull">111.276 t</div><p>Último dado: queda semanal de 8.890 t.</p></div>
-  </div>
-
-  <div class="physical-note"><b>Interpretação:</b> o físico ainda é um contrapeso bullish, mas o estreitamento do spread mostra que a urgência por metal prompt diminuiu em relação à semana anterior.</div>
-  <div class="note-box" style="margin-top:12px"><b>Limite:</b> a pequena entrada de 25 t não prova restocking; da mesma forma, estoques menores não significam automaticamente maior consumo final.</div>
-</section>
-
-<section id="oferta">
-  <div class="section-head"><div><h2>Oferta: restrições continuam, mas ainda não venceram a venda financeira</h2><p>O concentrado segue apertado e a China exporta menos, porém esses fatores continuam funcionando como contrapeso — não como gatilho de reversão.</p></div></div>
-
-  <div class="flow zinc-flow">
-    <div class="step"><b>Mineração</b><span>ILZSG: produção de mina ~4% menor em jan–set.</span></div>
-    <div class="step"><b>Concentrado</b><span>TC CIF China: −US$ 175 a −145/t.</span></div>
-    <div class="step"><b>Fundições</b><span>Margens seguem pressionadas.</span></div>
-    <div class="step"><b>China</b><span>Net exports de outubro ~21.875 t.</span></div>
-    <div class="step"><b>Físico</b><span>Backwardation ainda alta, mas estreitando.</span></div>
-    <div class="step"><b>Preço</b><span>Suporte físico ainda não supera a liquidação financeira.</span></div>
-  </div>
-
-  <div class="grid columns" style="margin-top:14px">
-    <div class="card"><small>Exportações China · outubro</small><div class="value">23.269 t</div><p>−66,96% m/m. Net exports caíram para ~21.875 t contra ~69.800 t em setembro.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div>
-    <div class="card"><small>TC CIF China · 13/11</small><div class="value bull">−US$ 175 a −145/t</div><p>Midpoint de −US$ 160/t, reforçando competição por concentrado e margens apertadas.</p><div class="mini-labels"><span class="label fact">Fato</span><span class="label interp">Interpretação</span></div></div>
-  </div>
-
-  <div class="note-box" style="margin-top:12px"><b>Limite:</b> TCs negativos não significam corte iminente de produção em todas as smelters; receitas de subprodutos, hedge e contratos alteram a exposição individual.</div>
-</section>
-
-<section id="demanda">
-  <div class="section-head"><div><h2>Demanda: inflação alta sem ganho de consumo não ajuda a tese</h2><p>O relatório de 26/11 não atualiza demanda física setorial de zinco, mas traz um sinal macro de consumo fraco nos EUA.</p></div></div>
-
-  <div class="grid columns">
-    <div class="card"><small>PCE headline</small><div class="value bear">3,8% a/a</div><p>Alta de 0,3% m/m em outubro.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div>
-    <div class="card"><small>Core PCE</small><div class="value bear">3,3% a/a</div><p>Também +0,3% m/m.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div>
-  </div>
-  <div class="big-callout" style="margin-top:14px">
-    <h3>Consumo real praticamente estável</h3>
-    <p>Isso significa que a inflação permaneceu elevada sem melhora correspondente no volume real de consumo. É um sinal macro desfavorável para metais, mas não deve ser tratado como medida direta do consumo físico de zinco.</p>
-    <div class="mini-labels"><span class="label fact">Fato</span><span class="label interp">Interpretação</span></div>
-  </div>
-</section>
-
+<div class="section-head">
+<div><h2>Preço e níveis que mudam a narrativa</h2><p>Zinco LME 3M, em US$/t. Abertura 3.565; reação a ~3.580 (intradiária).</p></div>
+<div class="controls"><button class="seg active" data-s="base">Cenário-base</button><button class="seg" data-s="bear">Se enfraquecer</button><button class="seg" data-s="bull">Se recuperar</button></div>
+</div>
+<div class="level-wrap">
+<div class="card">
+<div class="level-ladder"><div class="level-line"></div><div class="level"><b>US$ 3.700–3.740</b><span>Piso rompido do canal + 50/100 DMA. Recuperação dessa região desafia a estrutura bearish.</span></div><div class="level"><b>US$ 3.638–3.640</b><span>20 DMA descendente; superar a faixa de 3.620–3.640 reforça a reação.</span></div><div class="level"><b>US$ 3.590–3.620</b><span>Máxima do dia e pico da recuperação de sexta-feira.</span></div><div class="level"><b>US$ 3.576</b><span>200 DMA: fechamento sustentado acima fortalece estabilização.</span></div><div class="level critical"><b>US$ 3.545–3.575</b><span>Primeiro suporte: mínima do dia e região da 200 DMA.</span></div><div class="level"><b>US$ 3.500</b><span>Suporte psicológico.</span></div><div class="level"><b>US$ 3.390–3.430</b><span>Mínimas da semana anterior.</span></div><div class="level support"><b>US$ 3.350</b><span>Suporte inferior.</span></div></div>
+</div>
+<div class="card">
+<small>Leitura do cenário</small>
+<div class="value" id="scenarioTitle">Estabilização em teste</div>
+<p id="scenarioText">Manter a 200 DMA em US$ 3.576 e superar US$ 3.620–3.640 reforça a recuperação; o canal rompido ainda limita a tese de reversão.</p>
+<div class="mini-labels"><span class="label interp">Interpretação</span></div>
+</div>
+</div>
+<div class="grid columns" style="margin-top:14px"><div class="card"><small>RSI · 26 → 30/11</small><div class="value">36 → 46</div><p>Melhora do momentum; abaixo de 50 ainda não há controle bullish.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Estocásticos · 30/11</small><div class="value">45 / 31</div><p>Linha rápida acima da lenta, favorecendo reação corretiva.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div></section>
+<section id="fisico"><div class="section-head"><div><h2>Mercado físico: estoques caem, spread estreita</h2><p>Dados oficiais e estoques de 27/11; prêmios citados na edição de 30/11.</p></div></div><div class="grid cards4" style="margin-top:14px"><div class="card"><small>LME · 27/11</small><div class="value bull">143.050 t</div><p>−2.625 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>SHFE · 27/11</small><div class="value bull">105.543 t</div><p>−5.733 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>LME + SHFE</small><div class="value bull">248.593 t</div><p>−8.358 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Cash–3M · 27/11</small><div class="value">US$ 112/t</div><p>Cash: 3.677; 3M: 3.565. Backwardation permanece, mas estreita.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="mini-chart" style="margin-top:14px"><div class="metricbox"><h3>Estoques combinados (t)</h3><div class="compare"><div class="compare-row"><span>20/nov</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>256.951</b></div><div class="compare-row"><span>27/nov</span><div class="track"><div class="fill" style="width:96.75%"></div></div><b>248.593</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="metricbox"><h3>Backwardation (US$/t)</h3><div class="compare"><div class="compare-row"><span>20/nov</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>167,50</b></div><div class="compare-row"><span>25/nov</span><div class="track"><div class="fill" style="width:75.52%"></div></div><b>126,50</b></div><div class="compare-row"><span>27/nov</span><div class="track"><div class="fill" style="width:66.87%"></div></div><b>112,00</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="mini-chart" style="margin-top:14px"><div class="metricbox"><h3>Rotterdam duty-paid FCA (US$/t)</h3><div class="compare"><div class="compare-row"><span>Anterior 2</span><div class="track"><div class="fill" style="width:91.04%"></div></div><b>305</b></div><div class="compare-row"><span>Anterior 1</span><div class="track"><div class="fill" style="width:95.52%"></div></div><b>320</b></div><div class="compare-row"><span>Último</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>335</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="metricbox"><h3>Shanghai CIF (US$/t)</h3><div class="compare"><div class="compare-row"><span>Último</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>117,50</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Aperto regional, não aceleração do squeeze</h3><p>Rotterdam sobe a US$ 335/t e Shanghai permanece em US$ 117,50/t. A alta do preço com backwardation menor é compatível com preocupação sobre oferta futura, mais do que agravamento da entrega imediata. Prêmios têm bases comerciais distintas.</p></div><div class="note-box" style="margin-top:12px">Estoques de bolsa não são estoques globais; retiradas podem refletir exportações ou transferências. O relatório não fornece datas exatas das três avaliações de Rotterdam.</div></section>
+<section id="oferta"><div class="section-head"><div><h2>Oferta: Budel transforma risco em paralisação anunciada</h2><p>A cadeia de concentrado e refino ganha um evento concreto, mas a tonelagem perdida ainda é desconhecida.</p></div></div><div class="flow zinc-flow"><div class="step"><b>Mineração</b><span>Concentrado segue escasso.</span></div><div class="step"><b>Concentrado</b><span>TC médio −US$ 175/t.</span></div><div class="step"><b>Fundições</b><span>Custos e margens pressionados.</span></div><div class="step"><b>Budel</b><span>Parada anunciada a partir de 30/11.</span></div><div class="step"><b>Mercado</b><span>Prêmio europeu mais firme.</span></div><div class="step"><b>Preço</b><span>Suporte à recuperação, ainda corretiva.</span></div></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Nyrstar · Budel</small><div class="value">315 mil t/ano</div><p>Capacidade nominal; operação considerada economicamente inviável por energia cara e mercado desfavorável. Revisão estratégica em curso.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>TC CIF China · 27/11</small><div class="value bull">−US$ 195 a −155/t</div><p>Ponto médio −175, ante −160 em 13/11 (faixa −175 a −145).</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Capacidade não é perda efetiva</h3><p>A quantidade de produção não realizada dependerá da taxa de utilização anterior e da duração da parada. TCs negativos pressionam fundições que compram no spot; subprodutos, hedge e contratos podem alterar a economia individual.</p></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Exportações líquidas China</small><div class="value">21.875 t</div><p>Outubro, ante cerca de 69.800 t em setembro.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Possível compensação</small><div class="value">Ainda incerta</div><p>Preços mais altos em Londres podem incentivar novas exportações, mas os fluxos de outubro não determinam os atuais.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div></div></section>
+<section id="demanda"><div class="section-head"><div><h2>Demanda: recuperação é puxada pela oferta</h2><p>Os indicadores chineses ainda não confirmam uma retomada ampla de consumo.</p></div></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>PMI manufatura · novembro</small><div class="value bear">49,4</div><p>Ante 49,3 em outubro; ainda abaixo de 50.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>PMI não manufatureiro</small><div class="value bear">49,7</div><p>Estável; novas encomendas e pedidos de exportação fracos, segundo o relatório.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Preço mais alto não significa consumo mais forte</h3><p>O prêmio de Shanghai permaneceu estável, enquanto Rotterdam subiu. A divergência é compatível com restrição regional de oferta. PMI é indicador de atividade, não tonelagem de zinco consumida.</p></div><div class="note-box" style="margin-top:12px">Não há atualização setorial de consumo de zinco por galvanização, construção ou automóveis.</div></section>
 <section id="posicionamento">
-  <div class="section-head"><div><h2>Posicionamento de fundos: long liquidation continua</h2><p>A nova semana confirma nova redução da exposição bullish.</p></div></div>
-  <div class="grid cards4">
-    <div class="card"><small>Gross longs</small><div class="value bear">102.777</div><p>Queda semanal de 7.425 lots.</p></div>
-    <div class="card"><small>Gross shorts</small><div class="value">71.321</div><p>Queda de 2.132 lots.</p></div>
-    <div class="card"><small>Net long</small><div class="value bear">31.455</div><p>Queda de 5.293 lots.</p></div>
-    <div class="card"><small>Leitura</small><div class="value bear">Long liquidation</div><p>Redução de exposição bullish continua maior que o short-covering.</p></div>
-  </div>
-  <div class="note-box" style="margin-top:12px"><b>Importante:</b> os dados cobrem a semana até 20/11 e capturam o breakdown da semana anterior, mas antecedem a queda subsequente abaixo de US$ 3.400. A liquidação pode ter continuado depois.</div>
+<div class="section-head"><div><h2>Posicionamento de fundos: último contexto disponível</h2><p>O relatório de 30/11 não atualiza posições. Contexto histórico: semana até 20/11, publicado em 26/11.</p></div></div>
+<div class="grid cards4">
+<div class="card"><small>Gross longs</small><div class="value bear">102.777</div><p>Queda semanal de 7.425 lots.</p></div>
+<div class="card"><small>Gross shorts</small><div class="value">71.321</div><p>Queda de 2.132 lots.</p></div>
+<div class="card"><small>Net long</small><div class="value bear">31.455</div><p>Queda de 5.293 lots.</p></div>
+<div class="card"><small>Leitura histórica</small><div class="value bear">Long liquidation</div><p>Redução de exposição bullish continua maior que o short-covering.</p></div>
+</div>
+<div class="note-box" style="margin-top:12px"><b>Limite:</b> estes dados antecedem o movimento abaixo de US$ 3.400 e a recuperação atual. Não permitem atribuir a alta de 30/11 a fresh longs ou short covering. O net long de 31.455 é o valor publicado; a diferença aritmética entre os gross longs e shorts é 31.456 (divergência de 1 lote na fonte).</div>
 </section>
-
 <section id="timeline">
-  <div class="section-head"><div><h2>Como a narrativa do zinco mudou</h2><p>O objetivo é acompanhar a tese, não apenas acumular relatórios.</p></div></div>
-  <div class="timeline zinc-timeline">
-    <div class="event red"><time>01 OUT</time><b>Macro pressiona</b><p>Pullback ganha força, embora concentrado apertado ainda sustente o médio prazo.</p></div>
-    <div class="event red"><time>23 OUT</time><b>US$ 3.650 em teste</b><p>Estoques LME sobem e fundos adicionam shorts.</p></div>
-    <div class="event green"><time>26 OUT</time><b>Dip-buying aparece</b><p>Backwardation e concentrado apertado dão suporte à recuperação.</p></div>
-    <div class="event green"><time>27 OUT</time><b>Correção, não reversão</b><p>Fastmarkets vê boa chance de a tendência de alta continuar viva.</p></div>
-    <div class="event red"><time>03 NOV</time><b>US$ 3.900 falha</b><p>Recuperação trava apesar de retiradas contínuas de estoque.</p></div>
-    <div class="event red"><time>17 NOV</time><b>No limite técnico</b><p>LME recebe +7.100 t líquidas, mas backwardation amplia; US$ 3.650 continua decidindo a tese.</p></div>
-    <div class="event red"><time>18 NOV</time><b>Topping pattern</b><p>Curva segue apertada, mas outright price perde resposta; painel passa a curto e médio bearish.</p></div>
-    <div class="event red"><time>19 NOV</time><b>Channel breakdown</b><p>Preço cai abaixo da 200 DMA e do canal; macro hawkish + long liquidation passam a dominar.</p></div>
-    <div class="event green"><time>23 NOV</time><b>Busca por base</b><p>Compradores aparecem abaixo de US$ 3.500; físico aperta, mas reversão ainda não é confirmada.</p></div>
-    <div class="event red"><time>25 NOV</time><b>Lente mensal cautelosa</b><p>Falha acima de US$ 4.000 reforça viés cautious-to-bearish; perda de US$ 3.450 aumenta risco de correção profunda.</p></div>
-    <div class="event green"><time>26 NOV</time><b>Oversold rebound</b><p>Preço reage de US$ 3.430–3.470, mas backwardation estreita e fundos seguem liquidando longs.</p></div>
-  </div>
+<div class="section-head"><div><h2>Como a narrativa do zinco mudou</h2><p>O objetivo é acompanhar a tese, não apenas acumular relatórios.</p></div></div>
+<div class="timeline zinc-timeline">
+<div class="event red"><time>01 OUT</time><b>Macro pressiona</b><p>Pullback ganha força, embora concentrado apertado ainda sustente o médio prazo.</p></div>
+<div class="event red"><time>23 OUT</time><b>US$ 3.650 em teste</b><p>Estoques LME sobem e fundos adicionam shorts.</p></div>
+<div class="event green"><time>26 OUT</time><b>Dip-buying aparece</b><p>Backwardation e concentrado apertado dão suporte à recuperação.</p></div>
+<div class="event green"><time>27 OUT</time><b>Correção, não reversão</b><p>Fastmarkets vê boa chance de a tendência de alta continuar viva.</p></div>
+<div class="event red"><time>03 NOV</time><b>US$ 3.900 falha</b><p>Recuperação trava apesar de retiradas contínuas de estoque.</p></div>
+<div class="event"><time>16 NOV</time><b>Suporte em teste</b><p>Concentrado apertado e estoques recuando sustentam tese de correção.</p></div><div class="event red"><time>17 NOV</time><b>No limite técnico</b><p>LME recebe +7.100 t líquidas, mas backwardation amplia; US$ 3.650 continua decidindo a tese.</p></div>
+<div class="event red"><time>18 NOV</time><b>Topping pattern</b><p>Curva segue apertada, mas outright price perde resposta; painel passa a curto e médio bearish.</p></div>
+<div class="event red"><time>19 NOV</time><b>Channel breakdown</b><p>Preço cai abaixo da 200 DMA e do canal; macro hawkish + long liquidation passam a dominar.</p></div>
+<div class="event green"><time>23 NOV</time><b>Busca por base</b><p>Compradores aparecem abaixo de US$ 3.500; físico aperta, mas reversão ainda não é confirmada.</p></div>
+<div class="event red"><time>25 NOV</time><b>Lente mensal cautelosa</b><p>Falha acima de US$ 4.000 reforça viés cautious-to-bearish; perda de US$ 3.450 aumenta risco de correção profunda.</p></div>
+<div class="event green"><time>26 NOV</time><b>Oversold rebound</b><p>Preço reage de US$ 3.430–3.470, mas backwardation estreita e fundos seguem liquidando longs.</p></div>
+<div class="event green"><time>30 NOV</time><b>Budel anuncia parada</b><p>Oferta sustenta reação; curto prazo neutro e teste da 200 DMA, sem reversão confirmada.</p></div></div>
 </section>
-
 <section id="glossario">
-  <div class="section-head"><div><h2>Glossário que vale memorizar</h2><p>Abra apenas o termo que precisar.</p></div></div>
-  <div class="glossary">
-    <details><summary>Backwardation</summary><p>O metal para entrega imediata vale mais do que o contrato futuro. Normalmente indica maior urgência por disponibilidade agora.</p></details>
-    <details><summary>Topping pattern</summary><p>Estrutura que sugere possível formação de topo após uma tendência de alta. Não confirma reversão sozinha; precisa de rompimentos e continuidade para ganhar validade.</p></details>
-    <details><summary>Channel breakdown</summary><p>Rompimento para baixo do canal de tendência. Neste caso, recuperação rápida para dentro dele pode caracterizar falso rompimento.</p></details>
-    <details><summary>Oversold</summary><p>Indicadores mostram pressão vendedora muito avançada. Pode abrir espaço para rebound, mas não confirma reversão por si só.</p></details>
-    <details><summary>Treatment Charge (TC)</summary><p>Taxa ligada ao processamento de concentrado por uma fundição. TC muito negativo sinaliza forte competição por matéria-prima e pior economia para smelters que compram concentrado.</p></details>
-    <details><summary>Descending triangle</summary><p>Formação técnica com suporte horizontal e topos descendentes. A perda do suporte pode reforçar uma leitura baixista, mas não é garantia de queda.</p></details>
-    <details><summary>HSL</summary><p>Horizontal Support Line: linha horizontal onde compradores já apareceram e o preço encontrou suporte.</p></details>
-    <details><summary>DTL</summary><p>Downtrend Line: linha de tendência descendente. Enquanto o preço não a supera, ela pode funcionar como resistência.</p></details>
-    <details><summary>Dip-buying</summary><p>Compradores entram após uma queda por considerarem o preço atrativo. Isso não confirma sozinho que a correção terminou.</p></details>
-    <details><summary>Long liquidation</summary><p>Quem estava comprado encerra posições, podendo pressionar o preço para baixo.</p></details>
-    <details><summary>Short covering</summary><p>Quem estava vendido recompra para fechar a posição; pode gerar alta sem representar nova convicção bullish.</p></details>
-    <details><summary>Outright price</summary><p>O preço do metal em si, separado da estrutura da curva e dos spreads físicos.</p></details>
-  </div>
+<div class="section-head"><div><h2>Glossário que vale memorizar</h2><p>Abra apenas o termo que precisar.</p></div></div>
+<div class="glossary">
+<details><summary>Backwardation</summary><p>O metal para entrega imediata vale mais do que o contrato futuro. Normalmente indica maior urgência por disponibilidade agora.</p></details>
+<details><summary>Topping pattern</summary><p>Estrutura que sugere possível formação de topo após uma tendência de alta. Não confirma reversão sozinha; precisa de rompimentos e continuidade para ganhar validade.</p></details>
+<details><summary>Channel breakdown</summary><p>Rompimento para baixo do canal de tendência. Neste caso, recuperação rápida para dentro dele pode caracterizar falso rompimento.</p></details>
+<details><summary>Oversold</summary><p>Indicadores mostram pressão vendedora muito avançada. Pode abrir espaço para rebound, mas não confirma reversão por si só.</p></details>
+<details><summary>Treatment Charge (TC)</summary><p>Taxa ligada ao processamento de concentrado por uma fundição. TC muito negativo sinaliza forte competição por matéria-prima e pior economia para smelters que compram concentrado.</p></details>
+<details><summary>Descending triangle</summary><p>Formação técnica com suporte horizontal e topos descendentes. A perda do suporte pode reforçar uma leitura baixista, mas não é garantia de queda.</p></details>
+<details><summary>HSL</summary><p>Horizontal Support Line: linha horizontal onde compradores já apareceram e o preço encontrou suporte.</p></details>
+<details><summary>DTL</summary><p>Downtrend Line: linha de tendência descendente. Enquanto o preço não a supera, ela pode funcionar como resistência.</p></details>
+<details><summary>Dip-buying</summary><p>Compradores entram após uma queda por considerarem o preço atrativo. Isso não confirma sozinho que a correção terminou.</p></details>
+<details><summary>Long liquidation</summary><p>Quem estava comprado encerra posições, podendo pressionar o preço para baixo.</p></details>
+<details><summary>Short covering</summary><p>Quem estava vendido recompra para fechar a posição; pode gerar alta sem representar nova convicção bullish.</p></details>
+<details><summary>Outright price</summary><p>O preço do metal em si, separado da estrutura da curva e dos spreads físicos.</p></details>
+<details><summary>Prêmio físico</summary><p>Valor adicional sobre uma referência de preço, em uma região e condição comercial específica.</p></details><details><summary>PMI</summary><p>Indicador de atividade por pesquisa. Acima de 50 indica expansão; abaixo, contração em relação ao mês anterior.</p></details><details><summary>200 DMA</summary><p>Média móvel de 200 dias; referência técnica de tendência, não garantia de suporte.</p></details></div>
 </section>
-
 <section>
-  <div class="section-head"><div><h2>Checklist do analista</h2><p>Cinco sinais para perceber se a tese está mudando.</p></div></div>
-  <div class="checklist">
-    <label class="check"><input type="checkbox"><span>US$ 3.430 continua sendo defendido?</span></label>
-    <label class="check"><input type="checkbox"><span>US$ 3.485–3.500 é recuperado?</span></label>
-    <label class="check"><input type="checkbox"><span>Preço fecha acima da 200 DMA (~US$ 3.573)?</span></label>
-    <label class="check"><input type="checkbox"><span>Backwardation volta a ampliar ou continua estreitando?</span></label>
-    <label class="check"><input type="checkbox"><span>Long liquidation desacelera?</span></label>
-  </div>
+<div class="section-head"><div><h2>Checklist do analista</h2><p>Cinco sinais para perceber se a tese está mudando.</p></div></div>
+<div class="checklist"><label class="check"><input type="checkbox"/><span>Preço sustenta fechamento acima da 200 DMA (US$ 3.576)?</span></label><label class="check"><input type="checkbox"/><span>Supera US$ 3.620–3.640?</span></label><label class="check"><input type="checkbox"/><span>Qual a duração e perda efetiva de Budel?</span></label><label class="check"><input type="checkbox"/><span>Estoques continuam caindo e backwardation estabiliza?</span></label><label class="check"><input type="checkbox"/><span>Emprego dos EUA e demanda chinesa aliviam a pressão?</span></label></div>
 </section>
-
-<section id="fontes">
-  <div class="section-head"><div><h2>Fontes e limites</h2><p>O relatório diário atual e a lente mensal de 25/11 ficam separados.</p></div></div>
-  <details class="source-panel" open>
-    <summary>O que sustenta esta versão</summary>
-    <p><b>Relatório-base:</b> Fastmarkets, “Zinc seeks support near $3,500 as physical tightness counters financial pressure”, 26/11/2026.</p>
-    <p><b>Contexto estrutural:</b> monthly chart de 25/11/2026, mantido apenas na seção “Lente mensal”.</p>
-    <p><b>Contexto histórico:</b> relatórios anteriores de outubro e novembro usados na timeline e na evolução da tese.</p>
-    <ul>
-      <li>O relatório de 26/11 atualiza preço, macro, fundos, LME, backwardation e preserva o último dado SHFE disponível.</li>
-      <li>O Cash–3M de US$ 126,50/t é de 25/11; o spread vinha de US$ 157/t em 24/11 e US$ 167,50/t em 20/11.</li>
-      <li>O dado SHFE de 111.276 t é da semana até 20/11; a próxima divulgação ainda era aguardada.</li>
-      <li>Thanksgiving reduz participação dos EUA e exige cautela ao interpretar movimentos intradiários de 26/11.</li>
-      <li>Estoques de bolsa não representam o estoque global e TCs negativos não garantem corte imediato de produção.</li>
-    </ul>
-  </details>
-</section>
-
+<section id="fontes"><div class="section-head"><div><h2>Fontes e limites</h2><p>Dados do relatório diário, lente mensal e histórico separados.</p></div></div><details class="source-panel" open=""><summary>O que sustenta esta versão</summary><p><b>Relatório-base:</b> Fastmarkets, Rory Deng, “Zinc rebound gains supply support as Budel halts production”, 30/11/2026, 09:30 GMT. P. 1: técnico, Budel e TCs; p. 2: prêmios, estoques, spreads, China, macro e conclusão.</p><p><b>Contexto histórico:</b> diário de 26/11 (fundos até 20/11 e comparação); mensal de 25/11 (horizontes e referências mensais); demais edições na timeline.</p><ul><li>Preço intradiário de 30/11 não é fechamento. Estoques, TC e spread: 27/11.</li><li>Capacidade de Budel não equivale a produção perdida; duração e utilização anterior desconhecidas.</li><li>Posicionamento não atualizado no relatório atual. Não inferimos mudanças pós-20/11.</li><li>Prêmios em bases distintas não são diretamente comparáveis como arbitragem.</li><li>Classificações de impacto são avaliações qualitativas do observatório, não scores calculados.</li><li>Sem atualização de cancelled warrants ou estoque global; dados de comércio de outubro não representam novembro.</li></ul></details></section>
 <section>
-  <div class="final">
-    <h2>Mensagem final</h2>
-    <p>
-      <b>O rebound de 26/11 mostra que o zinco já encontra compradores em níveis deprimidos, mas ainda não mostra que a tendência virou.</b>
-      A estrutura permanece bearish, o preço continua abaixo de todas as médias e os fundos seguem reduzindo exposição bullish.
-      O físico ainda oferece suporte — estoques relativamente baixos, backwardation elevada e concentrado apertado — porém esse suporte <b>perdeu intensidade marginalmente</b>: o Cash–3M estreitou para US$ 126,50/t e a LME interrompeu a sequência de retiradas com uma pequena entrada.
-      O teste imediato é simples: recuperar US$ 3.485–3.500/t ajuda; fechar de forma sustentada acima da 200 DMA em ~US$ 3.573/t seria a primeira evidência técnica mais firme de estabilização.
-      Sem isso, <b>o movimento continua sendo um oversold rebound dentro de uma estrutura bearish.</b>
-    </p>
-  </div>
-  <div class="source">Base principal: Fastmarkets 26/11/2026. Lente mensal de 25/11 mantida separadamente como contexto estrutural.</div>
+<div class="final">
+<h2>Mensagem final</h2>
+<p><b>A recuperação ganhou suporte de oferta, mas ainda não virou tendência.</b> A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica estável e o backwardation diminui: a reação parece mais ligada ao risco de oferta futura do que à melhora generalizada da demanda. Sustentar US$ 3.576/t e superar US$ 3.620–3.640/t reforça a estabilização; US$ 3.700–3.740/t é o próximo desafio estrutural. Se a reação falhar, US$ 3.500/t volta ao radar. A pergunta decisiva: a oferta restrita será suficiente para sustentar o preço mesmo com consumo fraco?</p>
+</div>
+<div class="source">Base principal: Fastmarkets 30/11/2026. Lente mensal de 25/11 e dados históricos identificados separadamente.</div>
 </section>
 </main>
-
 <footer><b style="color:var(--brand-dark);letter-spacing:.08em">AURICCHIO</b> · Observatório do Zinco · inteligência de mercado</footer>
-
 <script>
-const guidedSteps = [
-  {title:"1. O que aconteceu com o preço?",intro:"O zinco abriu em US$ 3.444/t e reagiu para perto de US$ 3.470/t após tocar US$ 3.430. O rebound mostra buying interest, mas a estrutura continua bearish.",chain:["Venda leva a 3.430","Compradores entram","Preço reage para ~3.470"],insight:"Leitura: oversold rebound, ainda não reversão.",labels:["Fato","Interpretação"]},
-  {title:"2. O que ainda impede uma recuperação forte?",intro:"O preço segue abaixo de todas as principais médias e os fundos continuam reduzindo exposição. A 200 DMA em ~US$ 3.573 é a primeira referência capaz de dar evidência mais firme de estabilização.",chain:["Médias acima do preço","Long liquidation continua","Convicção de compra permanece baixa"],insight:"Enquanto a 200 DMA não for recuperada, rallies continuam corretivos.",labels:["Fato","Interpretação"]},
-  {title:"3. O físico continua ajudando?",intro:"Sim, mas menos que na semana anterior. O backwardation caiu para US$ 126,50/t, a LME teve pequena entrada de 25 t e a SHFE continua baixa.",chain:["Físico ainda apertado","Spread estreita","Suporte continua, mas perde força"],insight:"Aperto físico ainda é bullish, porém não está aumentando neste momento.",labels:["Fato","Interpretação"]},
-  {title:"4. O macro ajuda ou atrapalha?",intro:"PCE de outubro veio com inflação ainda alta e consumo real praticamente estável. Isso mantém pressão para aperto monetário e limita a convicção em metais.",chain:["PCE segue alto","Fed mantém aperto","Buying financeiro fica limitado"],insight:"Uma orientação futura menos hawkish poderia gerar relief rally, mas isso ainda é cenário.",labels:["Fato","Hipótese"]},
-  {title:"5. O que eu acompanharia agora?",intro:"O próximo passo é descobrir se o rebound consegue virar estabilização real.",bullets:["US$ 3.430 continua segurando?","US$ 3.485–3.500 é recuperado?","Preço fecha acima da 200 DMA (~US$ 3.573)?","Backwardation volta a ampliar ou continua estreitando?","Long liquidation desacelera?"],insight:"Objetivo: separar reação técnica de formação de base.",labels:["Checklist"]}
-];
+const guidedSteps = [{"title": "1. O que aconteceu?", "intro": "O zinco abriu em US$ 3.565/t e recuperou para ~US$ 3.580/t. RSI 46 e estocásticos 45/31 mostram melhora, ainda sem controle comprador.", "chain": ["Reação dos fundos de preço", "Teste da 200 DMA", "Curto prazo neutro"], "insight": "A sessão ainda não confirma fechamento acima da média.", "labels": ["Fato", "Interpretação"]}, {"title": "2. Por que a recuperação ganhou força?", "intro": "Budel anunciou parada de produção por inviabilidade econômica. TCs mais negativos tornam a reposição de metal mais difícil.", "chain": ["Margens pressionadas", "Parada anunciada", "Risco de oferta futura"], "insight": "315 mil t/ano é capacidade, não perda efetiva.", "labels": ["Fato", "Interpretação"]}, {"title": "3. O que está limitando a alta?", "intro": "PMI manufatureiro 49,4 e política monetária restritiva limitam demanda e apetite financeiro. O spread também estreitou.", "chain": ["Demanda fraca", "Fed restritivo", "Convicção limitada"], "insight": "Prêmio europeu maior não prova retomada do consumo global.", "labels": ["Fato", "Interpretação"]}, {"title": "4. O que muda a tese?", "intro": "Sustentar a 200 DMA e superar US$ 3.620–3.640 reforça a recuperação. A zona US$ 3.700–3.740 é o desafio estrutural.", "chain": ["3.576", "3.620–3.640", "3.700–3.740"], "insight": "Se falhar, US$ 3.500 volta ao radar; cenários condicionais.", "labels": ["Interpretação", "Hipótese"]}, {"title": "5. O que acompanhar?", "intro": "Cinco sinais para avaliar a qualidade da recuperação.", "bullets": ["Preço sustenta fechamento acima da 200 DMA (US$ 3.576)?", "Supera US$ 3.620–3.640?", "Qual a duração e perda efetiva de Budel?", "Estoques continuam caindo e backwardation estabiliza?", "Emprego dos EUA e demanda chinesa aliviam a pressão?"], "insight": "Separar melhora técnica de mudança de tendência e medir a restrição real de oferta.", "labels": ["Checklist"]}];
 
 function renderGuided(i){
   const s=guidedSteps[i];
@@ -703,40 +564,11 @@ document.querySelectorAll("[data-step]").forEach(btn=>btn.onclick=()=>{
   renderGuided(Number(btn.dataset.step));
 });
 
-const horizonData = {
-  curto:[
-    ["Viés","Bearish","Rebound existe, mas preço continua abaixo das médias.","bear"],
-    ["Suporte","US$ 3.430","Mínima do dia e primeiro teste imediato.","bull"],
-    ["Confirmação","200 DMA","~US$ 3.573 é a primeira referência forte de estabilização.",""],
-    ["Pergunta","Rebound vira base?","Ainda não há confirmação.",""]
-  ],
-  medio:[
-    ["Viés","Bearish / corretivo","Lower highs e canal rompido continuam dominantes.","bear"],
-    ["Pressão","Long liquidation","Net long caiu para 31.455 lots.","bear"],
-    ["Contrapeso","Físico apertado","Backwardation e concentrado ainda sustentam.","bull"],
-    ["Pergunta","Spread volta a abrir?","A direção do físico importa para a durabilidade do rebound.",""]
-  ],
-  longo:[
-    ["Lente mensal","Bullish no longo prazo","Painel mensal de 25/11 ainda preserva viés bullish.","bull"],
-    ["Risco mensal","Correção profunda","A leitura mensal permanece cautious-to-bearish taticamente.","bear"],
-    ["Referência","US$ 3.236","20 MMA se a correção estrutural aprofundar.",""],
-    ["Pergunta","Nova base surge?","A qualidade da próxima base definirá o ciclo.",""]
-  ]
-};
+const horizonData = {"curto": [["Viés diário", "Neutro", "Painel de 30/11; recuperação em teste.", ""], ["Gatilho", "US$ 3.576", "200 DMA; sustentação reforça estabilização.", ""], ["Suporte", "Budel", "Parada anunciada dá suporte à oferta.", "bull"], ["Pergunta", "3.620–3.640?", "Superação melhora a reação.", ""]], "medio": [["Viés diário", "Bearish", "Canal ainda rompido.", "bear"], ["Pressão", "Demanda fraca", "PMI manufatureiro abaixo de 50.", "bear"], ["Contrapeso", "TC −US$ 175/t", "Ponto médio de 27/11.", "bull"], ["Pergunta", "3.700–3.740?", "Recuperar canal desafia a estrutura.", ""]], "longo": [["Viés diário", "Neutro", "Painel de 30/11.", ""], ["Contexto mensal", "Bullish", "Painel mensal de 25/11, separado do diário.", "bull"], ["Risco", "Oferta futura", "Duração de Budel e resposta chinesa desconhecidas.", ""], ["Pergunta", "Nova base?", "Ainda falta confirmação estrutural.", ""]]};
 
-const bears = [
- ["Estrutura técnica bearish","Alto","Fato: preço abaixo de todas as médias e lower highs desde setembro. Impacto: rebound permanece vulnerável."],
- ["Long liquidation","Alto","Fato: net long caiu 5.293 lots para 31.455; gross longs caíram 7.425. Interpretação: suporte financeiro continua diminuindo."],
- ["Inflação / Fed","Médio/alto","Fato: headline e core PCE +0,3% m/m; inflação anual 3,8% e 3,3%. Impacto: mantém expectativa de aperto monetário."],
- ["Backwardation estreitando","Médio","Fato: US$ 126,50/t em 25/11 vs US$ 167,50/t em 20/11. Interpretação: suporte prompt continua forte, mas menos intenso."]
-];
+const bears = [["Canal rompido", "Alto", "Fato: preço ainda abaixo do canal e médias de 20/50/100 dias. Interpretação: alta corretiva. Limite: recuperação sustentada pode mudar a leitura."], ["Demanda chinesa", "Alto", "Fato: PMI 49,4; novas encomendas fracas. Impacto: limita demanda esperada. Limite: PMI não mede consumo direto de zinco."], ["Fed restritivo", "Médio", "Fato: probabilidade precificada de 99% para +25 bp em dezembro. Impacto: juros podem limitar apetite. Limite: expectativa não é decisão."], ["Backwardation estreitando", "Médio", "Fato: US$ 112/t em 27/11, contra 167,50 em 20/11. Interpretação: menor pressão prompt. Limite: spread permanece positivo."]];
 
-const bulls = [
- ["Buying interest em US$ 3.430","Médio","Fato: preço reagiu da mínima do dia e recuperou para ~US$ 3.470. Limitação: sessão ainda incompleta no relatório."],
- ["Estoques LME ainda baixos","Médio/alto","Fato: 143.450 t, 15.125 t abaixo de 02/11. Interpretação: colchão visível menor que no início do mês."],
- ["SHFE em 111.276 t","Médio","Fato: queda semanal de 8.890 t no último dado. Limitação: próxima divulgação ainda pendente."],
- ["Concentrado apertado","Alto","Fato: TC CIF China em −US$ 175 a −145/t e produção de mina ~4% menor em jan–set. Interpretação: feedstock continua restrito."]
-];
+const bulls = [["Budel: parada anunciada", "Alto", "Fato: Nyrstar anuncia parada a partir de 30/11; capacidade 315 mil t/ano. Impacto: possível menor oferta refinada. Limite: perda efetiva desconhecida."], ["TC mais negativo", "Alto", "Fato: ponto médio CIF China −175 em 27/11 vs −160 em 13/11. Impacto: margens sob pressão. Limite: hedge, contratos e subprodutos importam."], ["Estoques de bolsa em queda", "Médio", "Fato: LME+SHFE 248.593 t, −8.358 t semanais. Impacto: menor colchão visível. Limite: transferências não são consumo."], ["Prêmio europeu mais firme", "Médio", "Fato: Rotterdam US$ 335/t vs 320 e 305; Shanghai estável em 117,50. Interpretação: aperto regional. Limite: bases comerciais diferentes."]];
 
 function renderHorizon(h){
   document.getElementById('horizonCards').innerHTML=horizonData[h].map(x=>`<div class="card"><small>${x[0]}</small><div class="value ${x[3]}">${x[1]}</div><p>${x[2]}</p></div>`).join('');
@@ -765,11 +597,7 @@ document.addEventListener('click',e=>{
   if(d) d.classList.toggle('open');
 });
 
-const scenarios={
-  base:["Oversold rebound dentro de estrutura bearish","A reação melhora o curto prazo, mas ainda não cria base. A 200 DMA em ~US$ 3.573 é a primeira confirmação técnica relevante."],
-  bear:["Nova perna de baixa","Perda de US$ 3.430 expõe US$ 3.380–3.400; abaixo daí, US$ 3.350 e US$ 3.300 entram no radar."],
-  bull:["Estabilização ganha credibilidade","Recuperar US$ 3.485–3.500 abre a 200 DMA; fechamento sustentado acima de US$ 3.550–3.575 melhora de forma mais clara a leitura."]
-};
+const scenarios = {"base": ["Estabilização em teste", "Manter US$ 3.576 e superar US$ 3.620–3.640 reforça a recuperação, ainda corretiva."], "bear": ["Rejeição da recuperação", "Perder US$ 3.545–3.575 reabre US$ 3.500, depois US$ 3.390–3.430 e suporte inferior US$ 3.350."], "bull": ["Recuperação ganha credibilidade", "Fechamento sustentado acima de US$ 3.576 e superação de US$ 3.620–3.640 abre teste de US$ 3.700–3.740; ainda é preciso recuperar o canal."]};
 document.querySelectorAll('[data-s]').forEach(btn=>btn.onclick=()=>{
   document.querySelectorAll('[data-s]').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
@@ -779,63 +607,15 @@ document.querySelectorAll('[data-s]').forEach(btn=>btn.onclick=()=>{
 });
 
 function exportResumo(){
-  const text=`OBSERVATÓRIO DO ZINCO — RESUMO ANALÍTICO
-Relatório-base: Fastmarkets, 26/11/2026.
-
-PERGUNTA CENTRAL
-O rebound apareceu — mas o mercado já encontrou um piso?
-
-PREÇO / TÉCNICO
-Abertura = US$ 3.444/t
-Mínima = ~US$ 3.430/t
-Rebound = ~US$ 3.470/t
-R1 = US$ 3.485–3.500
-R2 = US$ 3.550–3.575 / 200 DMA ~US$ 3.573
-R3 = US$ 3.665 / 20 DMA
-R4 = US$ 3.730–3.750 / canal + 50/100 DMA
-S2 = US$ 3.380–3.400
-S3 = US$ 3.350
-S4 = US$ 3.300
-
-MACRO
-Headline PCE = 3,8% a/a
-Core PCE = 3,3% a/a
-Dollar Index ≈ 103,8
-Fed: mercado espera +25 bp em dezembro
-
-FUNDOS
-Gross longs = 102.777
-Gross shorts = 71.321
-Net long = 31.455
-Mudança net = −5.293 lots
-Leitura = long liquidation > short-covering
-
-FÍSICO
-Cash–3M 25/11 = US$ 126,50/t backwardation
-24/11 = US$ 157/t
-20/11 = US$ 167,50/t
-LME stocks = 143.450 t
-SHFE = 111.276 t (último dado semanal)
-
-OFERTA
-TC CIF China = −US$ 175 a −145/t
-Midpoint = −US$ 160/t
-Produção de mina jan–set ≈ −4% a/a
-
-MENSAGEM
-O zinco está reagindo, mas ainda não estabilizou. O físico continua apoiando, porém o spread estreitou e os fundos seguem reduzindo longs. A primeira prova real de melhora é recuperar de forma sustentada a 200 DMA em ~US$ 3.573.
-
-PERGUNTA PARA OS PRÓXIMOS DIAS
-O rebound consegue recuperar a 200 DMA antes que long liquidation e macro voltem a pressionar o preço?`;
+  const text="OBSERVATÓRIO DO ZINCO — 30/11/2026\nFonte: Fastmarkets, Rory Deng, 09:30 GMT.\n\nPERGUNTA CENTRAL\nA parada de Budel pode transformar a recuperação do zinco em algo maior?\n\nFATOS\nAbertura US$ 3.565/t; reação ~3.580; RSI 46. Budel: parada anunciada, capacidade 315 mil t/ano. TC médio CIF China −US$ 175/t (27/11). LME 143.050 t; SHFE 105.543 t; total 248.593 t (27/11), −8.358 t/semana. Backwardation US$ 112/t (27/11). Rotterdam US$ 335/t; Shanghai US$ 117,50/t. PMI manufatureiro China 49,4. Fed: 99% de probabilidade precificada de +25 bp.\n\nVIÉS DIÁRIO\nCurto neutro, médio bearish, longo neutro. Mensal 25/11: longo bullish.\n\nNÍVEIS (US$/t)\n3.700–3.740 — Piso rompido do canal + 50/100 DMA. Recuperação dessa região desafia a estrutura bearish.\n3.638–3.640 — 20 DMA descendente; superar a faixa de 3.620–3.640 reforça a reação.\n3.590–3.620 — Máxima do dia e pico da recuperação de sexta-feira.\n3.576 — 200 DMA: fechamento sustentado acima fortalece estabilização.\n3.545–3.575 — Primeiro suporte: mínima do dia e região da 200 DMA.\n3.500 — Suporte psicológico.\n3.390–3.430 — Mínimas da semana anterior.\n3.350 — Suporte inferior.\n\nINTERPRETAÇÃO\nA recuperação ganhou suporte de oferta, mas ainda não virou tendência. A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica estável e o backwardation diminui: a reação parece mais ligada ao risco de oferta futura do que à melhora generalizada da demanda. Sustentar US$ 3.576/t e superar US$ 3.620–3.640/t reforça a estabilização; US$ 3.700–3.740/t é o próximo desafio estrutural. Se a reação falhar, US$ 3.500/t volta ao radar. A pergunta decisiva: a oferta restrita será suficiente para sustentar o preço mesmo com consumo fraco?\n\nHIPÓTESES E LIMITES\nPerda efetiva de Budel desconhecida; China pode compensar parte da oferta. Fundos não atualizados; último dado publicado em 26/11, semana até 20/11.\n\nCHECKLIST\nPreço sustenta fechamento acima da 200 DMA (US$ 3.576)?\nSupera US$ 3.620–3.640?\nQual a duração e perda efetiva de Budel?\nEstoques continuam caindo e backwardation estabiliza?\nEmprego dos EUA e demanda chinesa aliviam a pressão?";
   const blob=new Blob([text],{type:'text/plain;charset=utf-8'});
   const a=document.createElement('a');
   a.href=URL.createObjectURL(blob);
-  a.download='resumo_observatorio_zinco_26-11-2026.txt';
+  a.download='resumo_observatorio_zinco_30-11-2026.txt';
   a.click();
   URL.revokeObjectURL(a.href);
 }
 </script>
-
 <script>
 (function(){
   const btn=document.querySelector('.menu-toggle');
@@ -858,15 +638,14 @@ O rebound consegue recuperar a 200 DMA antes que long liquidation e macro voltem
 })();
 </script>
 
-
 <script id="report-meta" type="application/json">
 {
   "metal": "zinc",
-  "date": "2026-11-26",
-  "title": "Zinc seeks support near $3,500 as physical tightness counters financial pressure",
-  "bias": "Bearish",
+  "date": "2026-11-30",
+  "title": "Zinc rebound gains supply support as Budel halts production",
+  "bias": "Neutro",
   "physical": "Apertado",
-  "note": "O rebound de 26/11 mostra que o zinco já encontra compradores em níveis deprimidos, mas ainda não mostra que a tendência virou. A estrutura permanece bearish, o preço continua abaixo de todas as médias e os fundos seguem reduzindo exposi..."
+  "note": "A recuperação ganhou suporte de oferta, mas ainda não virou tendência. A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica..."
 }
 </script>
 </body>

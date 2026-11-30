@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-30",
   "reports": [
+    {
+      "date": "2026-11-30",
+      "display_date": "30/11/2026",
+      "title": "Níquel: base diária ganha apoio dos riscos de oferta indonésios, mas mensal segue bearish",
+      "file": "./reports/2026-11-30.html",
+      "bias": "Curto neutro/lateral a mais firme; médio bearish; longo neutro (30/11); mensal bearish (25/11)",
+      "physical": "LME+SHFE 377.380 t em 30/11, -3.466 t vs 26/11 e +25,0% vs início 2026; Classe 1 difere de Classe 2",
+      "note": "Research diário William Adams 30/11, histórico 26/11 e mensal 25/11. Quotas, cortes, participação estatal e investigação não são impactos quantificados. Sem preço exato, spread ou COT novo."
+    },
     {
       "date": "2026-11-26",
       "display_date": "26/11/2026",

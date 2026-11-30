@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-30",
   "reports": [
+    {
+      "date": "2026-11-30",
+      "display_date": "30/11/2026",
+      "title": "Zinc rebound gains supply support as Budel halts production",
+      "file": "./reports/2026-11-30.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "A recuperação ganhou suporte de oferta, mas ainda não virou tendência. A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica..."
+    },
     {
       "date": "2026-11-26",
       "display_date": "26/11/2026",

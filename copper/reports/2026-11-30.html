@@ -401,4 +401,15 @@ const scenarios={"base": ["Repique sob resistência", "Recuperação inicial, ma
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 30/11/2026\nFonte: Fastmarkets, Rory Deng, 30/11, 09:10 GMT.\nPERGUNTA: O repique supera resistência mesmo com menor aperto físico?\nFATOS: abertura LME 3M US$ 12.346,50/t; RSI 24; estocásticos 24/16. Prêmio CIF Xangai 230/t em 27/11 (−42,5% semanal); SHFE 35.477 t (+15%); LME 338.325 t (+6.300 t); contango 18,50/t. TC −261,30/t. Codelco 853 mil t jan–set (−9% a/a). DXY 104,08; PMI China 49,4; PCE EUA 3,8% a/a.\nINTERPRETAÇÃO: repique financeiro ainda sem confirmação física; estoques crescentes e prêmios menores limitam suporte. Oferta mineira segue restrita.\nNÍVEIS US$/t: suporte 12.000–12.200, 11.750–11.850, 11.500; resistência 12.400–12.500, 12.750–13.000, 20 DMA 13.012, 200 DMA 13.550–13.600.\nHIPÓTESES: recuperação sustentada acima de 12.400–12.500 e mínima ascendente reforçam estabilização; falha pode levar a reteste dos suportes.\nHISTÓRICO: COT LME 9.586 lotes em 20/11; projeção déficit 2027 de 340 mil t em 26/11, não atualizados.\nPRÓXIMOS DIAS: absorção de estoques chineses, prêmios, resistência técnica, emprego EUA 1 e 4/12.\nLimites: dados de research, não ao vivo; estoques visíveis não equivalem a estoque global. Contango oficial 25/11 55/t no relatório de 30/11 difere do fechamento 32,90/t citado em 26/11.\n";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_30-11-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-11-30",
+  "title": "final",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre está tentando recuperar terreno, não confirmando uma reversão . O sentimento financeiro melhora e a oferta mineira permanece restrita, mas o prêmio de Xangai caiu 42,5% na semana e estoques voltam a crescer. A pergunta agora é se..."
+}
+</script>
+</body></html>
