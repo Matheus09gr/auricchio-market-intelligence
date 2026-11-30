@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#2c918b" name="theme-color"/>
+<title>Auricchio | Observatório do Zinco — LME</title>
+<style>
+  :root{
+    --ink:#243238; --ink2:#3f5158; --muted:#728086; --line:#dde4e5;
+    --paper:#f6f8f7; --white:#fff; --bear:#c85252; --bear-bg:#fff1ef;
+    --bull:#2b806b; --bull-bg:#edf8f4; --neutral:#708086; --nav:#263a3d;
+    --brand:#2c918b; --brand-dark:#23736f; --brand-soft:#e8f4f2; --metal:#8b979b;
+    --metal-light:#edf0f0; --gold:#9b7a3d; --gold-bg:#fff8e9; --blue-bg:#edf5f5;
+    --shadow:0 12px 30px rgba(38,58,61,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:inherit}
+  button{font:inherit}
+  .topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid #e1e7e7;box-shadow:0 4px 18px rgba(38,58,61,.035)}
+  .topbar .wrap{max-width:1240px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:34px;padding:10px 24px}
+  .brand-lockup{display:flex;align-items:center;gap:13px;flex:0 0 auto;text-decoration:none}
+  .brand-accent{width:5px;height:38px;border-radius:99px;background:linear-gradient(180deg,var(--brand) 0 68%,#9aa6a9 68% 100%)}
+  .brand-copy{display:flex;flex-direction:column;line-height:1}
+  .brand-name{font-size:19px;font-weight:900;letter-spacing:.105em;color:var(--brand-dark)}
+  .brand-sub{margin-top:7px;font-size:10px;font-weight:750;letter-spacing:.16em;color:#8a969a;text-transform:uppercase}
+  .nav-shell{display:flex;align-items:center;gap:18px;min-width:0}
+  .main-nav{display:flex;align-items:center;gap:4px;font-size:13.5px;overflow:visible}
+  .main-nav>a,.more-menu>summary{display:flex;align-items:center;text-decoration:none;color:#53666b;padding:9px 10px;border-radius:9px;white-space:nowrap;font-weight:650;cursor:pointer;list-style:none}
+  .main-nav>a:hover,.more-menu>summary:hover{color:var(--brand-dark);background:var(--brand-soft)}
+  .main-nav>a.primary-nav{color:var(--brand-dark);background:#f1f7f6;font-weight:800}
+  .more-menu{position:relative}
+  .more-menu>summary::-webkit-details-marker{display:none}
+  .more-menu>summary:after{content:"⌄";font-size:12px;margin-left:6px;color:#8b989b}
+  .more-menu[open]>summary{color:var(--brand-dark);background:var(--brand-soft)}
+  .more-dropdown{position:absolute;right:0;top:calc(100% + 10px);width:190px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);display:grid;gap:2px}
+  .more-dropdown a{text-decoration:none;color:#53666b;padding:10px 11px;border-radius:8px;font-size:13px;font-weight:650}
+  .more-dropdown a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .menu-toggle{display:none;border:1px solid #dce5e4;background:#fff;color:var(--brand-dark);border-radius:10px;padding:9px 11px;font-size:13px;font-weight:800}
+
+  .hero{background:linear-gradient(180deg,#edf5f4 0%,#f8faf9 72%,#ffffff 100%);border-bottom:1px solid var(--line)}
+  .hero .wrap{max-width:1180px;margin:auto;padding:54px 22px 40px}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--brand-dark);text-transform:uppercase}
+  h1{font-size:clamp(34px,5vw,62px);line-height:.98;margin:12px 0 14px;max-width:940px;letter-spacing:-.045em}
+  .lede{font-size:18px;line-height:1.6;color:#647378;max-width:900px}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  button,.pill{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:750;cursor:pointer}
+  button.primary{background:var(--brand);color:white;border-color:var(--brand)}
+  button:hover{transform:translateY(-1px)}
+
+  main{max-width:1180px;margin:auto;padding:22px}
+  section{margin:26px 0 48px}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}
+  .section-head h2{font-size:28px;margin:0;letter-spacing:-.025em;color:#2d4145;position:relative;padding-left:14px}.section-head h2:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:99px;background:var(--brand)}
+  .section-head p{margin:5px 0 0;color:var(--muted);line-height:1.5}
+  .grid{display:grid;gap:14px}
+  .columns{grid-template-columns:1fr 1fr}
+  .cards4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(16,37,63,.04)}
+  .card small{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#718292;font-weight:800}
+  .card .value{font-size:25px;font-weight:850;margin:7px 0 5px;letter-spacing:-.03em}
+  .card p{margin:0;color:#66798a;font-size:14px;line-height:1.5}
+  .bear{color:var(--bear)} .bull{color:var(--bull)}
+
+  .question{max-width:1180px;margin:26px auto 0;padding:0 22px}
+  .question-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+  .question-card h2{margin:0 0 5px;font-size:22px}
+  .question-card p{margin:0;color:var(--muted);line-height:1.5}
+  .tag{padding:8px 11px;border-radius:10px;background:#eef3f7;color:#3a566e;font-size:12px;font-weight:800}
+
+  .starter{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .starter-grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:18px;align-items:start}
+  .starter h3{margin:0 0 8px;font-size:23px}
+  .starter p{margin:0;color:var(--muted);line-height:1.6}
+  .four-blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .block{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fbfcfd}
+  .block b{display:block;margin-bottom:5px}
+  .block span{font-size:13px;color:var(--muted);line-height:1.45}
+  .block .num{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--brand-dark);color:#fff;font-size:12px;font-weight:900;margin-bottom:10px}
+
+  .guided{display:grid;grid-template-columns:240px 1fr;gap:16px}
+  .guided-menu{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;position:sticky;top:75px;height:max-content}
+  .guided-menu button{width:100%;border:0;border-radius:10px;text-align:left;padding:12px;background:transparent;font-weight:800;color:#496277}
+  .guided-menu button.active{background:#eef4f8;color:var(--ink)}
+  .guided-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;min-height:300px}
+  .guided-panel h3{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}
+  .guided-panel .intro{color:var(--muted);line-height:1.55;margin-bottom:18px}
+  .cause{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;gap:8px;align-items:center;margin:18px 0}
+  .cause .box{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcfd;text-align:center;font-weight:750}
+  .cause .arrow{text-align:center;color:#91a5b5;font-size:22px;font-weight:900}
+  .insight{padding:14px 16px;border-radius:12px;background:var(--blue-bg);color:#315d5a;line-height:1.55}
+  .mini-labels{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .label{font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 9px;border:1px solid}
+  .fact{color:#275b7a;background:#edf6fb;border-color:#b9d9ea}
+  .interp{color:#7b5d1c;background:var(--gold-bg);border-color:#ead69c}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  .memory3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .memory{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}
+  .memory strong{font-size:30px;display:block;color:#9cb0bf;margin-bottom:8px}
+  .memory b{font-size:18px;display:block;margin-bottom:7px}
+  .memory p{color:var(--muted);line-height:1.5;margin:0}
+
+  .controls{display:flex;gap:8px;flex-wrap:wrap}
+  .seg{padding:8px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:750;font-size:13px;cursor:pointer}
+  .seg.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+
+  .driver-list{display:grid;gap:10px;margin-top:12px}
+  .driver{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcfd;cursor:pointer}
+  .driver-top{display:flex;justify-content:space-between;gap:14px;align-items:center}
+  .driver-name{font-weight:800}
+  .driver .detail{display:none;color:#607486;font-size:13px;line-height:1.5;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+  .driver.open .detail{display:block}
+  .bar{height:7px;border-radius:99px;background:#e8eef3;margin-top:9px;overflow:hidden}
+  .bar > i{display:block;height:100%;border-radius:99px}
+  .bearbar{background:var(--bear)} .bullbar{background:var(--bull)}
+  .balance{display:grid;grid-template-columns:1fr 160px 1fr;gap:16px;align-items:center}
+  .scale{height:16px;border-radius:99px;background:linear-gradient(90deg,var(--bear),#e7c8a6 48%,#dceee8 52%,var(--bull));position:relative}
+  .needle{position:absolute;top:-7px;width:3px;height:30px;background:var(--ink);left:36%;border-radius:2px}
+  .scale-label{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;margin-top:7px}
+
+  .level-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+  .level-ladder{position:relative;padding:12px 0}
+  .level-line{position:absolute;left:18px;top:20px;bottom:20px;width:2px;background:#cbd8e2}
+  .level{position:relative;margin:10px 0 10px 34px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .level:before{content:"";position:absolute;left:-23px;top:50%;transform:translateY(-50%);width:12px;height:12px;border-radius:50%;background:#9fb2c2;border:3px solid white;box-shadow:0 0 0 1px #9fb2c2}
+  .level.critical{border-color:#e7abab;background:#fff5f3}.level.critical:before{background:var(--bear);box-shadow:0 0 0 1px var(--bear)}
+  .level.support{border-color:#abd4c9;background:#f2fbf8}.level.support:before{background:var(--bull);box-shadow:0 0 0 1px var(--bull)}
+  .level b{font-size:17px}
+  .level span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+
+  .mini-chart{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .metricbox{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+  .metricbox h3{margin:0 0 10px;font-size:16px}
+  .compare{display:grid;gap:8px}
+  .compare-row{display:grid;grid-template-columns:70px 1fr 70px;gap:10px;align-items:center;font-size:13px}
+  .track{height:12px;background:#eaf0f4;border-radius:8px;overflow:hidden}
+  .fill{height:100%;background:var(--neutral)}
+  .physical-note{margin-top:12px;padding:12px 14px;background:#edf5fa;border-radius:12px;color:#315d5a;font-weight:700;line-height:1.5}
+
+  .relation{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .relation-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px}
+  .relation-card h3{margin:0 0 10px;font-size:17px}
+  .relation-row{display:grid;grid-template-columns:1fr 34px 1fr;gap:8px;align-items:center}
+  .relation-box{padding:12px;border-radius:11px;text-align:center;background:#f7f9fb;border:1px solid var(--line);font-size:13px;font-weight:800}
+  .relation-arrow{text-align:center;color:#91a5b5;font-size:20px;font-weight:900}
+
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch}
+  .flow .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;position:relative}
+  .flow .step:not(:last-child):after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:#91a5b5;font-size:22px;font-weight:900;z-index:2}
+  .step b{display:block;margin-bottom:4px}.step span{font-size:13px;color:var(--muted)}
+
+  .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .event{border-top:4px solid #9aaebe;background:#fff;border-radius:10px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px}
+  .event.red{border-top-color:var(--bear)} .event.green{border-top-color:var(--bull)}
+  .event time{font-size:11px;color:var(--muted);font-weight:800}
+  .event b{display:block;margin:5px 0;font-size:14px}.event p{font-size:12px;color:var(--muted);margin:0;line-height:1.4}
+
+  .glossary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  summary{cursor:pointer;font-weight:800}
+  details p{color:var(--muted);font-size:13px;line-height:1.5}
+
+  .checklist{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .check{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;gap:10px;align-items:flex-start}
+  .check input{margin-top:3px}
+  .final{background:var(--brand-dark);color:#fff;border-radius:18px;padding:24px}
+  .final h2{margin:0 0 8px}.final p{margin:0;color:#dbe8f1;line-height:1.6}
+  .source{font-size:12px;color:#7d8b98;margin-top:12px}
+  footer{padding:30px 22px 50px;text-align:center;color:#7b8b99;font-size:12px}
+
+
+    .brand-rule{height:4px;background:linear-gradient(90deg,var(--brand) 0 58%,var(--metal) 58% 72%,transparent 72%);border-radius:99px;margin:0 0 20px;width:150px}
+  .auricchio-kicker{display:flex;align-items:center;gap:10px;color:var(--brand-dark);font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+  .auricchio-kicker:before{content:"";width:26px;height:3px;background:var(--brand);border-radius:99px}
+  .industrial-band{border:1px solid #d9e2e1;background:linear-gradient(135deg,#273b3d 0%,#3c5052 52%,#6f7d7f 52%,#889497 100%);border-radius:16px;padding:18px;color:white;position:relative;overflow:hidden}
+  .industrial-band:after{content:"";position:absolute;right:-30px;top:-55px;width:180px;height:180px;border:32px solid rgba(255,255,255,.07);transform:rotate(35deg)}
+  .industrial-band b{position:relative;z-index:2;font-size:18px}.industrial-band p{position:relative;z-index:2;color:#e5eeee;margin:6px 0 0;max-width:760px;line-height:1.5}
+  .card,.starter,.question-card,.guided-panel,.guided-menu,.metricbox,.relation-card,.path,.demand-card,.source-panel,.memory,.evidence{border-color:#dfe6e5}
+  .tag{background:var(--brand-soft);color:var(--brand-dark)}
+  .seg.active{background:var(--brand-dark);border-color:var(--brand-dark)}
+  .guided-menu button.active{background:var(--brand-soft);color:var(--brand-dark)}
+  .block .num{background:var(--brand)}
+  .physical-note,.insight{background:var(--brand-soft);color:#315d5a}
+  .final{background:linear-gradient(135deg,var(--brand-dark),#2e4648)}
+  .final p{color:#e8f3f2}
+  .level.support{border-color:#a8d5cf;background:#f0f9f7}
+  .level.critical{border-color:#e5b3ad;background:#fff4f2}
+  .fact{color:#256b67;background:#eaf7f5;border-color:#b9ddd9}
+  .interp{color:#6a5b2a;background:#fff8e8;border-color:#e7d79e}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  @media(max-width:900px){
+    .cards4,.timeline,.memory3{grid-template-columns:repeat(2,1fr)}
+    .columns,.level-wrap,.balance,.starter-grid,.guided,.relation{grid-template-columns:1fr}
+    .guided-menu{position:static;display:flex;overflow:auto}
+    .guided-menu button{min-width:180px}
+    .flow{grid-template-columns:1fr 1fr}.flow .step:after{display:none}
+    .checklist,.glossary{grid-template-columns:1fr 1fr}
+    .four-blocks{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{align-items:flex-start;flex-direction:column;gap:8px}
+    .hero .wrap{padding-top:36px}
+    .cards4,.timeline,.flow,.checklist,.glossary,.mini-chart,.memory3,.four-blocks{grid-template-columns:1fr}
+    .question-card{grid-template-columns:1fr}
+    .cause{grid-template-columns:1fr}
+    .cause .arrow{transform:rotate(90deg)}
+  }
+  .impact-badge{font-size:11px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 8px;background:#eef3f7;color:#496277;border:1px solid #d7e1e8}
+  .driver-top-right{display:flex;align-items:center;gap:8px}
+  .evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .evidence{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .evidence h3{margin:0 0 8px;font-size:17px}
+  .evidence p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .big-callout{background:linear-gradient(180deg,#ffffff 0%,#f6f9fb 100%);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .big-callout h3{margin:0 0 10px;font-size:22px}
+  .big-callout p{margin:0;color:var(--muted);line-height:1.6}
+  .two-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .path{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .path h3{margin:0 0 10px;font-size:17px}
+  .path ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.65;font-size:13px}
+  .data-table{width:100%;border-collapse:collapse;font-size:13px}
+  .data-table th,.data-table td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .data-table th{color:#5b7184;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+  .data-table tr:last-child td{border-bottom:0}
+  .note-box{padding:13px 15px;border:1px dashed #b9c8d4;border-radius:12px;background:#fbfcfd;color:#5e7283;font-size:13px;line-height:1.55}
+  .source-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .source-panel summary{font-weight:850}
+  .source-panel p,.source-panel li{font-size:13px;color:var(--muted);line-height:1.55}
+  .signal-row{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;margin:9px 0}
+  .signal-name{font-weight:800;font-size:13px}
+  .signal-track{height:10px;background:#edf1f4;border-radius:99px;overflow:hidden}
+  .signal-fill{height:100%;border-radius:99px}
+  .signal-bear{background:var(--bear)} .signal-bull{background:var(--bull)} .signal-neutral{background:#8ca0b2}
+  .signal-label{text-align:right;font-size:12px;color:var(--muted);font-weight:800}
+  .demand-map{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .demand-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .demand-card h3{margin:0 0 6px;font-size:17px}
+  .demand-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+  .dot-red{background:var(--bear)} .dot-green{background:var(--bull)} .dot-gray{background:#8ca0b2}
+
+  @media(max-width:980px){
+    .topbar .wrap{min-height:70px;padding:10px 18px}
+    .menu-toggle{display:block}
+    .nav-shell{position:relative}
+    .main-nav{display:none;position:absolute;right:0;top:48px;width:230px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);flex-direction:column;align-items:stretch;z-index:40}
+    .main-nav.open{display:flex}
+    .main-nav>a,.more-menu>summary{padding:11px 12px}
+    .more-dropdown{position:static;width:auto;margin:4px 0 0;box-shadow:none;border:0;border-left:2px solid var(--brand-soft);border-radius:0;padding:2px 0 2px 8px}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{flex-direction:row;align-items:center;gap:12px}
+    .brand-name{font-size:17px}
+    .brand-sub{font-size:9px;letter-spacing:.12em}
+    .brand-accent{height:34px}
+    .main-nav{right:-2px;width:min(250px,calc(100vw - 28px))}
+  }
+
+
+  .flow.zinc-flow{grid-template-columns:repeat(6,1fr)}
+  .timeline.zinc-timeline{grid-template-columns:repeat(11,1fr)}
+  .market-conflict{display:grid;grid-template-columns:1fr 52px 1fr;gap:12px;align-items:stretch}
+  .market-conflict .versus{display:grid;place-items:center;color:var(--muted);font-weight:900;font-size:12px;letter-spacing:.08em}
+  .rating-note{margin-top:12px;padding:13px 15px;border-left:4px solid var(--brand);background:var(--brand-soft);border-radius:10px;color:#315d5a;font-size:13px;line-height:1.55}
+  @media(max-width:900px){
+    .flow.zinc-flow,.timeline.zinc-timeline{grid-template-columns:1fr 1fr}
+    .market-conflict{grid-template-columns:1fr}
+    .market-conflict .versus{min-height:28px}
+  }
+  @media(max-width:560px){
+    .flow.zinc-flow,.timeline.zinc-timeline{grid-template-columns:1fr}
+  }
+
+.timeline.zinc-timeline{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.compare-row{grid-template-columns:minmax(68px,auto) minmax(0,1fr) minmax(72px,auto)}.compare-row b{text-align:right}.section-head>div,.grid>*,.flow>*,.metricbox{min-width:0}section[id]{scroll-margin-top:95px}@media(max-width:560px){.timeline.zinc-timeline,.evidence-grid,.two-paths,.demand-map{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.guided-menu{max-width:calc(100vw - 44px)}.compare-row{font-size:12px}.nav-shell{min-width:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap">
+<a aria-label="Auricchio Market Intelligence" class="brand-lockup" href="#comece">
+<span aria-hidden="true" class="brand-accent"></span>
+<span class="brand-copy">
+<span class="brand-name">AURICCHIO</span>
+<span class="brand-sub">Market Intelligence · Zinco</span>
+</span>
+</a>
+<div class="nav-shell">
+<button aria-controls="mainNav" aria-expanded="false" class="menu-toggle" type="button">Menu</button>
+<nav class="main-nav" id="mainNav">
+<a class="primary-nav" href="#guia">Visão geral</a>
+<a href="#macro">Macro</a>
+<a href="#niveis">Técnico</a>
+<a href="#fisico">Físico</a>
+<a href="#oferta">Oferta</a>
+<a href="#demanda">Demanda</a>
+<details class="more-menu">
+<summary>Mais</summary>
+<div class="more-dropdown">
+<a href="#panorama">Panorama</a>
+<a href="#forcas">Forças</a>
+<a href="#posicionamento">Fundos</a>
+<a href="#timeline">Linha do tempo</a>
+<a href="#glossario">Glossário</a>
+<a href="#fontes">Fontes e limites</a>
+</div>
+</details>
+</nav>
+</div>
+</div>
+</header>
+<div class="hero">
+<div class="wrap">
+<div class="brand-rule"></div>
+<div class="eyebrow">AURICCHIO · MARKET INTELLIGENCE · LME · 30 NOVEMBRO 2026</div>
+<h1>A parada de Budel pode transformar a recuperação do zinco em algo maior?</h1>
+<div class="lede">O zinco abriu em <b>US$ 3.565/t</b> e recuperou para cerca de <b>US$ 3.580/t</b>, testando a 200 DMA. A paralisação anunciada de Budel, TCs mais negativos e prêmios europeus firmes reforçam o suporte de oferta. <b>A estrutura de médio prazo ainda é bearish</b>, com demanda chinesa fraca e política monetária restritiva.</div>
+<div class="hero-actions">
+<button class="primary" onclick="document.querySelector('#guia').scrollIntoView()">Entender em 5 minutos</button>
+<button onclick="document.querySelector('#panorama').scrollIntoView()">Ir direto aos dados</button>
+<button onclick="exportResumo()">↓ Exportar resumo</button>
+</div>
+</div>
+</div>
+<div class="question">
+<div class="question-card">
+<div>
+<h2>Pergunta simples</h2>
+<p>Por que o preço sobe enquanto o backwardation diminui? O mercado pode estar reavaliando a oferta futura, não apenas a entrega imediata.</p>
+</div>
+<div class="tag">RELATÓRIO-BASE · 30/11/2026 · DIÁRIO</div>
+</div>
+</div>
+<main>
+<section style="margin-top:8px">
+<div class="industrial-band">
+<b>Inteligência de mercado aplicada à cadeia de metais não ferrosos</b>
+<p>Leitura dos drivers de preço, concentrado, fundições, estoques, exportações e demanda do zinco para apoiar acompanhamento de mercado e tomada de decisão.</p>
+</div>
+</section>
+<section id="comece">
+<div class="starter">
+<div class="starter-grid">
+<div>
+<div class="eyebrow">Antes de analisar os gráficos</div>
+<h3>Da escassez de concentrado à restrição de metal refinado</h3>
+<p>A parada anunciada de Budel torna concreto um risco que aparecia nos relatórios anteriores. O físico ganha um novo vetor de oferta, mas o preço ainda precisa recuperar referências técnicas para confirmar uma mudança de tendência.</p>
+</div>
+<div class="four-blocks">
+<div class="block"><div class="num">1</div><b>Técnico</b><span>Preço, médias móveis, RSI e recuperação do canal.</span></div>
+<div class="block"><div class="num">2</div><b>Macro</b><span>Fed, juros, dólar e emprego nos EUA.</span></div>
+<div class="block"><div class="num">3</div><b>Físico</b><span>Estoques, Cash–3M e prêmios regionais.</span></div>
+<div class="block"><div class="num">4</div><b>Oferta &amp; demanda</b><span>Concentrado, fundições, exportações chinesas e consumo.</span></div>
+</div>
+</div>
+</div>
+</section>
+<section id="guia">
+<div class="section-head">
+<div>
+<h2>Entenda este relatório em 5 minutos</h2>
+<p>Uma leitura guiada para quem não abriu o documento original.</p>
+</div>
+</div>
+<div class="guided">
+<div class="guided-menu">
+<button class="active" data-step="0">1. O que aconteceu?</button>
+<button data-step="1">2. Por que importa?</button>
+<button data-step="2">3. O que segura?</button>
+<button data-step="3">4. O que pode mudar?</button>
+<button data-step="4">5. O que acompanhar?</button>
+</div>
+<div class="guided-panel" id="guidedPanel"></div>
+</div>
+</section>
+<section>
+<div class="section-head">
+<div>
+<h2>Se você lembrar de apenas 3 coisas</h2>
+<p>Essa é a versão de memória do relatório.</p>
+</div>
+</div>
+<div class="memory3"><div class="memory"><strong>01</strong><b>Budel: restrição anunciada</b><p>315 mil t/ano de capacidade; perda efetiva depende da duração e utilização anterior.</p></div><div class="memory"><strong>02</strong><b>Preço testa a 200 DMA</b><p>US$ 3.576/t é a referência imediata. RSI sobe a 46, mas ainda abaixo de 50.</p></div><div class="memory"><strong>03</strong><b>Oferta, não demanda</b><p>Prêmio europeu sobe e Shanghai fica estável; o backwardation recua para US$ 112/t.</p></div></div>
+</section>
+<section id="evidencias">
+<div class="section-head">
+<div><h2>Como ler as afirmações do observatório</h2><p>Nem tudo tem o mesmo grau de certeza.</p></div>
+</div>
+<div class="evidence-grid">
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label fact">Fato</span></div>
+<h3>O relatório observou</h3>
+<p>A Nyrstar anunciou parada a partir de 30/11; TC CIF China: −US$ 175/t (ponto médio, 27/11).</p>
+</div>
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label interp">Interpretação</span></div>
+<h3>O que isso pode significar</h3>
+<p>A alta com spread em queda é compatível com preocupação sobre oferta futura; não prova causalidade exclusiva.</p>
+</div>
+<div class="evidence">
+<div class="mini-labels" style="margin-top:0"><span class="label hyp">Hipótese / risco</span></div>
+<h3>O que ainda precisa acontecer</h3>
+<p>A perda efetiva de metal de Budel e a capacidade chinesa de compensá-la ainda dependem de dados futuros.</p>
+</div>
+</div>
+</section>
+<section id="mensal">
+<div class="section-head"><div><h2>Lente mensal — contexto estrutural de 25/11</h2><p>Relatório mensal de 25/11: camada estrutural distinta do diário de 30/11.</p></div></div>
+<div class="grid cards4">
+<div class="card"><small>Curto prazo mensal</small><div class="value bear">Bearish</div><p>A deterioração técnica de novembro continua compatível com a leitura diária atual.</p></div>
+<div class="card"><small>Médio prazo mensal</small><div class="value bear">Bearish</div><p>A postura tática continua cautious-to-bearish enquanto a base não for reconstruída.</p></div>
+<div class="card"><small>Longo prazo mensal</small><div class="value bull">Bullish</div><p>O painel mensal ainda preserva viés bullish de longo prazo.</p></div>
+<div class="card"><small>Gatilho mensal</small><div class="value">~US$ 3.450</div><p>A perda desse nível foi destacada em 25/11 como risco de correção mais profunda.</p></div>
+</div>
+<div class="rating-note"><b>Separação de horizontes:</b> o diário de 30/11 indica curto neutro, médio bearish e longo neutro; o mensal de 25/11 mantém curto e médio bearish, longo bullish. Referências mensais: US$ 3.236/t (20 MMA) e US$ 3.024,50/t (mínima anual).</div>
+</section>
+<section id="panorama">
+<div class="section-head">
+<div><h2>Panorama do mercado</h2><p>Selecione o horizonte para mudar a leitura.</p></div>
+<div class="controls">
+<button class="seg active" data-h="curto">Curto prazo</button>
+<button class="seg" data-h="medio">Médio prazo</button>
+<button class="seg" data-h="longo">Longo prazo</button>
+</div>
+</div>
+<div class="grid cards4" id="horizonCards"></div>
+<div class="rating-note"><b>Nota de leitura:</b> o painel diário muda o curto prazo de bearish para neutro. A estrutura de médio prazo permanece bearish. O viés mensal de longo prazo bullish é apresentado separadamente.</div>
+</section>
+<section id="forcas">
+<div class="section-head">
+<div><h2>O que está puxando o mercado?</h2><p>Clique em cada driver para entender fato, leitura e limitação.</p></div>
+</div>
+<div class="grid columns">
+<div class="card">
+<small>Pressiona o preço</small>
+<div class="driver-list" id="bearDrivers"></div>
+</div>
+<div class="card">
+<small>Dá suporte ao preço</small>
+<div class="driver-list" id="bullDrivers"></div>
+</div>
+</div>
+<div class="market-conflict" style="margin-top:14px">
+<div class="card">
+<small>Pressão visível</small>
+<div class="value bear">Canal rompido + demanda fraca</div>
+<p>Preço ainda abaixo do canal e das médias de 20, 50 e 100 dias. Fed restritivo e PMI chinês abaixo de 50 limitam a convicção.</p>
+</div>
+<div class="versus">VERSUS</div>
+<div class="card">
+<small>Contrapeso</small>
+<div class="value bull">Budel + concentrado apertado</div>
+<p>A parada anunciada, TCs mais negativos e prêmio europeu maior reforçam o risco de disponibilidade futura.</p>
+</div>
+</div>
+</section>
+<section id="macro"><div class="section-head"><div><h2>Macro: emprego dos EUA é o próximo teste</h2><p>Expectativas monetárias seguem restritivas, segundo o relatório.</p></div></div><div class="big-callout" style="margin-top:14px"><h3>Fed: 99% de probabilidade precificada</h3><p>Em 30/11, o mercado atribuía cerca de 99% de probabilidade a uma alta de 25 pontos-base em dezembro. Trata-se de expectativa de mercado, não decisão confirmada.</p></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Cenário favorável</small><div class="value">Desaceleração moderada</div><p>Emprego e salários mais fracos podem aliviar expectativas de aperto futuro e ajudar metais.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div><div class="card"><small>Cenário desfavorável</small><div class="value">Dados extremos</div><p>Emprego forte pode pressionar juros e dólar; desaceleração acentuada pode levantar preocupações sobre demanda industrial.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div></div><div class="note-box" style="margin-top:12px">O relatório aponta a divulgação de emprego dos EUA na sexta-feira como principal catalisador da semana. Não informa novo valor do DXY.</div></section>
+<section id="niveis">
+<div class="section-head">
+<div><h2>Preço e níveis que mudam a narrativa</h2><p>Zinco LME 3M, em US$/t. Abertura 3.565; reação a ~3.580 (intradiária).</p></div>
+<div class="controls"><button class="seg active" data-s="base">Cenário-base</button><button class="seg" data-s="bear">Se enfraquecer</button><button class="seg" data-s="bull">Se recuperar</button></div>
+</div>
+<div class="level-wrap">
+<div class="card">
+<div class="level-ladder"><div class="level-line"></div><div class="level"><b>US$ 3.700–3.740</b><span>Piso rompido do canal + 50/100 DMA. Recuperação dessa região desafia a estrutura bearish.</span></div><div class="level"><b>US$ 3.638–3.640</b><span>20 DMA descendente; superar a faixa de 3.620–3.640 reforça a reação.</span></div><div class="level"><b>US$ 3.590–3.620</b><span>Máxima do dia e pico da recuperação de sexta-feira.</span></div><div class="level"><b>US$ 3.576</b><span>200 DMA: fechamento sustentado acima fortalece estabilização.</span></div><div class="level critical"><b>US$ 3.545–3.575</b><span>Primeiro suporte: mínima do dia e região da 200 DMA.</span></div><div class="level"><b>US$ 3.500</b><span>Suporte psicológico.</span></div><div class="level"><b>US$ 3.390–3.430</b><span>Mínimas da semana anterior.</span></div><div class="level support"><b>US$ 3.350</b><span>Suporte inferior.</span></div></div>
+</div>
+<div class="card">
+<small>Leitura do cenário</small>
+<div class="value" id="scenarioTitle">Estabilização em teste</div>
+<p id="scenarioText">Manter a 200 DMA em US$ 3.576 e superar US$ 3.620–3.640 reforça a recuperação; o canal rompido ainda limita a tese de reversão.</p>
+<div class="mini-labels"><span class="label interp">Interpretação</span></div>
+</div>
+</div>
+<div class="grid columns" style="margin-top:14px"><div class="card"><small>RSI · 26 → 30/11</small><div class="value">36 → 46</div><p>Melhora do momentum; abaixo de 50 ainda não há controle bullish.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Estocásticos · 30/11</small><div class="value">45 / 31</div><p>Linha rápida acima da lenta, favorecendo reação corretiva.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div></section>
+<section id="fisico"><div class="section-head"><div><h2>Mercado físico: estoques caem, spread estreita</h2><p>Dados oficiais e estoques de 27/11; prêmios citados na edição de 30/11.</p></div></div><div class="grid cards4" style="margin-top:14px"><div class="card"><small>LME · 27/11</small><div class="value bull">143.050 t</div><p>−2.625 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>SHFE · 27/11</small><div class="value bull">105.543 t</div><p>−5.733 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>LME + SHFE</small><div class="value bull">248.593 t</div><p>−8.358 t na semana.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Cash–3M · 27/11</small><div class="value">US$ 112/t</div><p>Cash: 3.677; 3M: 3.565. Backwardation permanece, mas estreita.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="mini-chart" style="margin-top:14px"><div class="metricbox"><h3>Estoques combinados (t)</h3><div class="compare"><div class="compare-row"><span>20/nov</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>256.951</b></div><div class="compare-row"><span>27/nov</span><div class="track"><div class="fill" style="width:96.75%"></div></div><b>248.593</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="metricbox"><h3>Backwardation (US$/t)</h3><div class="compare"><div class="compare-row"><span>20/nov</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>167,50</b></div><div class="compare-row"><span>25/nov</span><div class="track"><div class="fill" style="width:75.52%"></div></div><b>126,50</b></div><div class="compare-row"><span>27/nov</span><div class="track"><div class="fill" style="width:66.87%"></div></div><b>112,00</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="mini-chart" style="margin-top:14px"><div class="metricbox"><h3>Rotterdam duty-paid FCA (US$/t)</h3><div class="compare"><div class="compare-row"><span>Anterior 2</span><div class="track"><div class="fill" style="width:91.04%"></div></div><b>305</b></div><div class="compare-row"><span>Anterior 1</span><div class="track"><div class="fill" style="width:95.52%"></div></div><b>320</b></div><div class="compare-row"><span>Último</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>335</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="metricbox"><h3>Shanghai CIF (US$/t)</h3><div class="compare"><div class="compare-row"><span>Último</span><div class="track"><div class="fill" style="width:100.00%"></div></div><b>117,50</b></div></div><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Aperto regional, não aceleração do squeeze</h3><p>Rotterdam sobe a US$ 335/t e Shanghai permanece em US$ 117,50/t. A alta do preço com backwardation menor é compatível com preocupação sobre oferta futura, mais do que agravamento da entrega imediata. Prêmios têm bases comerciais distintas.</p></div><div class="note-box" style="margin-top:12px">Estoques de bolsa não são estoques globais; retiradas podem refletir exportações ou transferências. O relatório não fornece datas exatas das três avaliações de Rotterdam.</div></section>
+<section id="oferta"><div class="section-head"><div><h2>Oferta: Budel transforma risco em paralisação anunciada</h2><p>A cadeia de concentrado e refino ganha um evento concreto, mas a tonelagem perdida ainda é desconhecida.</p></div></div><div class="flow zinc-flow"><div class="step"><b>Mineração</b><span>Concentrado segue escasso.</span></div><div class="step"><b>Concentrado</b><span>TC médio −US$ 175/t.</span></div><div class="step"><b>Fundições</b><span>Custos e margens pressionados.</span></div><div class="step"><b>Budel</b><span>Parada anunciada a partir de 30/11.</span></div><div class="step"><b>Mercado</b><span>Prêmio europeu mais firme.</span></div><div class="step"><b>Preço</b><span>Suporte à recuperação, ainda corretiva.</span></div></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Nyrstar · Budel</small><div class="value">315 mil t/ano</div><p>Capacidade nominal; operação considerada economicamente inviável por energia cara e mercado desfavorável. Revisão estratégica em curso.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>TC CIF China · 27/11</small><div class="value bull">−US$ 195 a −155/t</div><p>Ponto médio −175, ante −160 em 13/11 (faixa −175 a −145).</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Capacidade não é perda efetiva</h3><p>A quantidade de produção não realizada dependerá da taxa de utilização anterior e da duração da parada. TCs negativos pressionam fundições que compram no spot; subprodutos, hedge e contratos podem alterar a economia individual.</p></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>Exportações líquidas China</small><div class="value">21.875 t</div><p>Outubro, ante cerca de 69.800 t em setembro.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>Possível compensação</small><div class="value">Ainda incerta</div><p>Preços mais altos em Londres podem incentivar novas exportações, mas os fluxos de outubro não determinam os atuais.</p><div class="mini-labels"><span class="label hyp">Hipótese</span></div></div></div></section>
+<section id="demanda"><div class="section-head"><div><h2>Demanda: recuperação é puxada pela oferta</h2><p>Os indicadores chineses ainda não confirmam uma retomada ampla de consumo.</p></div></div><div class="grid columns" style="margin-top:14px"><div class="card"><small>PMI manufatura · novembro</small><div class="value bear">49,4</div><p>Ante 49,3 em outubro; ainda abaixo de 50.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div><div class="card"><small>PMI não manufatureiro</small><div class="value bear">49,7</div><p>Estável; novas encomendas e pedidos de exportação fracos, segundo o relatório.</p><div class="mini-labels"><span class="label fact">Fato</span></div></div></div><div class="big-callout" style="margin-top:14px"><h3>Preço mais alto não significa consumo mais forte</h3><p>O prêmio de Shanghai permaneceu estável, enquanto Rotterdam subiu. A divergência é compatível com restrição regional de oferta. PMI é indicador de atividade, não tonelagem de zinco consumida.</p></div><div class="note-box" style="margin-top:12px">Não há atualização setorial de consumo de zinco por galvanização, construção ou automóveis.</div></section>
+<section id="posicionamento">
+<div class="section-head"><div><h2>Posicionamento de fundos: último contexto disponível</h2><p>O relatório de 30/11 não atualiza posições. Contexto histórico: semana até 20/11, publicado em 26/11.</p></div></div>
+<div class="grid cards4">
+<div class="card"><small>Gross longs</small><div class="value bear">102.777</div><p>Queda semanal de 7.425 lots.</p></div>
+<div class="card"><small>Gross shorts</small><div class="value">71.321</div><p>Queda de 2.132 lots.</p></div>
+<div class="card"><small>Net long</small><div class="value bear">31.455</div><p>Queda de 5.293 lots.</p></div>
+<div class="card"><small>Leitura histórica</small><div class="value bear">Long liquidation</div><p>Redução de exposição bullish continua maior que o short-covering.</p></div>
+</div>
+<div class="note-box" style="margin-top:12px"><b>Limite:</b> estes dados antecedem o movimento abaixo de US$ 3.400 e a recuperação atual. Não permitem atribuir a alta de 30/11 a fresh longs ou short covering. O net long de 31.455 é o valor publicado; a diferença aritmética entre os gross longs e shorts é 31.456 (divergência de 1 lote na fonte).</div>
+</section>
+<section id="timeline">
+<div class="section-head"><div><h2>Como a narrativa do zinco mudou</h2><p>O objetivo é acompanhar a tese, não apenas acumular relatórios.</p></div></div>
+<div class="timeline zinc-timeline">
+<div class="event red"><time>01 OUT</time><b>Macro pressiona</b><p>Pullback ganha força, embora concentrado apertado ainda sustente o médio prazo.</p></div>
+<div class="event red"><time>23 OUT</time><b>US$ 3.650 em teste</b><p>Estoques LME sobem e fundos adicionam shorts.</p></div>
+<div class="event green"><time>26 OUT</time><b>Dip-buying aparece</b><p>Backwardation e concentrado apertado dão suporte à recuperação.</p></div>
+<div class="event green"><time>27 OUT</time><b>Correção, não reversão</b><p>Fastmarkets vê boa chance de a tendência de alta continuar viva.</p></div>
+<div class="event red"><time>03 NOV</time><b>US$ 3.900 falha</b><p>Recuperação trava apesar de retiradas contínuas de estoque.</p></div>
+<div class="event"><time>16 NOV</time><b>Suporte em teste</b><p>Concentrado apertado e estoques recuando sustentam tese de correção.</p></div><div class="event red"><time>17 NOV</time><b>No limite técnico</b><p>LME recebe +7.100 t líquidas, mas backwardation amplia; US$ 3.650 continua decidindo a tese.</p></div>
+<div class="event red"><time>18 NOV</time><b>Topping pattern</b><p>Curva segue apertada, mas outright price perde resposta; painel passa a curto e médio bearish.</p></div>
+<div class="event red"><time>19 NOV</time><b>Channel breakdown</b><p>Preço cai abaixo da 200 DMA e do canal; macro hawkish + long liquidation passam a dominar.</p></div>
+<div class="event green"><time>23 NOV</time><b>Busca por base</b><p>Compradores aparecem abaixo de US$ 3.500; físico aperta, mas reversão ainda não é confirmada.</p></div>
+<div class="event red"><time>25 NOV</time><b>Lente mensal cautelosa</b><p>Falha acima de US$ 4.000 reforça viés cautious-to-bearish; perda de US$ 3.450 aumenta risco de correção profunda.</p></div>
+<div class="event green"><time>26 NOV</time><b>Oversold rebound</b><p>Preço reage de US$ 3.430–3.470, mas backwardation estreita e fundos seguem liquidando longs.</p></div>
+<div class="event green"><time>30 NOV</time><b>Budel anuncia parada</b><p>Oferta sustenta reação; curto prazo neutro e teste da 200 DMA, sem reversão confirmada.</p></div></div>
+</section>
+<section id="glossario">
+<div class="section-head"><div><h2>Glossário que vale memorizar</h2><p>Abra apenas o termo que precisar.</p></div></div>
+<div class="glossary">
+<details><summary>Backwardation</summary><p>O metal para entrega imediata vale mais do que o contrato futuro. Normalmente indica maior urgência por disponibilidade agora.</p></details>
+<details><summary>Topping pattern</summary><p>Estrutura que sugere possível formação de topo após uma tendência de alta. Não confirma reversão sozinha; precisa de rompimentos e continuidade para ganhar validade.</p></details>
+<details><summary>Channel breakdown</summary><p>Rompimento para baixo do canal de tendência. Neste caso, recuperação rápida para dentro dele pode caracterizar falso rompimento.</p></details>
+<details><summary>Oversold</summary><p>Indicadores mostram pressão vendedora muito avançada. Pode abrir espaço para rebound, mas não confirma reversão por si só.</p></details>
+<details><summary>Treatment Charge (TC)</summary><p>Taxa ligada ao processamento de concentrado por uma fundição. TC muito negativo sinaliza forte competição por matéria-prima e pior economia para smelters que compram concentrado.</p></details>
+<details><summary>Descending triangle</summary><p>Formação técnica com suporte horizontal e topos descendentes. A perda do suporte pode reforçar uma leitura baixista, mas não é garantia de queda.</p></details>
+<details><summary>HSL</summary><p>Horizontal Support Line: linha horizontal onde compradores já apareceram e o preço encontrou suporte.</p></details>
+<details><summary>DTL</summary><p>Downtrend Line: linha de tendência descendente. Enquanto o preço não a supera, ela pode funcionar como resistência.</p></details>
+<details><summary>Dip-buying</summary><p>Compradores entram após uma queda por considerarem o preço atrativo. Isso não confirma sozinho que a correção terminou.</p></details>
+<details><summary>Long liquidation</summary><p>Quem estava comprado encerra posições, podendo pressionar o preço para baixo.</p></details>
+<details><summary>Short covering</summary><p>Quem estava vendido recompra para fechar a posição; pode gerar alta sem representar nova convicção bullish.</p></details>
+<details><summary>Outright price</summary><p>O preço do metal em si, separado da estrutura da curva e dos spreads físicos.</p></details>
+<details><summary>Prêmio físico</summary><p>Valor adicional sobre uma referência de preço, em uma região e condição comercial específica.</p></details><details><summary>PMI</summary><p>Indicador de atividade por pesquisa. Acima de 50 indica expansão; abaixo, contração em relação ao mês anterior.</p></details><details><summary>200 DMA</summary><p>Média móvel de 200 dias; referência técnica de tendência, não garantia de suporte.</p></details></div>
+</section>
+<section>
+<div class="section-head"><div><h2>Checklist do analista</h2><p>Cinco sinais para perceber se a tese está mudando.</p></div></div>
+<div class="checklist"><label class="check"><input type="checkbox"/><span>Preço sustenta fechamento acima da 200 DMA (US$ 3.576)?</span></label><label class="check"><input type="checkbox"/><span>Supera US$ 3.620–3.640?</span></label><label class="check"><input type="checkbox"/><span>Qual a duração e perda efetiva de Budel?</span></label><label class="check"><input type="checkbox"/><span>Estoques continuam caindo e backwardation estabiliza?</span></label><label class="check"><input type="checkbox"/><span>Emprego dos EUA e demanda chinesa aliviam a pressão?</span></label></div>
+</section>
+<section id="fontes"><div class="section-head"><div><h2>Fontes e limites</h2><p>Dados do relatório diário, lente mensal e histórico separados.</p></div></div><details class="source-panel" open=""><summary>O que sustenta esta versão</summary><p><b>Relatório-base:</b> Fastmarkets, Rory Deng, “Zinc rebound gains supply support as Budel halts production”, 30/11/2026, 09:30 GMT. P. 1: técnico, Budel e TCs; p. 2: prêmios, estoques, spreads, China, macro e conclusão.</p><p><b>Contexto histórico:</b> diário de 26/11 (fundos até 20/11 e comparação); mensal de 25/11 (horizontes e referências mensais); demais edições na timeline.</p><ul><li>Preço intradiário de 30/11 não é fechamento. Estoques, TC e spread: 27/11.</li><li>Capacidade de Budel não equivale a produção perdida; duração e utilização anterior desconhecidas.</li><li>Posicionamento não atualizado no relatório atual. Não inferimos mudanças pós-20/11.</li><li>Prêmios em bases distintas não são diretamente comparáveis como arbitragem.</li><li>Classificações de impacto são avaliações qualitativas do observatório, não scores calculados.</li><li>Sem atualização de cancelled warrants ou estoque global; dados de comércio de outubro não representam novembro.</li></ul></details></section>
+<section>
+<div class="final">
+<h2>Mensagem final</h2>
+<p><b>A recuperação ganhou suporte de oferta, mas ainda não virou tendência.</b> A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica estável e o backwardation diminui: a reação parece mais ligada ao risco de oferta futura do que à melhora generalizada da demanda. Sustentar US$ 3.576/t e superar US$ 3.620–3.640/t reforça a estabilização; US$ 3.700–3.740/t é o próximo desafio estrutural. Se a reação falhar, US$ 3.500/t volta ao radar. A pergunta decisiva: a oferta restrita será suficiente para sustentar o preço mesmo com consumo fraco?</p>
+</div>
+<div class="source">Base principal: Fastmarkets 30/11/2026. Lente mensal de 25/11 e dados históricos identificados separadamente.</div>
+</section>
+</main>
+<footer><b style="color:var(--brand-dark);letter-spacing:.08em">AURICCHIO</b> · Observatório do Zinco · inteligência de mercado</footer>
+<script>
+const guidedSteps = [{"title": "1. O que aconteceu?", "intro": "O zinco abriu em US$ 3.565/t e recuperou para ~US$ 3.580/t. RSI 46 e estocásticos 45/31 mostram melhora, ainda sem controle comprador.", "chain": ["Reação dos fundos de preço", "Teste da 200 DMA", "Curto prazo neutro"], "insight": "A sessão ainda não confirma fechamento acima da média.", "labels": ["Fato", "Interpretação"]}, {"title": "2. Por que a recuperação ganhou força?", "intro": "Budel anunciou parada de produção por inviabilidade econômica. TCs mais negativos tornam a reposição de metal mais difícil.", "chain": ["Margens pressionadas", "Parada anunciada", "Risco de oferta futura"], "insight": "315 mil t/ano é capacidade, não perda efetiva.", "labels": ["Fato", "Interpretação"]}, {"title": "3. O que está limitando a alta?", "intro": "PMI manufatureiro 49,4 e política monetária restritiva limitam demanda e apetite financeiro. O spread também estreitou.", "chain": ["Demanda fraca", "Fed restritivo", "Convicção limitada"], "insight": "Prêmio europeu maior não prova retomada do consumo global.", "labels": ["Fato", "Interpretação"]}, {"title": "4. O que muda a tese?", "intro": "Sustentar a 200 DMA e superar US$ 3.620–3.640 reforça a recuperação. A zona US$ 3.700–3.740 é o desafio estrutural.", "chain": ["3.576", "3.620–3.640", "3.700–3.740"], "insight": "Se falhar, US$ 3.500 volta ao radar; cenários condicionais.", "labels": ["Interpretação", "Hipótese"]}, {"title": "5. O que acompanhar?", "intro": "Cinco sinais para avaliar a qualidade da recuperação.", "bullets": ["Preço sustenta fechamento acima da 200 DMA (US$ 3.576)?", "Supera US$ 3.620–3.640?", "Qual a duração e perda efetiva de Budel?", "Estoques continuam caindo e backwardation estabiliza?", "Emprego dos EUA e demanda chinesa aliviam a pressão?"], "insight": "Separar melhora técnica de mudança de tendência e medir a restrição real de oferta.", "labels": ["Checklist"]}];
+
+function renderGuided(i){
+  const s=guidedSteps[i];
+  let body=`<h3>${s.title}</h3><div class="intro">${s.intro}</div>`;
+  if(s.chain){
+    body+=`<div class="cause">
+      <div class="box">${s.chain[0]}</div><div class="arrow">→</div>
+      <div class="box">${s.chain[1]}</div><div class="arrow">→</div>
+      <div class="box">${s.chain[2]}</div>
+    </div>`;
+  }
+  if(s.bullets){
+    body+=`<div class="card" style="box-shadow:none"><ol style="margin:0;padding-left:20px;color:#526779;line-height:1.8">${s.bullets.map(x=>`<li>${x}</li>`).join("")}</ol></div>`;
+  }
+  body+=`<div class="insight">${s.insight}</div>`;
+  body+=`<div class="mini-labels">${s.labels.map(x=>`<span class="label ${x==="Fato"?"fact":x==="Interpretação"?"interp":x==="Hipótese"?"hyp":"fact"}">${x}</span>`).join("")}</div>`;
+  document.getElementById("guidedPanel").innerHTML=body;
+}
+renderGuided(0);
+
+document.querySelectorAll("[data-step]").forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll("[data-step]").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  renderGuided(Number(btn.dataset.step));
+});
+
+const horizonData = {"curto": [["Viés diário", "Neutro", "Painel de 30/11; recuperação em teste.", ""], ["Gatilho", "US$ 3.576", "200 DMA; sustentação reforça estabilização.", ""], ["Suporte", "Budel", "Parada anunciada dá suporte à oferta.", "bull"], ["Pergunta", "3.620–3.640?", "Superação melhora a reação.", ""]], "medio": [["Viés diário", "Bearish", "Canal ainda rompido.", "bear"], ["Pressão", "Demanda fraca", "PMI manufatureiro abaixo de 50.", "bear"], ["Contrapeso", "TC −US$ 175/t", "Ponto médio de 27/11.", "bull"], ["Pergunta", "3.700–3.740?", "Recuperar canal desafia a estrutura.", ""]], "longo": [["Viés diário", "Neutro", "Painel de 30/11.", ""], ["Contexto mensal", "Bullish", "Painel mensal de 25/11, separado do diário.", "bull"], ["Risco", "Oferta futura", "Duração de Budel e resposta chinesa desconhecidas.", ""], ["Pergunta", "Nova base?", "Ainda falta confirmação estrutural.", ""]]};
+
+const bears = [["Canal rompido", "Alto", "Fato: preço ainda abaixo do canal e médias de 20/50/100 dias. Interpretação: alta corretiva. Limite: recuperação sustentada pode mudar a leitura."], ["Demanda chinesa", "Alto", "Fato: PMI 49,4; novas encomendas fracas. Impacto: limita demanda esperada. Limite: PMI não mede consumo direto de zinco."], ["Fed restritivo", "Médio", "Fato: probabilidade precificada de 99% para +25 bp em dezembro. Impacto: juros podem limitar apetite. Limite: expectativa não é decisão."], ["Backwardation estreitando", "Médio", "Fato: US$ 112/t em 27/11, contra 167,50 em 20/11. Interpretação: menor pressão prompt. Limite: spread permanece positivo."]];
+
+const bulls = [["Budel: parada anunciada", "Alto", "Fato: Nyrstar anuncia parada a partir de 30/11; capacidade 315 mil t/ano. Impacto: possível menor oferta refinada. Limite: perda efetiva desconhecida."], ["TC mais negativo", "Alto", "Fato: ponto médio CIF China −175 em 27/11 vs −160 em 13/11. Impacto: margens sob pressão. Limite: hedge, contratos e subprodutos importam."], ["Estoques de bolsa em queda", "Médio", "Fato: LME+SHFE 248.593 t, −8.358 t semanais. Impacto: menor colchão visível. Limite: transferências não são consumo."], ["Prêmio europeu mais firme", "Médio", "Fato: Rotterdam US$ 335/t vs 320 e 305; Shanghai estável em 117,50. Interpretação: aperto regional. Limite: bases comerciais diferentes."]];
+
+function renderHorizon(h){
+  document.getElementById('horizonCards').innerHTML=horizonData[h].map(x=>`<div class="card"><small>${x[0]}</small><div class="value ${x[3]}">${x[1]}</div><p>${x[2]}</p></div>`).join('');
+}
+function renderDrivers(id, data){
+  document.getElementById(id).innerHTML=data.map(x=>`
+  <div class="driver">
+    <div class="driver-top">
+      <span class="driver-name">${x[0]}</span>
+      <div class="driver-top-right"><span class="impact-badge">Impacto: ${x[1]}</span></div>
+    </div>
+    <div class="detail">${x[2]}</div>
+  </div>`).join('');
+}
+renderHorizon('curto');
+renderDrivers('bearDrivers',bears);
+renderDrivers('bullDrivers',bulls);
+
+document.querySelectorAll('[data-h]').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('[data-h]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderHorizon(btn.dataset.h);
+});
+document.addEventListener('click',e=>{
+  const d=e.target.closest('.driver');
+  if(d) d.classList.toggle('open');
+});
+
+const scenarios = {"base": ["Estabilização em teste", "Manter US$ 3.576 e superar US$ 3.620–3.640 reforça a recuperação, ainda corretiva."], "bear": ["Rejeição da recuperação", "Perder US$ 3.545–3.575 reabre US$ 3.500, depois US$ 3.390–3.430 e suporte inferior US$ 3.350."], "bull": ["Recuperação ganha credibilidade", "Fechamento sustentado acima de US$ 3.576 e superação de US$ 3.620–3.640 abre teste de US$ 3.700–3.740; ainda é preciso recuperar o canal."]};
+document.querySelectorAll('[data-s]').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('[data-s]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const s=scenarios[btn.dataset.s];
+  document.getElementById('scenarioTitle').textContent=s[0];
+  document.getElementById('scenarioText').textContent=s[1];
+});
+
+function exportResumo(){
+  const text="OBSERVATÓRIO DO ZINCO — 30/11/2026\nFonte: Fastmarkets, Rory Deng, 09:30 GMT.\n\nPERGUNTA CENTRAL\nA parada de Budel pode transformar a recuperação do zinco em algo maior?\n\nFATOS\nAbertura US$ 3.565/t; reação ~3.580; RSI 46. Budel: parada anunciada, capacidade 315 mil t/ano. TC médio CIF China −US$ 175/t (27/11). LME 143.050 t; SHFE 105.543 t; total 248.593 t (27/11), −8.358 t/semana. Backwardation US$ 112/t (27/11). Rotterdam US$ 335/t; Shanghai US$ 117,50/t. PMI manufatureiro China 49,4. Fed: 99% de probabilidade precificada de +25 bp.\n\nVIÉS DIÁRIO\nCurto neutro, médio bearish, longo neutro. Mensal 25/11: longo bullish.\n\nNÍVEIS (US$/t)\n3.700–3.740 — Piso rompido do canal + 50/100 DMA. Recuperação dessa região desafia a estrutura bearish.\n3.638–3.640 — 20 DMA descendente; superar a faixa de 3.620–3.640 reforça a reação.\n3.590–3.620 — Máxima do dia e pico da recuperação de sexta-feira.\n3.576 — 200 DMA: fechamento sustentado acima fortalece estabilização.\n3.545–3.575 — Primeiro suporte: mínima do dia e região da 200 DMA.\n3.500 — Suporte psicológico.\n3.390–3.430 — Mínimas da semana anterior.\n3.350 — Suporte inferior.\n\nINTERPRETAÇÃO\nA recuperação ganhou suporte de oferta, mas ainda não virou tendência. A parada anunciada de Budel e os TCs mais negativos mostram como a pressão nas fundições pode alcançar o metal refinado. O prêmio europeu sobe, enquanto Shanghai fica estável e o backwardation diminui: a reação parece mais ligada ao risco de oferta futura do que à melhora generalizada da demanda. Sustentar US$ 3.576/t e superar US$ 3.620–3.640/t reforça a estabilização; US$ 3.700–3.740/t é o próximo desafio estrutural. Se a reação falhar, US$ 3.500/t volta ao radar. A pergunta decisiva: a oferta restrita será suficiente para sustentar o preço mesmo com consumo fraco?\n\nHIPÓTESES E LIMITES\nPerda efetiva de Budel desconhecida; China pode compensar parte da oferta. Fundos não atualizados; último dado publicado em 26/11, semana até 20/11.\n\nCHECKLIST\nPreço sustenta fechamento acima da 200 DMA (US$ 3.576)?\nSupera US$ 3.620–3.640?\nQual a duração e perda efetiva de Budel?\nEstoques continuam caindo e backwardation estabiliza?\nEmprego dos EUA e demanda chinesa aliviam a pressão?";
+  const blob=new Blob([text],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='resumo_observatorio_zinco_30-11-2026.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+</script>
+<script>
+(function(){
+  const btn=document.querySelector('.menu-toggle');
+  const nav=document.querySelector('.main-nav');
+  if(!btn||!nav) return;
+  btn.addEventListener('click',()=>{
+    const open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded',String(open));
+  });
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    nav.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+  }));
+  document.addEventListener('click',(e)=>{
+    if(window.innerWidth<=980 && !e.target.closest('.nav-shell')){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+    }
+  });
+})();
+</script>
+</body>
+</html>
