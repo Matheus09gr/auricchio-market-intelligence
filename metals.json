@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-30",
   "metals": [
     {
       "id": "tin",
@@ -8,10 +8,10 @@
       "english": "Tin",
       "status": "available",
       "path": "./tin/",
-      "last_report": "27/11/2026",
-      "bias": "Neutro-bearish / consolidação",
-      "physical": "Apertado / volátil",
-      "note": "O estanho voltou acima de US$ 40 mil/t e reduziu a pressão imediata, mas a recuperação ainda não confirma reversão. Estoques baixos e backwardation mais firme ajudam, enquanto macro e liquidez mantêm a volatilidade elevada."
+      "last_report": "30/11/2026",
+      "bias": "Bearish / recuperação técnica",
+      "physical": "Apertado / spread moderado",
+      "note": "O repique técnico continua, mas US$ 40.555/t ainda é um teste. Estoques visíveis baixos sustentam o metal; indústria chinesa fraca e dólar forte limitam a recuperação."
     },
     {
       "id": "copper",
