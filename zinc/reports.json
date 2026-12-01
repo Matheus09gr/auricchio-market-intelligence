@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "reports": [
+    {
+      "date": "2026-12-01",
+      "display_date": "01/12/2026",
+      "title": "Zinc find support, fundamentals remain supportive",
+      "file": "./reports/2026-12-01.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "Uma base pode existir sem uma nova tendência de alta. A Fastmarkets considera que uma base se formou perto de US$ 3.400/t, sustentada pela escassez de concentrado, TCs negativos, estoques em queda e backwardation. O retorno a US$ 3.625/t..."
+    },
     {
       "date": "2026-11-30",
       "display_date": "30/11/2026",

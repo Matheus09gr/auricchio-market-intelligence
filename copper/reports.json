@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "reports": [
+    {
+      "date": "2026-12-01",
+      "display_date": "01/12/2026",
+      "title": "final",
+      "file": "./reports/2026-12-01.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre encontra compradores nas quedas, mas ainda enfrenta vendedores na recuperação. A faixa entre US$ 11.571 e 12.637,50/t é a referência imediata da disputa , não um intervalo garantido. A redução do contango é um sinal de alívio do..."
+    },
     {
       "date": "2026-11-30",
       "display_date": "30/11/2026",

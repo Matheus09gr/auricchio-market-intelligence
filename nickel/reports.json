@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "reports": [
+    {
+      "date": "2026-12-01",
+      "display_date": "01/12/2026",
+      "title": "Níquel: base tática e maior cancelamento de warrants exigem confirmação física",
+      "file": "./reports/2026-12-01.html",
+      "bias": "Curto neutro/lateral a mais firme; médio bearish; longo neutro no diário de 01/12; mensal bearish (25/11)",
+      "physical": "LME total 275.604 t em 30/11 sem mudança; warrants cancelados 14.544 t (5,3%) em 25/11 e 53.190 t (19,3%) em 30/11; Cash–3M de -US$ 235/t para -US$ 130/t",
+      "note": "Rory Deng 01/12, fonte principal; William Adams 30/11 e 26/11, histórico; Andy Farida 25/11, leitura mensal. Cancelamento não equivale a retirada. RKAB 2027 e restrições de oferta não confirmadas."
+    },
     {
       "date": "2026-11-30",
       "display_date": "30/11/2026",

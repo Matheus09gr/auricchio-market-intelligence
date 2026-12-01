@@ -403,4 +403,15 @@ const scenarios={"base": ["Estabilização em teste", "Compras abaixo de 11.800 
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 01/12/2026\nFonte: Fastmarkets, James Moore, 01/12, 08:34 GMT.\nPERGUNTA: Compradores voltaram, mas conseguem superar pressão vendedora?\nFATOS: compras abaixo de 11.800/t em 25/11, mínima 11.571; vendas antes de 12.637,50 em 27/11. DXY acima de 104,30; RatingDog PMI 51,6 ante 52,0. LME 336.750 t (data exata não indicada); contango 5,60/t em 30/11; SHFE 35.477 t em 27/11 e backwardation; CME >800 mil t. TC −261,30/t em 27/11. Fundos LME 9.586 lotes em 20/11. Fastmarkets estima superávit 150 mil t em 2026 e déficit 340 mil t em 2027.\nINTERPRETAÇÃO: disputa técnica sem fundo confirmado; físico regionalmente desigual; oferta mineira restrita. Dólar e risco comercial limitam avanço.\nNÍVEIS US$/t: vendas 12.637,50; máxima 2025 12.693; 20 DMA 12.914; 200 DMA 13.573; compras abaixo de 11.800; mínima 11.571; suporte estrutural 11.104.\nHIPÓTESES: superar resistência e formar mínimas ascendentes reforça estabilização; perder 11.571 pode expor 11.104.\nHISTÓRICO: prêmio Xangai 230/t em 27/11, PMI oficial 49,4, Codelco 853 mil t jan–set (−9% a/a), citados em 30/11. Sem novos números desses indicadores.\nPRÓXIMOS DIAS: resistência, mínimos, prêmios, estoques, dólar e demanda.\nLIMITES: sem cotação ao vivo; tarifas são propostas; estoques de bolsa não são globais; sem nova data COT ou RSI numérico. LME estoque sem data exata, contango de 25/11 divergente entre edições.\n";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_01-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-01",
+  "title": "final",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre encontra compradores nas quedas, mas ainda enfrenta vendedores na recuperação. A faixa entre US$ 11.571 e 12.637,50/t é a referência imediata da disputa , não um intervalo garantido. A redução do contango é um sinal de alívio do..."
+}
+</script>
+</body></html>
