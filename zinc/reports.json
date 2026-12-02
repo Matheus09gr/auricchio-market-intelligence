@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "reports": [
+    {
+      "date": "2026-12-02",
+      "display_date": "02/12/2026",
+      "title": "Observatório do Zinco — LME",
+      "file": "./reports/2026-12-02.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "O físico sustenta a recuperação, mas o médio prazo continua vulnerável. O zinco recuperou força no curto prazo, mas ainda não recuperou uma tendência de alta. O death cross de 55/100 dias sinaliza perda de momentum no médio prazo. Budel,..."
+    },
     {
       "date": "2026-12-01",
       "display_date": "01/12/2026",

@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "reports": [
+    {
+      "date": "2026-12-02",
+      "display_date": "02/12/2026",
+      "title": "Níquel: rally RKAB sob escrutínio; recuperação ainda não confirmou restrição real de oferta",
+      "file": "./reports/2026-12-02.html",
+      "bias": "Curto bearish; médio neutral; longo bearish (Andy Farida, 02/12). Histórico 01/12: base tática/lateral a mais firme (Rory Deng).",
+      "physical": "Sem atualização no PDF de 02/12. Em 01/12, warrants cancelados 53.190 t (19,3%) em 30/11; Cash–3M com desconto de US$ 130/t; estoque total LME 275.604 t sem retirada confirmada.",
+      "note": "Research-base Fastmarkets 02/12/2026, Andy Farida; quota RKAB 2026 inicial 260–270 mi t e revisada 290–300 mi t; 2027 ainda não fixada. Gatilho bullish fechamento mensal forte > US$17 mil/t; cenário extremo US$10–12 mil/t condicional."
+    },
     {
       "date": "2026-12-01",
       "display_date": "01/12/2026",

@@ -403,4 +403,15 @@ const scenarios={"base": ["Repique corretivo", "Resistência ainda não recupera
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 02/12/2026\nFonte: Fastmarkets, Rory Deng, 02/12, 09:12 GMT.\nPERGUNTA: O repique é sustentado por novos compradores?\nFATOS: LME 3M perto de 12.377,50/t; RSI 37; estoques LME 352.275 t (01/12), SHFE 35.477 t (27/11), contango 18/t (01/12). Fundos LME 1.834 lotes em 27/11; Comex 10.223 contratos em 24/11. TC −261,30/t em 27/11. ISM 55,4 e pedidos 56,9; China RatingDog 51,6 e oficial 49,4.\nINTERPRETAÇÃO: recuperação técnica sem confirmação de fundos; dólar forte e estoques crescentes pressionam. TC negativo e atividade EUA sustentam parcialmente.\nNÍVEIS US$/t: resistências 12.400–12.500, 12.750–12.850 (20 DMA 12.832), 13.000; suportes 12.200–12.275, 11.750–11.850, 11.500–11.600.\nHIPÓTESES: rompimento sustentado e mínima ascendente fortalecem estabilização; rejeição expõe suportes. Short covering possível, não comprovado.\nLIMITES: CIF Xangai 210–280/t implica média 245 e queda 38,75% ante 400; texto cita 230 e 42,5%. Spread 30/11 divergente entre edições. Fundos defasados. Déficit 340 mil t 2027 é histórico de 01/12.\nPRÓXIMOS DIAS: confirmar resistência, mínima ascendente, fundos, prêmios, estoques e dólar.\n";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_02-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-02",
+  "title": "Copper tests resistances as recovery lacks investor comfirmation",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre recupera momentum, mas não recuperou a convicção dos fundos. A resistência de US$ 12.400–12.500/t é o primeiro teste; superar essa faixa e formar uma mínima ascendente reforçaria a estabilização. Estoques LME crescentes e dólar f..."
+}
+</script>
+</body></html>

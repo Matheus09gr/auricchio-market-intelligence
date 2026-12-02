@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "reports": [
+    {
+      "date": "2026-12-02",
+      "display_date": "02/12/2026",
+      "title": "Tin recovery gains support but broader reversal remains unconfirmed",
+      "file": "./reports/2026-12-02.html",
+      "bias": "Neutro / viés de alta",
+      "physical": "Apertado / moderando",
+      "note": "Estanho a US$ 41.455/t, com RSI 42 e estoques LME em queda. A recuperação ganha sustentação, mas a reversão exige romper US$ 41.950–42.500/t e confirmar compras físicas."
+    },
     {
       "date": "2026-11-30",
       "display_date": "30/11/2026",

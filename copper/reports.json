@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "reports": [
+    {
+      "date": "2026-12-02",
+      "display_date": "02/12/2026",
+      "title": "Copper tests resistances as recovery lacks investor comfirmation",
+      "file": "./reports/2026-12-02.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre recupera momentum, mas não recuperou a convicção dos fundos. A resistência de US$ 12.400–12.500/t é o primeiro teste; superar essa faixa e formar uma mínima ascendente reforçaria a estabilização. Estoques LME crescentes e dólar f..."
+    },
     {
       "date": "2026-12-01",
       "display_date": "01/12/2026",
