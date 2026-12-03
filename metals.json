@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "metals": [
     {
       "id": "tin",
@@ -8,10 +8,10 @@
       "english": "Tin",
       "status": "available",
       "path": "./tin/",
-      "last_report": "02/12/2026",
-      "bias": "Neutro / viés de alta",
-      "physical": "Apertado / moderando",
-      "note": "Estanho a US$ 41.455/t, com RSI 42 e estoques LME em queda. A recuperação ganha sustentação, mas a reversão exige romper US$ 41.950–42.500/t e confirmar compras físicas."
+      "last_report": "03/12/2026",
+      "bias": "Bearish / recuperação frágil",
+      "physical": "Misto / estoques baixos",
+      "note": "Estanho sustenta a base de US$ 40.555/t, mas RSI em 42, queda do SOX e Cash–3M zerado limitam a recuperação. Estoques baixos dão suporte; tendência de alta não confirmada."
     },
     {
       "id": "copper",
@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "02/12/2026",
+      "last_report": "03/12/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "O cobre recupera momentum, mas não recuperou a convicção dos fundos. A resistência de US$ 12.400–12.500/t é o primeiro teste; superar essa faixa e formar uma mínima ascendente reforçaria a estabilização. Estoques LME crescentes e dólar f..."
+      "note": "O cobre melhora no curto prazo, mas a recuperação não elimina o risco técnico . O fechamento acima da 20 DMA é encorajador, enquanto a possível cunha e o death cross exigem cautela. O contango LME enfraquece o suporte imediato, mas risco..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "02/12/2026",
+      "last_report": "03/12/2026",
       "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O físico sustenta a recuperação, mas o médio prazo continua vulnerável. O zinco recuperou força no curto prazo, mas ainda não recuperou uma tendência de alta. O death cross de 55/100 dias sinaliza perda de momentum no médio prazo. Budel,..."
+      "note": "O físico ainda sustenta o zinco, mas não consegue sozinho transformar o rebound em tendência de alta. Budel e a escassez de concentrado amortecem a queda; em contrapartida, o dólar em 105, as expectativas de aperto monetário e a ausência..."
     },
     {
       "id": "nickel",
@@ -44,10 +44,10 @@
       "english": "Nickel",
       "status": "available",
       "path": "./nickel/",
-      "last_report": "02/12/2026",
-      "bias": "Curto bearish; médio neutral; longo bearish (Andy Farida, 02/12). Histórico 01/12: base tática/lateral a mais firme (Rory Deng).",
-      "physical": "Sem atualização no PDF de 02/12. Em 01/12, warrants cancelados 53.190 t (19,3%) em 30/11; Cash–3M com desconto de US$ 130/t; estoque total LME 275.604 t sem retirada confirmada.",
-      "note": "Research-base Fastmarkets 02/12/2026, Andy Farida; quota RKAB 2026 inicial 260–270 mi t e revisada 290–300 mi t; 2027 ainda não fixada. Gatilho bullish fechamento mensal forte > US$17 mil/t; cenário extremo US$10–12 mil/t condicional."
+      "last_report": "03/12/2026",
+      "bias": "Curto bullish; médio bearish; longo neutral (William Adams 03/12). Andy Farida 02/12 mantinha leitura mensal bearish; divergência de autores/horizontes.",
+      "physical": "LME + SHFE 379.816 t em 03/12 (+25,8% vs início 2026); warrants cancelados LME 65.712 t em 01/12 (não são saídas comprovadas); Cash–3M não atualizado em 03/12.",
+      "note": "RKAB 225–250 milhões t para 2027 é rumor mencionado, não quota definitiva. A oferta HPAL pode crescer com enxofre menos caro e maior crédito de cobalto; embarques China não confirmados."
     },
     {
       "id": "tungsten",

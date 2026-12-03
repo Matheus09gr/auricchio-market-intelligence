@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "display_date": "03/12/2026",
+      "title": "Tin recovery remains fragile",
+      "file": "./reports/2026-12-03.html",
+      "bias": "Bearish / recuperação frágil",
+      "physical": "Misto / estoques baixos",
+      "note": "Estanho sustenta a base de US$ 40.555/t, mas RSI em 42, queda do SOX e Cash–3M zerado limitam a recuperação. Estoques baixos dão suporte; tendência de alta não confirmada."
+    },
     {
       "date": "2026-12-02",
       "display_date": "02/12/2026",

@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "display_date": "03/12/2026",
+      "title": "Copper chart remain weak, but supply disruption risks intensify",
+      "file": "./reports/2026-12-03.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre melhora no curto prazo, mas a recuperação não elimina o risco técnico . O fechamento acima da 20 DMA é encorajador, enquanto a possível cunha e o death cross exigem cautela. O contango LME enfraquece o suporte imediato, mas risco..."
+    },
     {
       "date": "2026-12-02",
       "display_date": "02/12/2026",

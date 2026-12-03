@@ -403,4 +403,15 @@ const scenarios={"base": ["Recuperação vulnerável", "Fechamento acima da 20 D
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 03/12/2026\nFonte: Fastmarkets, James Moore, 03/12, 09:01 GMT.\nPERGUNTA: Riscos de oferta sustentam a recuperação técnica?\nFATOS: 20 DMA 12.762/t; fechamento acima segundo o texto. LME 352.375 t (data exata não informada), contango 32,65/t em 02/12; SHFE 35.475 t em 27/11, backwardation. Fundos LME 1.834 lotes em 27/11. Inundações Peru/Equador, portos afetados, alerta Chile; HVC e Oyu Tolgoi citados.\nINTERPRETAÇÃO: momentum melhora, death cross e possível cunha limitam confiança; oferta mineira segue restrita.\nNÍVEIS US$/t: 12.762 (20 DMA), 13.537 (40 DMA), 13.568 (200 DMA), 13.921 (100 DMA); 11.571 (mínima 25/11), 11.104 (máxima maio/2024).\nHIPÓTESES: perdas climáticas podem agravar concentrado; cunha pode romper para baixo. Projeção 2027 déficit 340 mil t; 2026 superávit 150 mil t.\nLIMITES: TC atual cita 20/11 −276/t; histórico 27/11 −261,30/t mais recente. SHFE diverge em 2 t; COT quatro semanas difere em 1 lote. Sem novo RSI numérico ou prêmio numérico, sem perdas climáticas quantificadas.\nPRÓXIMOS DIAS: O preço sustenta a 20 DMA de US$ 12.762/t? | A possível cunha rompe para baixo ou é invalidada? | Interrupções climáticas se traduzem em perdas efetivas? | Contango LME aumenta ou diminui e prêmios asiáticos se sustentam? | Fundos voltam a ampliar posições compradas?\n";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_03-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-03",
+  "title": "Copper chart remain weak, but supply disruption risks intensify",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre melhora no curto prazo, mas a recuperação não elimina o risco técnico . O fechamento acima da 20 DMA é encorajador, enquanto a possível cunha e o death cross exigem cautela. O contango LME enfraquece o suporte imediato, mas risco..."
+}
+</script>
+</body></html>

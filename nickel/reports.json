@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "display_date": "03/12/2026",
+      "title": "Níquel: formação de base, RKAB 2027 em foco e warrants cancelados em alta",
+      "file": "./reports/2026-12-03.html",
+      "bias": "Curto bullish; médio bearish; longo neutral (William Adams 03/12). Andy Farida 02/12 mantinha leitura mensal bearish; divergência de autores/horizontes.",
+      "physical": "LME + SHFE 379.816 t em 03/12 (+25,8% vs início 2026); warrants cancelados LME 65.712 t em 01/12 (não são saídas comprovadas); Cash–3M não atualizado em 03/12.",
+      "note": "RKAB 225–250 milhões t para 2027 é rumor mencionado, não quota definitiva. A oferta HPAL pode crescer com enxofre menos caro e maior crédito de cobalto; embarques China não confirmados."
+    },
     {
       "date": "2026-12-02",
       "display_date": "02/12/2026",
