@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="#2c918b" name="theme-color"/>
+<meta content="Observatório Auricchio do Cobre: análise do research Fastmarkets de 26/11/2026; dip-buying após US$ 11.571/t, contango, estoques e riscos estruturais." name="description"/>
+<meta content="2026-11-26" name="report-date"/><meta content="2026-11-26T08:41:00Z" name="source-published-at"/><meta content="Research - Cautious copper buyers return" name="source-title"/><meta content="LME copper three-month" name="market"/><title>Auricchio | Observatório do Cobre — 03/12/2026</title><style>
+  :root{
+    --ink:#243238; --ink2:#3f5158; --muted:#728086; --line:#dde4e5;
+    --paper:#f6f8f7; --white:#fff; --bear:#c85252; --bear-bg:#fff1ef;
+    --bull:#2b806b; --bull-bg:#edf8f4; --neutral:#708086; --nav:#263a3d;
+    --brand:#2c918b; --brand-dark:#23736f; --brand-soft:#e8f4f2; --metal:#8b979b;
+    --metal-light:#edf0f0; --gold:#9b7a3d; --gold-bg:#fff8e9; --blue-bg:#edf5f5;
+    --shadow:0 12px 30px rgba(38,58,61,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:inherit}
+  button{font:inherit}
+  .topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid #e1e7e7;box-shadow:0 4px 18px rgba(38,58,61,.035)}
+  .topbar .wrap{max-width:1240px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:34px;padding:10px 24px}
+  .brand-lockup{display:flex;align-items:center;gap:13px;flex:0 0 auto;text-decoration:none}
+  .brand-accent{width:5px;height:38px;border-radius:99px;background:linear-gradient(180deg,var(--brand) 0 68%,#9aa6a9 68% 100%)}
+  .brand-copy{display:flex;flex-direction:column;line-height:1}
+  .brand-name{font-size:19px;font-weight:900;letter-spacing:.105em;color:var(--brand-dark)}
+  .brand-sub{margin-top:7px;font-size:10px;font-weight:750;letter-spacing:.16em;color:#8a969a;text-transform:uppercase}
+  .nav-shell{display:flex;align-items:center;gap:18px;min-width:0}
+  .main-nav{display:flex;align-items:center;gap:4px;font-size:13.5px;overflow:visible}
+  .main-nav>a,.more-menu>summary{display:flex;align-items:center;text-decoration:none;color:#53666b;padding:9px 10px;border-radius:9px;white-space:nowrap;font-weight:650;cursor:pointer;list-style:none}
+  .main-nav>a:hover,.more-menu>summary:hover{color:var(--brand-dark);background:var(--brand-soft)}
+  .main-nav>a.primary-nav{color:var(--brand-dark);background:#f1f7f6;font-weight:800}
+  .more-menu{position:relative}
+  .more-menu>summary::-webkit-details-marker{display:none}
+  .more-menu>summary:after{content:"⌄";font-size:12px;margin-left:6px;color:#8b989b}
+  .more-menu[open]>summary{color:var(--brand-dark);background:var(--brand-soft)}
+  .more-dropdown{position:absolute;right:0;top:calc(100% + 10px);width:190px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);display:grid;gap:2px}
+  .more-dropdown a{text-decoration:none;color:#53666b;padding:10px 11px;border-radius:8px;font-size:13px;font-weight:650}
+  .more-dropdown a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .menu-toggle{display:none;border:1px solid #dce5e4;background:#fff;color:var(--brand-dark);border-radius:10px;padding:9px 11px;font-size:13px;font-weight:800}
+
+  .hero{background:linear-gradient(180deg,#edf5f4 0%,#f8faf9 72%,#ffffff 100%);border-bottom:1px solid var(--line)}
+  .hero .wrap{max-width:1180px;margin:auto;padding:54px 22px 40px}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--brand-dark);text-transform:uppercase}
+  h1{font-size:clamp(34px,5vw,62px);line-height:.98;margin:12px 0 14px;max-width:940px;letter-spacing:-.045em}
+  .lede{font-size:18px;line-height:1.6;color:#647378;max-width:900px}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  button,.pill{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:750;cursor:pointer}
+  button.primary{background:var(--brand);color:white;border-color:var(--brand)}
+  button:hover{transform:translateY(-1px)}
+
+  main{max-width:1180px;margin:auto;padding:22px}
+  section{margin:26px 0 48px}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}
+  .section-head h2{font-size:28px;margin:0;letter-spacing:-.025em;color:#2d4145;position:relative;padding-left:14px}.section-head h2:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:99px;background:var(--brand)}
+  .section-head p{margin:5px 0 0;color:var(--muted);line-height:1.5}
+  .grid{display:grid;gap:14px}
+  .columns{grid-template-columns:1fr 1fr}
+  .cards4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(16,37,63,.04)}
+  .card small{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#718292;font-weight:800}
+  .card .value{font-size:25px;font-weight:850;margin:7px 0 5px;letter-spacing:-.03em}
+  .card p{margin:0;color:#66798a;font-size:14px;line-height:1.5}
+  .bear{color:var(--bear)} .bull{color:var(--bull)}
+
+  .question{max-width:1180px;margin:26px auto 0;padding:0 22px}
+  .question-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+  .question-card h2{margin:0 0 5px;font-size:22px}
+  .question-card p{margin:0;color:var(--muted);line-height:1.5}
+  .tag{padding:8px 11px;border-radius:10px;background:#eef3f7;color:#3a566e;font-size:12px;font-weight:800}
+
+  .starter{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .starter-grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:18px;align-items:start}
+  .starter h3{margin:0 0 8px;font-size:23px}
+  .starter p{margin:0;color:var(--muted);line-height:1.6}
+  .four-blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .block{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fbfcfd}
+  .block b{display:block;margin-bottom:5px}
+  .block span{font-size:13px;color:var(--muted);line-height:1.45}
+  .block .num{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--brand-dark);color:#fff;font-size:12px;font-weight:900;margin-bottom:10px}
+
+  .guided{display:grid;grid-template-columns:240px 1fr;gap:16px}
+  .guided-menu{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;position:sticky;top:75px;height:max-content}
+  .guided-menu button{width:100%;border:0;border-radius:10px;text-align:left;padding:12px;background:transparent;font-weight:800;color:#496277}
+  .guided-menu button.active{background:#eef4f8;color:var(--ink)}
+  .guided-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;min-height:300px}
+  .guided-panel h3{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}
+  .guided-panel .intro{color:var(--muted);line-height:1.55;margin-bottom:18px}
+  .cause{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;gap:8px;align-items:center;margin:18px 0}
+  .cause .box{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcfd;text-align:center;font-weight:750}
+  .cause .arrow{text-align:center;color:#91a5b5;font-size:22px;font-weight:900}
+  .insight{padding:14px 16px;border-radius:12px;background:var(--blue-bg);color:#315d5a;line-height:1.55}
+  .mini-labels{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .label{font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 9px;border:1px solid}
+  .fact{color:#275b7a;background:#edf6fb;border-color:#b9d9ea}
+  .interp{color:#7b5d1c;background:var(--gold-bg);border-color:#ead69c}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  .memory3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .memory{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}
+  .memory strong{font-size:30px;display:block;color:#9cb0bf;margin-bottom:8px}
+  .memory b{font-size:18px;display:block;margin-bottom:7px}
+  .memory p{color:var(--muted);line-height:1.5;margin:0}
+
+  .controls{display:flex;gap:8px;flex-wrap:wrap}
+  .seg{padding:8px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:750;font-size:13px;cursor:pointer}
+  .seg.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+
+  .driver-list{display:grid;gap:10px;margin-top:12px}
+  .driver{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcfd;cursor:pointer}
+  .driver-top{display:flex;justify-content:space-between;gap:14px;align-items:center}
+  .driver-name{font-weight:800}
+  .driver .detail{display:none;color:#607486;font-size:13px;line-height:1.5;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+  .driver.open .detail{display:block}
+  .bar{height:7px;border-radius:99px;background:#e8eef3;margin-top:9px;overflow:hidden}
+  .bar > i{display:block;height:100%;border-radius:99px}
+  .bearbar{background:var(--bear)} .bullbar{background:var(--bull)}
+  .balance{display:grid;grid-template-columns:1fr 160px 1fr;gap:16px;align-items:center}
+  .scale{height:16px;border-radius:99px;background:linear-gradient(90deg,var(--bear),#e7c8a6 48%,#dceee8 52%,var(--bull));position:relative}
+  .needle{position:absolute;top:-7px;width:3px;height:30px;background:var(--ink);left:36%;border-radius:2px}
+  .scale-label{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;margin-top:7px}
+
+  .level-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+  .level-ladder{position:relative;padding:12px 0}
+  .level-line{position:absolute;left:18px;top:20px;bottom:20px;width:2px;background:#cbd8e2}
+  .level{position:relative;margin:10px 0 10px 34px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .level:before{content:"";position:absolute;left:-23px;top:50%;transform:translateY(-50%);width:12px;height:12px;border-radius:50%;background:#9fb2c2;border:3px solid white;box-shadow:0 0 0 1px #9fb2c2}
+  .level.critical{border-color:#e7abab;background:#fff5f3}.level.critical:before{background:var(--bear);box-shadow:0 0 0 1px var(--bear)}
+  .level.support{border-color:#abd4c9;background:#f2fbf8}.level.support:before{background:var(--bull);box-shadow:0 0 0 1px var(--bull)}
+  .level b{font-size:17px}
+  .level span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+
+  .mini-chart{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .metricbox{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+  .metricbox h3{margin:0 0 10px;font-size:16px}
+  .compare{display:grid;gap:8px}
+  .compare-row{display:grid;grid-template-columns:70px 1fr 70px;gap:10px;align-items:center;font-size:13px}
+  .track{height:12px;background:#eaf0f4;border-radius:8px;overflow:hidden}
+  .fill{height:100%;background:var(--neutral)}
+  .physical-note{margin-top:12px;padding:12px 14px;background:#edf5fa;border-radius:12px;color:#315d5a;font-weight:700;line-height:1.5}
+
+  .relation{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .relation-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px}
+  .relation-card h3{margin:0 0 10px;font-size:17px}
+  .relation-row{display:grid;grid-template-columns:1fr 34px 1fr;gap:8px;align-items:center}
+  .relation-box{padding:12px;border-radius:11px;text-align:center;background:#f7f9fb;border:1px solid var(--line);font-size:13px;font-weight:800}
+  .relation-arrow{text-align:center;color:#91a5b5;font-size:20px;font-weight:900}
+
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch}
+  .flow .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;position:relative}
+  .flow .step:not(:last-child):after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:#91a5b5;font-size:22px;font-weight:900;z-index:2}
+  .step b{display:block;margin-bottom:4px}.step span{font-size:13px;color:var(--muted)}
+
+  .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .event{border-top:4px solid #9aaebe;background:#fff;border-radius:10px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px}
+  .event.red{border-top-color:var(--bear)} .event.green{border-top-color:var(--bull)}
+  .event time{font-size:11px;color:var(--muted);font-weight:800}
+  .event b{display:block;margin:5px 0;font-size:14px}.event p{font-size:12px;color:var(--muted);margin:0;line-height:1.4}
+
+  .glossary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  summary{cursor:pointer;font-weight:800}
+  details p{color:var(--muted);font-size:13px;line-height:1.5}
+
+  .checklist{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .check{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;gap:10px;align-items:flex-start}
+  .check input{margin-top:3px}
+  .final{background:var(--brand-dark);color:#fff;border-radius:18px;padding:24px}
+  .final h2{margin:0 0 8px}.final p{margin:0;color:#dbe8f1;line-height:1.6}
+  .source{font-size:12px;color:#7d8b98;margin-top:12px}
+  footer{padding:30px 22px 50px;text-align:center;color:#7b8b99;font-size:12px}
+
+
+    .brand-rule{height:4px;background:linear-gradient(90deg,var(--brand) 0 58%,var(--metal) 58% 72%,transparent 72%);border-radius:99px;margin:0 0 20px;width:150px}
+  .auricchio-kicker{display:flex;align-items:center;gap:10px;color:var(--brand-dark);font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+  .auricchio-kicker:before{content:"";width:26px;height:3px;background:var(--brand);border-radius:99px}
+  .industrial-band{border:1px solid #d9e2e1;background:linear-gradient(135deg,#273b3d 0%,#3c5052 52%,#6f7d7f 52%,#889497 100%);border-radius:16px;padding:18px;color:white;position:relative;overflow:hidden}
+  .industrial-band:after{content:"";position:absolute;right:-30px;top:-55px;width:180px;height:180px;border:32px solid rgba(255,255,255,.07);transform:rotate(35deg)}
+  .industrial-band b{position:relative;z-index:2;font-size:18px}.industrial-band p{position:relative;z-index:2;color:#e5eeee;margin:6px 0 0;max-width:760px;line-height:1.5}
+  .card,.starter,.question-card,.guided-panel,.guided-menu,.metricbox,.relation-card,.path,.demand-card,.source-panel,.memory,.evidence{border-color:#dfe6e5}
+  .tag{background:var(--brand-soft);color:var(--brand-dark)}
+  .seg.active{background:var(--brand-dark);border-color:var(--brand-dark)}
+  .guided-menu button.active{background:var(--brand-soft);color:var(--brand-dark)}
+  .block .num{background:var(--brand)}
+  .physical-note,.insight{background:var(--brand-soft);color:#315d5a}
+  .final{background:linear-gradient(135deg,var(--brand-dark),#2e4648)}
+  .final p{color:#e8f3f2}
+  .level.support{border-color:#a8d5cf;background:#f0f9f7}
+  .level.critical{border-color:#e5b3ad;background:#fff4f2}
+  .fact{color:#256b67;background:#eaf7f5;border-color:#b9ddd9}
+  .interp{color:#6a5b2a;background:#fff8e8;border-color:#e7d79e}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  @media(max-width:900px){
+    .cards4,.timeline,.memory3{grid-template-columns:repeat(2,1fr)}
+    .columns,.level-wrap,.balance,.starter-grid,.guided,.relation{grid-template-columns:1fr}
+    .guided-menu{position:static;display:flex;overflow:auto}
+    .guided-menu button{min-width:180px}
+    .flow{grid-template-columns:1fr 1fr}.flow .step:after{display:none}
+    .checklist,.glossary{grid-template-columns:1fr 1fr}
+    .four-blocks{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{align-items:flex-start;flex-direction:column;gap:8px}
+    .hero .wrap{padding-top:36px}
+    .cards4,.timeline,.flow,.checklist,.glossary,.mini-chart,.memory3,.four-blocks{grid-template-columns:1fr}
+    .question-card{grid-template-columns:1fr}
+    .cause{grid-template-columns:1fr}
+    .cause .arrow{transform:rotate(90deg)}
+  }
+  .impact-badge{font-size:11px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 8px;background:#eef3f7;color:#496277;border:1px solid #d7e1e8}
+  .driver-top-right{display:flex;align-items:center;gap:8px}
+  .evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .evidence{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .evidence h3{margin:0 0 8px;font-size:17px}
+  .evidence p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .big-callout{background:linear-gradient(180deg,#ffffff 0%,#f6f9fb 100%);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .big-callout h3{margin:0 0 10px;font-size:22px}
+  .big-callout p{margin:0;color:var(--muted);line-height:1.6}
+  .two-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .path{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .path h3{margin:0 0 10px;font-size:17px}
+  .path ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.65;font-size:13px}
+  .data-table{width:100%;border-collapse:collapse;font-size:13px}
+  .data-table th,.data-table td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .data-table th{color:#5b7184;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+  .data-table tr:last-child td{border-bottom:0}
+  .note-box{padding:13px 15px;border:1px dashed #b9c8d4;border-radius:12px;background:#fbfcfd;color:#5e7283;font-size:13px;line-height:1.55}
+  .source-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .source-panel summary{font-weight:850}
+  .source-panel p,.source-panel li{font-size:13px;color:var(--muted);line-height:1.55}
+  .signal-row{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;margin:9px 0}
+  .signal-name{font-weight:800;font-size:13px}
+  .signal-track{height:10px;background:#edf1f4;border-radius:99px;overflow:hidden}
+  .signal-fill{height:100%;border-radius:99px}
+  .signal-bear{background:var(--bear)} .signal-bull{background:var(--bull)} .signal-neutral{background:#8ca0b2}
+  .signal-label{text-align:right;font-size:12px;color:var(--muted);font-weight:800}
+  .demand-map{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .demand-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .demand-card h3{margin:0 0 6px;font-size:17px}
+  .demand-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+  .dot-red{background:var(--bear)} .dot-green{background:var(--bull)} .dot-gray{background:#8ca0b2}
+
+  @media(max-width:980px){
+    .topbar .wrap{min-height:70px;padding:10px 18px}
+    .menu-toggle{display:block}
+    .nav-shell{position:relative}
+    .main-nav{display:none;position:absolute;right:0;top:48px;width:230px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);flex-direction:column;align-items:stretch;z-index:40}
+    .main-nav.open{display:flex}
+    .main-nav>a,.more-menu>summary{padding:11px 12px}
+    .more-dropdown{position:static;width:auto;margin:4px 0 0;box-shadow:none;border:0;border-left:2px solid var(--brand-soft);border-radius:0;padding:2px 0 2px 8px}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{flex-direction:row;align-items:center;gap:12px}
+    .brand-name{font-size:17px}
+    .brand-sub{font-size:9px;letter-spacing:.12em}
+    .brand-accent{height:34px}
+    .main-nav{right:-2px;width:min(250px,calc(100vw - 28px))}
+  }
+
+
+:root{--copper:#a6684f;--copper-light:#fbf2ed}
+html{scroll-padding-top:90px}body{overflow-x:hidden}
+.hero h1{max-width:1080px}.hero .lede{max-width:920px}
+.source-stamp{font-size:12px;font-weight:700;color:var(--muted);margin-top:15px}
+.informative{font-size:13px;line-height:1.65;color:var(--ink2)}
+.section-lead{margin:2px 0 18px;color:var(--muted);line-height:1.6}
+.kpis3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi-figure{font-size:28px;font-weight:850;letter-spacing:-.04em;margin:8px 0;color:#243238}
+.kpi-sub{color:#728086;font-size:13px;line-height:1.45}
+.smallprint{font-size:12px;line-height:1.6;color:#728086}
+.signal-bear-text{color:var(--bear)}.signal-bull-text{color:var(--bull)}
+.cop-chart{background:white;border:1px solid var(--line);border-radius:15px;padding:16px}
+.cop-chart h3{margin:0 0 9px;font-size:17px}
+.cop-chart .chart-meta{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:15px}
+.cop-barline{display:grid;grid-template-columns:95px 1fr 110px;align-items:center;gap:12px;margin:12px 0;font-size:13px}
+.cop-bar-track{height:15px;background:#edf1f1;border-radius:20px;overflow:hidden}
+.cop-bar-fill{height:100%;background:#99acae;border-radius:20px;min-width:3px}
+.cop-bar-fill.up{background:var(--bear)}.cop-bar-fill.down{background:var(--bull)}
+.cop-bar-figure{text-align:right;font-variant-numeric:tabular-nums;font-weight:800}
+.cop-delta{margin-top:11px;border-top:1px solid var(--line);padding-top:10px;font-size:13px;font-weight:800}
+.source-tag{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800;margin-bottom:7px}
+.chart-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.premium-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:15px;padding:12px 0;border-bottom:1px solid var(--line)}
+.premium-row:last-child{border-bottom:0}.premium-row b{font-variant-numeric:tabular-nums}
+.list-lines{line-height:1.7;font-size:14px;color:var(--ink2);padding-left:18px}
+.meter-balance{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.outlook-card{background:#fff;border:1px solid var(--line);padding:18px;border-radius:14px}
+.outlook-card h3{font-size:17px;margin:0 0 8px}
+.outlook-card p{color:var(--muted);line-height:1.55;font-size:14px;margin:0}
+.horizontal-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:15px}
+.horizontal-steps .step{background:#fff;border:1px solid var(--line);padding:12px;border-radius:12px;min-width:0}
+.horizontal-steps .step b{font-size:13px}
+.horizontal-steps .step p{font-size:12px;line-height:1.5;color:var(--muted);margin:3px 0 0}
+.forecast-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.forecast{padding:17px;border:1px solid var(--line);background:#fff;border-radius:14px}
+.forecast .huge{font-size:30px;font-weight:900;margin:9px 0 6px;letter-spacing:-.03em}
+.forecast .desc{font-size:13px;color:var(--muted);line-height:1.45}
+.forecast .rail{height:8px;border-radius:20px;background:#edf1f1;margin-top:16px;overflow:hidden}
+.forecast .rail i{display:block;height:100%;border-radius:20px}
+.caveat{padding:15px 17px;border-left:3px solid #9b7a3d;background:#fff9eb;font-size:13px;line-height:1.7;color:#5d5747;border-radius:0 10px 10px 0}
+.date-flag{padding:8px 10px;font-size:11px;color:var(--muted);background:#f4f7f7;border-radius:9px}
+.timeline{grid-template-columns:repeat(6,minmax(0,1fr))}
+.timeline .event{min-width:0}
+.copper-label{color:var(--copper);font-weight:800}
+.driver{outline-offset:3px}.driver:focus-visible{outline:2px solid var(--brand)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+@media(max-width:1050px){.timeline{grid-template-columns:repeat(3,1fr)}.horizontal-steps{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.evidence-grid,.demand-map{grid-template-columns:1fr}.kpis3,.chart-pair,.forecast-wrap,.meter-balance{grid-template-columns:1fr}.horizontal-steps{grid-template-columns:1fr}.cop-barline{grid-template-columns:80px minmax(0,1fr) 92px;gap:7px;font-size:12px}.timeline{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.timeline{grid-template-columns:1fr}.hero .lede{font-size:16px}.hero h1{line-height:1.08}.cop-barline{grid-template-columns:72px 1fr 86px;gap:5px}.cop-chart{padding:12px}.level-wrap{min-width:0}}
+
+.cop-bar-figure{white-space:normal;overflow-wrap:anywhere} .section-head{flex-wrap:wrap} .kpi-figure{overflow-wrap:anywhere}
+
+section[id]{scroll-margin-top:90px}.main-nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
+</style></head><body data-metal="CU" data-report-name="Copper tests resistances as recovery lacks investor comfirmation" data-source-date="2026-12-02">
+<header class="topbar"><div class="wrap">
+<a aria-label="Auricchio Market Intelligence" class="brand-lockup" href="#comece"><span aria-hidden="true" class="brand-accent"></span><span class="brand-copy"><span class="brand-name">AURICCHIO</span><span class="brand-sub">Market Intelligence · Cobre</span></span></a>
+<div class="nav-shell"><button aria-controls="mainNav" aria-expanded="false" class="menu-toggle" type="button">Menu</button>
+<nav aria-label="Navegação principal" class="main-nav" id="mainNav"><a class="primary-nav" href="#guia">Visão geral</a><a href="#macro">Macro</a><a href="#niveis">Técnico</a><a href="#fisico">Físico</a><a href="#oferta">Oferta</a><a href="#demanda">Demanda</a><details class="more-menu"><summary>Mais</summary><div class="more-dropdown"><a href="#panorama">Panorama</a><a href="#forcas">Forças</a><a href="#posicionamento">Fundos</a><a href="#redistribuicao">Redistribuição</a><a href="#cronologia">Linha do tempo</a><a href="#glossario">Glossário</a><a href="#fontes">Fontes e limites</a></div></details></nav></div>
+</div></header>
+<div class="hero"><div class="wrap"><div class="brand-rule"></div><div class="eyebrow">AURICCHIO · MARKET INTELLIGENCE · COBRE · DEZEMBRO 2026</div>
+<h1>O cobre está se recuperando: os riscos de oferta são suficientes para sustentar a alta?</h1>
+<div class="lede">O relatório aponta melhora de momentum e fechamento acima da média de 20 dias, em US$ 12.762/t. Mas a possível cunha ascendente e o cruzamento baixista das médias de 55 e 100 dias mantêm o risco de queda. Inundações e interrupções portuárias ampliam a preocupação com a oferta mineira.</div>
+<div class="hero-actions"><button class="primary" onclick="document.querySelector('#guia').scrollIntoView()" type="button">Entender em 5 minutos</button><button onclick="document.querySelector('#fisico').scrollIntoView()" type="button">Explorar os dados</button><button onclick="exportResumo()" type="button">Exportar resumo</button></div>
+<div class="source-stamp">Relatório-base: Fastmarkets, 03/12/2026 (09:01 GMT) · Histórico: 13/11–02/12 · Dados de research, sem preço ao vivo</div></div></div>
+<div class="question"><div class="question-card"><div><h2>Pergunta central</h2><p>A recuperação técnica consegue se sustentar antes que os riscos de oferta se transformem em perdas efetivas?</p></div><div class="tag">FASTMARKETS · 03 DEZ 2026</div></div></div>
+<main>
+<section style="margin-top:8px"><div class="industrial-band"><b>Inteligência de mercado para a cadeia do cobre</b><p>Uma leitura conectada de técnico, estoques de bolsa, spreads, oferta de concentrados, prêmios físicos e comportamento dos fundos — com fatos, interpretações e cenários separados.</p></div></section>
+<section id="comece"><div class="starter"><div class="starter-grid"><div><div class="eyebrow">Antes de analisar os números</div><h3>O preço reage primeiro; os fundamentos não mudam todos ao mesmo tempo</h3><p>Uma recuperação depois de uma mínima não garante reversão. Observe quatro camadas: comportamento do preço, estoques e spreads, oferta de concentrado e expectativas de investimento.</p></div><div class="four-blocks">
+<div class="block"><div class="num">1</div><b>Técnico</b><span>20 DMA em 12.762/t; possível cunha ascendente.</span></div>
+<div class="block"><div class="num">2</div><b>Financeiro</b><span>Bolsas em alta; incertezas sobre IA e tarifas; fundos quase neutros.</span></div>
+<div class="block"><div class="num">3</div><b>Físico</b><span>LME 352.375 t; contango 32,65/t; SHFE em backwardation.</span></div>
+<div class="block"><div class="num">4</div><b>Estrutural</b><span>Riscos climáticos e logísticos; TC negativo e déficit projetado.</span></div>
+</div></div></div></section>
+<section id="guia"><div class="section-head"><div><h2>Entenda este relatório em 5 minutos</h2><p>Cinco respostas que conectam preço, investidores e disponibilidade física.</p></div></div><div class="guided"><div class="guided-menu">
+<button class="active" data-step="0" type="button">1. O que aconteceu?</button><button data-step="1" type="button">2. Por que enfraqueceu?</button><button data-step="2" type="button">3. O que sustenta?</button><button data-step="3" type="button">4. O que pode mudar?</button><button data-step="4" type="button">5. O que observar?</button>
+</div><div aria-live="polite" class="guided-panel" id="guidedPanel"></div></div></section>
+<section><div class="section-head"><div><h2>Se você lembrar de apenas 3 coisas</h2><p>O que importa na edição de 03/12.</p></div></div><div class="memory3">
+<div class="memory"><strong>01</strong><b>Curto prazo melhora</b><p>Fechamento acima da 20 DMA relatado; cunha ascendente ainda é risco.</p></div>
+<div class="memory"><strong>02</strong><b>Físico dividido</b><p>Contango LME se amplia; SHFE segue em backwardation.</p></div>
+<div class="memory"><strong>03</strong><b>Oferta sob risco</b><p>Inundações, portos e restrições mineiras podem agravar o aperto de concentrado.</p></div>
+</div></section>
+<section id="evidencias"><div class="section-head"><div><h2>Fato, interpretação ou cenário?</h2><p>Separe observações, leituras econômicas e condições futuras.</p></div></div><div class="evidence-grid">
+<div class="evidence"><div class="mini-labels"><span class="label fact">Fato reportado</span></div><h3>Média e estoques</h3><p>20 DMA em US$ 12.762/t; LME 352.375 t; contango de US$ 32,65/t em 02/12.</p></div>
+<div class="evidence"><div class="mini-labels"><span class="label interp">Interpretação</span></div><h3>Melhora técnica parcial</h3><p>Momentum melhora, mas a cunha potencial e o death cross sugerem cautela.</p></div>
+<div class="evidence"><div class="mini-labels"><span class="label hyp">Hipótese / risco</span></div><h3>Risco de oferta</h3><p>Clima e logística podem reduzir entregas e produção; perdas adicionais não quantificadas.</p></div></div></section>
+<section id="panorama"><div class="section-head"><div><h2>Panorama por horizonte</h2><p>O viés muda conforme o período analisado.</p></div><div class="controls"><button class="seg active" data-h="curto" type="button">Curto prazo</button><button class="seg" data-h="medio" type="button">Médio prazo</button><button class="seg" data-h="longo" type="button">Longo prazo</button></div></div><div aria-live="polite" class="grid cards4" id="horizonCards"></div></section>
+<section id="forcas"><div class="section-head"><div><h2>Forças que pressionam e sustentam o preço</h2><p>Abra cada fator para entender sua evidência e seus limites.</p></div></div><div class="grid columns"><div class="card"><small>Pressiona o preço</small><div class="driver-list" id="bearDrivers"></div></div><div class="card"><small>Dá suporte ao preço</small><div class="driver-list" id="bullDrivers"></div></div></div><div class="card" style="margin-top:14px"><div class="balance"><div><b>Leitura de curto prazo</b><p>Recuperação parcial com risco de retomada da queda.</p></div><div class="date-flag">Sem score quantitativo</div><div><b>Contrapeso</b><p>Clima, concentrado apertado e déficit projetado sustentam a tese estrutural.</p></div></div></div></section>
+<section id="macro"><div class="section-head"><div><h2>Macro: bolsas melhoram, IA e tarifas limitam confiança</h2><p>O relatório de 03/12 descreve melhora nas bolsas, sem atualização numérica de dólar ou juros.</p></div></div><div class="kpis3"><div class="card"><small>Bolsas · 03/12</small><div class="kpi-figure">Momentum positivo</div><p>Incerteza sobre IA ainda limita sentimento.</p></div><div class="card"><small>Tarifas · proposta</small><div class="kpi-figure">20% → 40%</div><p>Adicional proposto sobre bens chineses, com possibilidade de aumento; não é tarifa efetivada.</p></div><div class="card"><small>Dólar · histórico 02/12</small><div class="kpi-figure">Máxima de 21 meses</div><p>Dado do relatório anterior; sem atualização em 03/12.</p></div></div><div class="two-paths" style="margin-top:14px"><div class="path"><h3>Canal financeiro</h3><ul><li>Bolsas firmes podem melhorar apetite por risco.</li><li>Incerteza sobre IA e tarifas pode reduzir expectativas de investimento.</li></ul></div><div class="path"><h3>Canal real</h3><ul><li>Restrições comerciais propostas podem alterar custos e fluxos de metal.</li><li>Não há confirmação de redução equivalente no consumo físico.</li></ul></div></div></section>
+<section id="niveis"><div class="section-head"><div><h2>Técnico: melhora de curto prazo, estrutura ainda frágil</h2><p>LME 3M · US$/t · relatório de 03/12; sem cotação intradiária exata no texto.</p></div></div><div class="controls"><button class="seg active" data-s="base" type="button">Cenário-base</button><button class="seg" data-s="bear" type="button">Se romper suporte</button><button class="seg" data-s="bull" type="button">Se recuperar</button></div><div class="kpis3"><div class="card"><small>20 DMA</small><div class="kpi-figure">US$ 12.762/t</div><p>Fechamento acima da média segundo a análise; observar sustentação.</p></div><div class="card"><small>Estocásticos</small><div class="kpi-figure">Em recuperação</div><p>RSI numérico não informado; último valor 37 em 02/12.</p></div><div class="card"><small>Viés das setas</small><div class="kpi-figure">Neutro / neutro / alta</div><p>Curto e médio laterais; longo positivo. Texto alerta para death cross e cunha.</p></div></div><div class="level-wrap" style="margin-top:14px"><div class="card"><div class="level-ladder"><div class="level-line"></div><div class="level"><b>US$ 13.921/t</b><span>100 DMA — resistência superior.</span></div><div class="level"><b>US$ 13.537–13.568/t</b><span>40 e 200 DMA — referências de recuperação.</span></div><div class="level critical"><b>US$ 12.762/t</b><span>20 DMA — referência a sustentar após fechamento acima.</span></div><div class="level"><b>US$ 12.693/t</b><span>Máxima de 2025; referência histórica próxima, não suporte confirmado.</span></div><div class="level support"><b>US$ 11.571/t</b><span>Mínima de 2026 em 25/11; US$ 11.700/t (mínima de março) já foi ultrapassado intradia.</span></div><div class="level support"><b>US$ 11.104/t</b><span>Máxima de maio de 2024; suporte estrutural em caso de nova queda.</span></div></div></div><div class="card"><small>Leitura do cenário</small><div class="value" id="scenarioTitle">Recuperação vulnerável</div><p id="scenarioText">Fechamento acima da 20 DMA melhora sentimento, mas a possível cunha ascendente mantém o risco de queda.</p><div class="mini-labels"><span class="label interp">Interpretação</span></div></div></div><div class="note-box" style="margin-top:14px">O PDF lista médias simultaneamente como suporte e resistência; a escada prioriza o texto analítico. US$ 11.700/t é referência histórica, já ultrapassada em 25/11. A cunha ascendente é uma formação possível, não um rompimento confirmado. Não há cotação intradiária exata ou RSI numérico no texto de 03/12.</div></section>
+<section id="fisico"><div class="section-head"><div><h2>Mercado físico: LME afrouxa, China permanece sensível</h2><p>Estoques e spreads regionais divergem; disponibilidade de bolsa não representa oferta mundial.</p></div></div><div class="kpis3"><div class="card"><small>LME · relatório 03/12</small><div class="kpi-figure">352.375 t</div><p>+56,3% ante 15/10; data exata do estoque não indicada.</p></div><div class="card"><small>SHFE · 27/11</small><div class="kpi-figure">35.475 t</div><p>Valor do relatório atual; 02/12 informava 35.477 t para a mesma data.</p></div><div class="card"><small>Contango LME · 02/12</small><div class="kpi-figure">US$ 32,65/t</div><p>Ante US$ 18/t em 01/12, fonte anterior; SHFE segue em backwardation.</p></div></div><div class="chart-pair" style="margin-top:14px"><div class="cop-chart"><h3>LME · estoques</h3><div class="chart-meta">Toneladas</div><div class="cop-barline"><span>15/10</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:63.97%"></div></div><span class="cop-bar-figure">225.425</span></div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:94.22%"></div></div><span class="cop-bar-figure">332.025</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:96.01%"></div></div><span class="cop-bar-figure">338.325</span></div><div class="cop-barline"><span>01/12</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:99.97%"></div></div><span class="cop-bar-figure">352.275</span></div><div class="cop-barline"><span>Rel. 03/12</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">352.375</span></div></div><div class="cop-chart"><h3>SHFE · estoques</h3><div class="chart-meta">Toneladas</div><div class="cop-barline"><span>06/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:95.41%"></div></div><span class="cop-bar-figure">33.848</span></div><div class="cop-barline"><span>13/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:77.92%"></div></div><span class="cop-bar-figure">27.642</span></div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:86.95%"></div></div><span class="cop-bar-figure">30.846</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">35.475*</span></div></div></div><div class="chart-pair" style="margin-top:14px"><div class="cop-chart"><h3>Contango LME</h3><div class="chart-meta">US$/t · datas sem divergência selecionadas</div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:19.91%"></div></div><span class="cop-bar-figure">6,50</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:56.66%"></div></div><span class="cop-bar-figure">18,50</span></div><div class="cop-barline"><span>01/12</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:55.13%"></div></div><span class="cop-bar-figure">18,00</span></div><div class="cop-barline"><span>02/12</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">32,65</span></div></div><div class="cop-chart"><h3>Estoque regional nos EUA · histórico</h3><div class="chart-meta">Relatório de 02/12 · participação aproximada LME</div><div class="cop-barline"><span>EUA</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">~80%</span></div><div class="cop-barline"><span>Demais</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:25.00%"></div></div><span class="cop-bar-figure">~20%</span></div></div></div><div class="note-box" style="margin-top:14px">*SHFE: 35.475 t em 27/11 no PDF atual versus 35.477 t nos relatórios de 30/11, 01/12 e 02/12. Diferença de 2 t não conciliada. LME 352.375 t sem data exata de referência. Spread de 30/11 diverge entre relatórios anteriores (contango versus backwardation), excluído do gráfico. Cancelled warrants não informados; estoques de bolsa não são globais.</div></section>
+<section id="premios"><div class="section-head"><div><h2>Prêmios físicos: ainda elevados na Ásia</h2><p>Relatório de 03/12 cita prêmios elevados na semana até 01/12, sem nova faixa numérica.</p></div></div><div class="kpis3"><div class="card"><small>CIF Xangai · histórico 02/12</small><div class="kpi-figure">US$ 210–280/t</div><p>Avaliação de 01/12; ponto médio calculado US$ 245/t.</p></div><div class="card"><small>CIF Xangai · 20/11</small><div class="kpi-figure">US$ 300–500/t</div><p>Ponto médio: US$ 400/t; histórico.</p></div><div class="card"><small>Contratos 2027</small><div class="kpi-figure">Pouco avanço</div><p>Grande distância entre ofertas e propostas de compra, conforme 03/12.</p></div></div><div class="chart-pair" style="margin-top:14px"><div class="cop-chart"><h3>CIF Xangai · ponto médio</h3><div class="chart-meta">US$/t · faixas de relatórios anteriores</div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">400</span></div><div class="cop-barline"><span>23/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:85.00%"></div></div><span class="cop-bar-figure">340</span></div><div class="cop-barline"><span>24/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:82.50%"></div></div><span class="cop-bar-figure">330</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:57.50%"></div></div><span class="cop-bar-figure">230</span></div><div class="cop-barline"><span>01/12</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:61.25%"></div></div><span class="cop-bar-figure">245*</span></div></div><div class="cop-chart"><h3>SHFE · histórico de 02/12</h3><div class="chart-meta">Toneladas</div><div class="cop-barline"><span>13/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:77.92%"></div></div><span class="cop-bar-figure">27.642</span></div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:86.95%"></div></div><span class="cop-bar-figure">30.846</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">35.477</span></div></div></div><div class="note-box" style="margin-top:14px">Histórico: o relatório de 02/12 dá faixa de 210–280/t em 01/12, cujo ponto médio é 245/t (−38,75% ante 400), embora o texto informe 230/t e −42,5%. O relatório de 03/12 não atualiza a faixa. Prêmios elevados não provam retomada ampla do consumo.</div></section><section id="redistribuicao"><div class="section-head"><div><h2>Redistribuição: estoques norte-americanos</h2><p>CME acima de 800 mil t no relatório atual; concentração LME nos EUA é contexto de 02/12.</p></div></div><div class="kpis3"><div class="card"><small>CME · relatório 03/12</small><div class="kpi-figure">&gt;800 mil t</div><p>Ante 93.173 t em 01/03/2025; arbitragem favorável.</p></div><div class="card"><small>LME nos EUA · histórico 02/12</small><div class="kpi-figure">Quase 80%</div><p>Não atualizado em 03/12.</p></div><div class="card"><small>Incentivo</small><div class="kpi-figure">Prêmio CME menor</div><p>Relatório atribui a redução a menores expectativas de tarifa sobre cátodos refinados.</p></div></div><div class="two-paths" style="margin-top:14px"><div class="path"><h3>Possível mecanismo</h3><ul><li>Menor prêmio CME reduz incentivo marginal à concentração nos EUA.</li><li>Metal pode migrar se arbitragem e logística permitirem.</li></ul></div><div class="path"><h3>Limites</h3><ul><li>Tarifas, frete e financiamento condicionam fluxos.</li><li>O relatório não confirma volumes redistribuídos.</li></ul></div></div></section>
+<section id="oferta"><div class="section-head"><div><h2>Oferta: riscos climáticos e logísticos se intensificam</h2><p>Interrupções observadas não equivalem automaticamente a perdas quantificadas de produção.</p></div></div><div class="kpis3"><div class="card"><small>TC · último dado cronológico 27/11</small><div class="kpi-figure">−US$ 261,30/t</div><p>Histórico de 02/12; relatório de 03/12 repete −276/t de 20/11.</p></div><div class="card"><small>Peru e Equador</small><div class="kpi-figure">Inundações</div><p>Chuvas ligadas ao El Niño; ondulações anormais afetam atividades portuárias.</p></div><div class="card"><small>Chile</small><div class="kpi-figure">Alerta vermelho</div><p>Risco meteorológico citado; sem volume de perda informado.</p></div></div><div class="chart-pair" style="margin-top:14px"><div class="cop-chart"><h3>TC · magnitude negativa</h3><div class="chart-meta">US$/t de concentrado · inclui 27/11 de relatório anterior; barras em módulo</div><div class="cop-barline"><span>13/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">−277,80</span></div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:99.35%"></div></div><span class="cop-bar-figure">−276,00</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:94.06%"></div></div><span class="cop-bar-figure">−261,30</span></div></div><div class="cop-chart"><h3>Codelco · produção própria</h3><div class="chart-meta">Mil t · jan–set 2026, citado em 30/11</div><div class="cop-barline"><span>2026</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">853</span></div></div></div><div class="flow" style="margin-top:14px"><div class="step"><b>Mineração</b><span>HVC: greve descrita na quarta semana; Oyu Tolgoi subterrânea: paralisação após evento sísmico.</span></div><div class="step"><b>Concentrado</b><span>El Niño: inundações Peru/Equador, ondulações portuárias e alerta vermelho no Chile.</span></div><div class="step"><b>Fundição / refino</b><span>Restrição de enxofre pode limitar ácido sulfúrico, SX-EW e tratamento de concentrado.</span></div><div class="step"><b>Cátodo</b><span>Risco de menor disponibilidade futura; perdas adicionais não quantificadas.</span></div></div><div class="note-box" style="margin-top:14px">TC do relatório-base: −277,80/t em 13/11 e −276/t em 20/11. O relatório de 02/12 já trazia −261,30/t em 27/11, preservado como dado cronologicamente mais recente. Não interpretar repetição de dado antigo como piora. Codelco é contexto de 30/11. O texto repete a quarta semana de greve de HVC, sem data de atualização específica.</div></section>
+<section id="demanda"><div class="section-head"><div><h2>Demanda: expectativas financeiras versus consumo real</h2><p>O relatório de 03/12 não atualiza indicadores quantitativos de demanda; contexto de 02/12 separado.</p></div></div><div class="kpis3"><div class="card"><small>ISM EUA · nov. · histórico 02/12</small><div class="kpi-figure">55,4</div><p>Expansão; novos pedidos 56,9.</p></div><div class="card"><small>RatingDog China · nov. · histórico 02/12</small><div class="kpi-figure">51,6</div><p>Expansão mais lenta ante 52,0.</p></div><div class="card"><small>PMI oficial China · nov. · histórico 02/12</small><div class="kpi-figure">49,4</div><p>Contração; produção melhora, pedidos abaixo de 50.</p></div></div><div class="two-paths" style="margin-top:14px"><div class="path"><h3>Canal financeiro</h3><ul><li>Bolsas positivas, mas incerteza sobre IA ainda limita o sentimento.</li><li>Propostas tarifárias alteram expectativas; não demonstram queda do consumo.</li></ul></div><div class="path"><h3>Canal físico</h3><ul><li>Prêmios asiáticos elevados e negociações anuais travadas indicam disputa comercial, não crescimento comprovado da demanda.</li><li>Redes elétricas, eletrificação e data centers: tese estrutural histórica de 01/12.</li></ul></div></div></section>
+<section id="posicionamento"><div class="section-head"><div><h2>Fundos: saldo comprado se aproxima de zero</h2><p>As datas de referência antecedem a recuperação de dezembro.</p></div></div><div class="kpis3"><div class="card"><small>LME · 27/11</small><div class="kpi-figure">1.834 lotes</div><p>−7.752 lotes; −80,9% ante 20/11 (cálculo).</p></div><div class="card"><small>LME · quatro semanas</small><div class="kpi-figure">−22.577 lotes</div><p>De 24.411 para 1.834 lotes (diferença calculada: −22.577; 02/12 citava −22.576).</p></div><div class="card"><small>Comex · 24/11 · histórico 02/12</small><div class="kpi-figure">10.223 contratos</div><p>Ante 18.012 em 17/11; −43,2% (cálculo).</p></div></div><div class="chart-pair" style="margin-top:14px"><div class="cop-chart"><h3>LME · posição líquida comprada</h3><div class="chart-meta">Lotes</div><div class="cop-barline"><span>13/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">16.149</span></div><div class="cop-barline"><span>20/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:59.36%"></div></div><span class="cop-bar-figure">9.586</span></div><div class="cop-barline"><span>27/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:11.36%"></div></div><span class="cop-bar-figure">1.834</span></div></div><div class="cop-chart"><h3>Comex · posição líquida comprada</h3><div class="chart-meta">Contratos</div><div class="cop-barline"><span>10/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:100.00%"></div></div><span class="cop-bar-figure">29.052</span></div><div class="cop-barline"><span>17/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:62.00%"></div></div><span class="cop-bar-figure">18.012</span></div><div class="cop-barline"><span>24/11</span><div class="cop-bar-track"><div class="cop-bar-fill" style="width:35.19%"></div></div><span class="cop-bar-figure">10.223</span></div></div></div><div class="note-box" style="margin-top:14px">Último COT LME: 27/11, repetido em 03/12. 24.411 − 1.834 = 22.577 lotes; 02/12 informava redução de 22.576. Diferença de 1 lote não conciliada. Comex é histórico de 02/12. Posições líquidas não indicam ausência de shorts; não há prova de short covering em dezembro.</div></section>
+<section id="balanco"><div class="section-head"><div><h2>Balanço global: déficit projetado para 2027</h2><p>Projeção reafirmada no relatório de 03/12, não resultado realizado.</p></div></div><div class="forecast-wrap"><div class="forecast"><div class="source-tag">2026 · projeção em 03/12</div><div class="huge signal-bear-text">+150 mil t</div><div class="desc">Superávit global estimado.</div></div><div class="forecast"><div class="source-tag">2027 · projeção em 03/12</div><div class="huge signal-bull-text">−340 mil t</div><div class="desc">Déficit global projetado.</div></div></div><div class="note-box" style="margin-top:14px">Projeções não são resultados realizados. A diferença entre os saldos é 490 mil t (cálculo), não uma estimativa isolada de queda da produção.</div></section>
+<section id="cronologia"><div class="section-head"><div><h2>Como a tese evoluiu desde 13/11</h2><p>Onze relatórios: da perda de suporte à recuperação técnica e aumento dos riscos de oferta.</p></div></div><div class="timeline">
+<div class="event red"><time>13 NOV</time><b>Base em avaliação</b><p>Média de 200 dias ainda parecia sustentar a correção.</p></div>
+<div class="event red"><time>17 NOV</time><b>200 DMA perdida</b><p>Preço rompe o suporte técnico relevante.</p></div>
+<div class="event red"><time>18 NOV</time><b>Venda de fundos</b><p>Correção acelera apesar do aperto físico chinês.</p></div>
+<div class="event red"><time>19 NOV</time><b>RSI 21</b><p>Sobrevenda; LME passa a contango.</p></div>
+<div class="event red"><time>23 NOV</time><b>RSI 19</b><p>US$ 11.948/t e risco de redistribuição regional.</p></div>
+<div class="event red"><time>25 NOV</time><b>Repique falha</b><p>Suporte 11.750–11.850 sob ameaça; novos shorts.</p></div>
+<div class="event green"><time>26 NOV</time><b>Compradores cautelosos</b><p>Doji após mínima 11.571 em 25/11; RSI 22, sem fundo confirmado.</p></div>
+<div class="event"><time>30 NOV</time><b>Repique sob resistência</b><p>Abertura 12.346,50; RSI 24; prêmio Xangai cai a 230 e estoques sobem.</p></div><div class="event"><time>01 DEZ</time><b>Faixa em disputa</b><p>Venda perto de 12.637,50; compras abaixo de 11.800; contango 5,60 e DXY acima de 104,30.</p></div><div class="event"><time>02 DEZ</time><b>Momentum melhora, fundos recuam</b><p>RSI 37; LME 1.834 lotes; resistência 12.400–12.500.</p></div><div class="event"><time>03 DEZ</time><b>Risco de oferta aumenta</b><p>20 DMA recuperada segundo o texto; possível cunha ascendente; clima e portos elevam risco.</p></div></div></section>
+<section id="glossario"><div class="section-head"><div><h2>Glossário de leitura rápida</h2><p>Termos da edição de 03/12 e das comparações históricas.</p></div></div><div class="glossary">
+<details><summary>Doji de pernas longas</summary><p>Candle no qual a cotação oscila bastante acima e abaixo, mas termina perto da abertura. Sugere disputa e indecisão, não compra suficiente para confirmar tendência.</p></details>
+<details><summary>Dip-buying</summary><p>Compras depois de uma queda, geralmente por percepção de preço atrativo. Pode provocar repique sem estabelecer fundo duradouro.</p></details>
+<details><summary>RSI / sobrevenda</summary><p>Indicador de momentum. Último valor numérico: 37 em 02/12; 03/12 não atualiza o RSI.</p></details>
+<details><summary>Stochastics</summary><p>Indicadores de momento. Um cruzamento para cima em níveis baixos pode anunciar recuperação, mas precisa de confirmação de preço.</p></details>
+<details><summary>Death cross</summary><p>Média mais curta cruza abaixo de outra mais longa. Em 26/11, a 55 DMA abaixo da 100 DMA indicava fraqueza de médio prazo.</p></details>
+<details><summary>DMA</summary><p>Daily moving average, média móvel de X pregões. O preço abaixo das médias pode encontrá-las como resistência em uma recuperação.</p></details>
+<details><summary>Contango</summary><p>Preço à vista abaixo do futuro. LME: US$ 32,65/t no fechamento de 02/12.</p></details>
+<details><summary>Backwardation</summary><p>Preço à vista maior que o futuro. O relatório afirma que a SHFE permanece em backwardation, indicando aperto chinês próximo.</p></details>
+<details><summary>TC / treatment charge</summary><p>Taxa de tratamento de concentrado. O índice CIF Ásia-Pacífico de −261,30/t em 27/11 permanece negativo.</p></details>
+<details><summary>Net long e fresh shorts</summary><p>Net long é a posição comprada menos a vendida; fresh shorts significa novas posições vendidas, que contribuem para reduzir o saldo líquido comprado.</p></details>
+<details><summary>Prêmio CIF Xangai</summary><p>Adicional comercial para entrega de cátodo importado na China nas condições CIF; distinto do preço outright LME e das ofertas anuais de suprimento.</p></details>
+<details><summary>LME, SHFE e Comex</summary><p>Mercados de futuros e estoques de bolsa em diferentes regiões. Seus inventários visíveis não equivalem à oferta total mundial.</p></details>
+<details><summary>PMI</summary><p>Indicador de atividade: acima de 50 aponta expansão em relação ao mês anterior; abaixo de 50, contração.</p></details><details><summary>PCE</summary><p>Índice de preços dos gastos de consumo pessoal dos EUA, acompanhado pelo Fed.</p></details><details><summary>Cunha ascendente</summary><p>Formação de preço com linhas ascendentes convergentes; pode sinalizar perda de força e risco de rompimento para baixo, ainda não confirmado.</p></details><details><summary>SX-EW</summary><p>Extração por solventes e eletro-obtenção: rota de produção de cátodo que pode depender da disponibilidade de ácido sulfúrico.</p></details></div></section>
+<section><div class="section-head"><div><h2>Checklist do analista</h2><p>Cinco sinais para verificar se as compras recentes se transformam em estabilização.</p></div></div><div class="checklist">
+<label class="check"><input type="checkbox"/><span>O preço sustenta a 20 DMA de US$ 12.762/t?</span></label>
+<label class="check"><input type="checkbox"/><span>A possível cunha rompe para baixo ou é invalidada?</span></label>
+<label class="check"><input type="checkbox"/><span>Interrupções climáticas se traduzem em perdas efetivas?</span></label>
+<label class="check"><input type="checkbox"/><span>Contango LME aumenta ou diminui e prêmios asiáticos se sustentam?</span></label>
+<label class="check"><input type="checkbox"/><span>Fundos voltam a ampliar posições compradas?</span></label>
+</div></section>
+<section id="fontes"><div class="section-head"><div><h2>Fontes, metodologia e limites</h2><p>Relatório-base e histórico explicitamente separados.</p></div></div><details class="source-panel" open=""><summary>Fonte principal e cautelas</summary><p>Fastmarkets, James Moore, <i>Research – Copper chart remain weak, but supply disruption risks intensify</i>, 03/12/2026, 09:01 GMT, pp. 1–2.</p><p>Histórico: 13, 17, 18, 19, 23, 25, 26 e 30/11; 01 e 02/12. Página 1: gráfico, médias, macro, estoques, spreads e prêmios. Página 2: TC, riscos de oferta, fundos e balanço.</p><ul><li>TC de 20/11 repetido, apesar de 27/11 já divulgado; não é nova queda.</li><li>SHFE: diferença de 2 t para 27/11; COT quatro semanas: diferença de 1 lote entre cálculo e relatório anterior.</li><li>Sem RSI numérico, cotação exata no texto, novo prêmio numérico ou data exata de estoque LME.</li><li>Prêmio de Xangai e spread de 30/11: divergências históricas mantidas e identificadas.</li><li>Setas técnicas laterais no curto/médio e alta no longo; texto indica riscos. Perdas climáticas não quantificadas; projeções não são fatos realizados.</li><li>Impacto dos drivers é avaliação qualitativa, sem score.</li></ul></details></section>
+<section><div class="final"><h2>Mensagem final</h2><p>O cobre melhora no curto prazo, mas <b>a recuperação não elimina o risco técnico</b>. O fechamento acima da 20 DMA é encorajador, enquanto a possível cunha e o death cross exigem cautela. O contango LME enfraquece o suporte imediato, mas riscos climáticos e logísticos podem agravar a oferta de concentrados. Acompanhar a confirmação de perdas físicas, a sustentação de US$ 12.762/t e o próximo COT.</p></div><div class="source">Base principal: Fastmarkets 02/12/2026. Contexto anterior identificado.</div></section>
+</main><footer><b style="color:var(--brand-dark);letter-spacing:.08em">AURICCHIO</b> · Observatório do Cobre · inteligência de mercado</footer>
+<script>const guidedSteps=[{"title": "1. O que aconteceu?", "intro": "O cobre continua a recuperação desde US$ 11.571/t em 25/11. O relatório aponta fechamento acima da 20 DMA de US$ 12.762/t.", "chain": ["Correção de novembro", "Momentum recupera", "20 DMA superada"], "insight": "Sinal positivo de curto prazo, não reversão confirmada.", "labels": ["Fato", "Interpretação"]}, {"title": "2. Por que a recuperação é frágil?", "intro": "Death cross 55/100 DMA, possível cunha ascendente, fundos quase neutros e contango crescente na LME.", "chain": ["Estrutura técnica fraca", "Convicção dos fundos limitada", "Risco de nova queda"], "insight": "A cunha é hipótese; posições dos fundos são de 27/11.", "labels": ["Fato", "Interpretação", "Hipótese"]}, {"title": "3. O que sustenta?", "intro": "Chuvas e inundações no Peru e Equador, portos afetados e alerta no Chile se somam a restrições mineiras.", "chain": ["Riscos de produção/logística", "Concentrado pode apertar", "Suporte potencial ao preço"], "insight": "Não há perdas adicionais quantificadas.", "labels": ["Fato", "Hipótese"]}, {"title": "4. O que pode mudar?", "intro": "Sustentar 20 DMA favorece recuperação; perder a região reabre risco para 11.571 e, em cenário mais profundo, 11.104/t.", "chain": ["20 DMA sustenta?", "Cunha se confirma?", "Oferta efetivamente diminui?"], "insight": "Cenários condicionais, não previsão.", "labels": ["Hipótese"]}, {"title": "5. O que observar?", "intro": "Cinco verificações objetivas.", "bullets": ["O preço sustenta a 20 DMA de US$ 12.762/t?", "A possível cunha rompe para baixo ou é invalidada?", "Interrupções climáticas se traduzem em perdas efetivas?", "Contango LME aumenta ou diminui e prêmios asiáticos se sustentam?", "Fundos voltam a ampliar posições compradas?"], "insight": "Separar confirmação de preço, fundos e oferta.", "labels": ["Checklist"]}];
+function renderGuided(i){const s=guidedSteps[i];let body=`<h3>${s.title}</h3><div class="intro">${s.intro}</div>`;if(s.chain){body+=`<div class="cause"><div class="box">${s.chain[0]}</div><div class="arrow">→</div><div class="box">${s.chain[1]}</div><div class="arrow">→</div><div class="box">${s.chain[2]}</div></div>`;}if(s.bullets){body+=`<div class="card" style="box-shadow:none"><ol style="margin:0;padding-left:20px;color:#526779;line-height:1.8">${s.bullets.map(x=>`<li>${x}</li>`).join('')}</ol></div>`;}body+=`<div class="insight">${s.insight}</div><div class="mini-labels">${s.labels.map(x=>`<span class="label ${x==='Fato'?'fact':x==='Interpretação'?'interp':x==='Hipótese'?'hyp':'fact'}">${x}</span>`).join('')}</div>`;document.getElementById('guidedPanel').innerHTML=body;}
+renderGuided(0);document.querySelectorAll('[data-step]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-step]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderGuided(Number(btn.dataset.step));}));
+const horizonData={"curto": [["Viés", "Neutro / melhora", "Seta lateral; texto aponta fechamento acima da 20 DMA.", ""], ["Referência", "12.762/t", "20 DMA; precisa sustentar.", ""], ["Contrapeso", "Cunha potencial", "Risco de retomada da queda.", "bear"], ["Pergunta", "Recuperação firme?", "Ainda sem confirmação de reversão.", ""]], "medio": [["Viés", "Neutro / frágil", "Seta lateral; death cross 55/100 DMA.", ""], ["Pressão", "Fundos neutros", "Saldo LME 1.834 lotes em 27/11.", "bear"], ["Contrapeso", "Oferta restrita", "Clima e logística podem agravar concentrado.", "bull"], ["Pergunta", "Cunha rompe?", "Formação não confirmada.", ""]], "longo": [["Viés", "Bullish", "Seta de alta do relatório.", "bull"], ["Oferta", "Déficit 2027", "340 mil t projetadas em 03/12.", "bull"], ["Demanda", "Eletrificação", "Contexto estrutural de 01/12.", "bull"], ["Risco", "Incerteza", "Projeção depende de oferta e demanda.", ""]]};
+function renderHorizon(h){document.getElementById('horizonCards').innerHTML=horizonData[h].map(x=>`<div class="card"><small>${x[0]}</small><div class="value ${x[3]}">${x[1]}</div><p>${x[2]}</p></div>`).join('');}
+renderHorizon('curto');document.querySelectorAll('[data-h]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-h]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderHorizon(btn.dataset.h);}));
+const bears=[["Cunha e death cross", "Alto", "Fato: 55 DMA abaixo da 100 DMA. Hipótese: cunha ascendente pode anteceder nova queda. Limite: sem rompimento confirmado."], ["Contango LME", "Alto", "Fato: US$ 32,65/t em 02/12; estoques 352.375 t. Interpretação: menor pressão imediata. Limite: disponibilidade regional desigual."], ["Fundos quase neutros", "Alto", "Fato: 1.834 lotes em 27/11. Impacto: menor convicção compradora; limite: dado anterior à recuperação de dezembro."], ["IA e tarifas", "Médio", "Fato: preocupações com IA e propostas tarifárias citadas. Hipótese: menor apetite por risco. Limite: sem perdas físicas comprovadas."]];
+const bulls=[["Riscos climáticos", "Alto", "Fato: inundações no Peru e Equador, ondulações portuárias e alerta vermelho no Chile. Hipótese: menor oferta. Limite: perdas não quantificadas."], ["Restrições mineiras e enxofre", "Alto", "Fato: greve HVC e paralisação subterrânea Oyu Tolgoi citadas. Risco: falta de enxofre afeta ácido e SX-EW. Limite: sem volume incremental."], ["Momentum em recuperação", "Médio", "Fato: estocásticos recuperam e fechamento acima da 20 DMA segundo o texto. Limite: cunha e death cross."], ["Déficit projetado", "Médio", "Projeção Fastmarkets: déficit 340 mil t em 2027, ante superávit 150 mil t em 2026. Limite: não são resultados realizados."]];
+function renderDrivers(id,data){document.getElementById(id).innerHTML=data.map(x=>`<div class="driver" tabindex="0" role="button" aria-expanded="false"><div class="driver-top"><span class="driver-name">${x[0]}</span><div class="driver-top-right"><span class="impact-badge">Impacto: ${x[1]}</span><span aria-hidden="true">⌄</span></div></div><div class="detail">${x[2]}</div></div>`).join('');}
+renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+function toggleDriver(d){d.classList.toggle('open');d.setAttribute('aria-expanded',String(d.classList.contains('open')));}
+document.addEventListener('click',e=>{const d=e.target.closest('.driver');if(d)toggleDriver(d);});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('driver')){e.preventDefault();toggleDriver(e.target);}});
+const scenarios={"base": ["Recuperação vulnerável", "Fechamento acima da 20 DMA melhora sentimento, mas a possível cunha ascendente mantém o risco de queda."], "bear": ["Risco de retomada da correção", "Perda sustentada da 20 DMA e rompimento da cunha podem reabrir teste da mínima de 11.571/t e, mais abaixo, 11.104/t."], "bull": ["Recuperação ganha força", "Sustentação acima de 12.762/t e invalidação da cunha favorecem teste das médias em 13.537–13.568/t; não confirmam sozinhas reversão estrutural."]};
+document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
+function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 03/12/2026\nFonte: Fastmarkets, James Moore, 03/12, 09:01 GMT.\nPERGUNTA: Riscos de oferta sustentam a recuperação técnica?\nFATOS: 20 DMA 12.762/t; fechamento acima segundo o texto. LME 352.375 t (data exata não informada), contango 32,65/t em 02/12; SHFE 35.475 t em 27/11, backwardation. Fundos LME 1.834 lotes em 27/11. Inundações Peru/Equador, portos afetados, alerta Chile; HVC e Oyu Tolgoi citados.\nINTERPRETAÇÃO: momentum melhora, death cross e possível cunha limitam confiança; oferta mineira segue restrita.\nNÍVEIS US$/t: 12.762 (20 DMA), 13.537 (40 DMA), 13.568 (200 DMA), 13.921 (100 DMA); 11.571 (mínima 25/11), 11.104 (máxima maio/2024).\nHIPÓTESES: perdas climáticas podem agravar concentrado; cunha pode romper para baixo. Projeção 2027 déficit 340 mil t; 2026 superávit 150 mil t.\nLIMITES: TC atual cita 20/11 −276/t; histórico 27/11 −261,30/t mais recente. SHFE diverge em 2 t; COT quatro semanas difere em 1 lote. Sem novo RSI numérico ou prêmio numérico, sem perdas climáticas quantificadas.\nPRÓXIMOS DIAS: O preço sustenta a 20 DMA de US$ 12.762/t? | A possível cunha rompe para baixo ou é invalidada? | Interrupções climáticas se traduzem em perdas efetivas? | Contango LME aumenta ou diminui e prêmios asiáticos se sustentam? | Fundos voltam a ampliar posições compradas?\n";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_03-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+(function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
+</script></body></html>
