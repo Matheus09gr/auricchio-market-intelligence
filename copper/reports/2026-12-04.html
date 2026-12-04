@@ -403,4 +403,15 @@ const scenarios={"base": ["Repique sem reversão confirmada", "Sobrevenda favore
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 04/12/2026\nFonte: Fastmarkets, Andy Farida, 04/12, 06:00 GMT.\nPERGUNTA: preço deprimido favorece repique apesar da tendência baixista?\nFATOS: estocásticos em recuperação; COT 27/11 saldo 1.834 lotes (−7.752), longs −5.565 e shorts +2.188.\nNÍVEIS US$/t: resistências 12.754 (20 DMA), 13.712 (50 DMA); suportes 12.000, 11.571 e 8.105 (distante).\nINTERPRETAÇÃO: momentum baixista e sobrevenda; repique não confirma reversão.\nHIPÓTESE: dip-buying e reposição sazonal no início de 2027.\nHISTÓRICO 03/12: LME 352.375 t; contango 32,65/t em 02/12; SHFE 35.475 t em 27/11 (divergência 2 t); déficit 2027 de 340 mil t projetado. TC 27/11 −261,30/t conforme 02/12. Não atualizados em 04/12.\nLIMITES: COT apresenta divergências de um lote (variação semanal pela decomposição e redução em quatro semanas); sem preço exato, RSI, estoques, spreads, TC ou projeções novos.\nACOMPANHAR: US$ 12.000/t e a mínima de US$ 11.571/t continuam defendidos? | O preço recupera e sustenta US$ 12.754/t (20 DMA)? | O próximo COT mostra retorno de longs ou novos shorts? | A reposição sazonal se confirma em compras físicas? | Estoques, prêmios e spreads mostram aperto ou alívio?";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_04-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-04",
+  "title": "Copper bouncing off March low",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "A correção do cobre abre espaço para um repique técnico e possíveis compras sazonais, mas o momentum permanece baixista. A defesa de US$ 11.571/t, a recuperação da 20 DMA em US$ 12.754/t e uma mudança no posicionamento dos fundos são sin..."
+}
+</script>
+</body></html>

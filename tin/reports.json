@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "display_date": "04/12/2026",
+      "title": "Tin prices consolidate after sell-off continues - supply remains tight",
+      "file": "./reports/2026-12-04.html",
+      "bias": "Bullish / recuperação técnica",
+      "physical": "Misto / estoques baixos",
+      "note": "Estanho consolida perto de US$ 41 mil/t; estocásticos bullish, mas reversão ampla não confirmada. LME em 3.455 t e SHFE sobe 5,1% na semana; dólar e juros limitam a recuperação."
+    },
     {
       "date": "2026-12-03",
       "display_date": "03/12/2026",

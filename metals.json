@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "metals": [
     {
       "id": "tin",
@@ -8,10 +8,10 @@
       "english": "Tin",
       "status": "available",
       "path": "./tin/",
-      "last_report": "03/12/2026",
-      "bias": "Bearish / recuperação frágil",
+      "last_report": "04/12/2026",
+      "bias": "Bullish / recuperação técnica",
       "physical": "Misto / estoques baixos",
-      "note": "Estanho sustenta a base de US$ 40.555/t, mas RSI em 42, queda do SOX e Cash–3M zerado limitam a recuperação. Estoques baixos dão suporte; tendência de alta não confirmada."
+      "note": "Estanho consolida perto de US$ 41 mil/t; estocásticos bullish, mas reversão ampla não confirmada. LME em 3.455 t e SHFE sobe 5,1% na semana; dólar e juros limitam a recuperação."
     },
     {
       "id": "copper",
@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "03/12/2026",
+      "last_report": "04/12/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "O cobre melhora no curto prazo, mas a recuperação não elimina o risco técnico . O fechamento acima da 20 DMA é encorajador, enquanto a possível cunha e o death cross exigem cautela. O contango LME enfraquece o suporte imediato, mas risco..."
+      "note": "A correção do cobre abre espaço para um repique técnico e possíveis compras sazonais, mas o momentum permanece baixista. A defesa de US$ 11.571/t, a recuperação da 20 DMA em US$ 12.754/t e uma mudança no posicionamento dos fundos são sin..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "03/12/2026",
+      "last_report": "04/12/2026",
       "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O físico ainda sustenta o zinco, mas não consegue sozinho transformar o rebound em tendência de alta. Budel e a escassez de concentrado amortecem a queda; em contrapartida, o dólar em 105, as expectativas de aperto monetário e a ausência..."
+      "note": "O zinco mantém suporte fundamental, mas o aperto para entrega imediata perdeu força. Estoques visíveis recuam e o concentrado continua escasso, enquanto o Cash–3M praticamente zerou. A Fastmarkets considera uma base em construção perto d..."
     },
     {
       "id": "nickel",

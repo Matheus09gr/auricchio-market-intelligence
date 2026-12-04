@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "display_date": "04/12/2026",
+      "title": "Copper bouncing off March low",
+      "file": "./reports/2026-12-04.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "A correção do cobre abre espaço para um repique técnico e possíveis compras sazonais, mas o momentum permanece baixista. A defesa de US$ 11.571/t, a recuperação da 20 DMA em US$ 12.754/t e uma mudança no posicionamento dos fundos são sin..."
+    },
     {
       "date": "2026-12-03",
       "display_date": "03/12/2026",

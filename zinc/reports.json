@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "display_date": "04/12/2026",
+      "title": "Observatório do Zinco — LME",
+      "file": "./reports/2026-12-04.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "O zinco mantém suporte fundamental, mas o aperto para entrega imediata perdeu força. Estoques visíveis recuam e o concentrado continua escasso, enquanto o Cash–3M praticamente zerou. A Fastmarkets considera uma base em construção perto d..."
+    },
     {
       "date": "2026-12-03",
       "display_date": "03/12/2026",
