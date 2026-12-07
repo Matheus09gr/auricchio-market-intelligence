@@ -403,4 +403,15 @@ const scenarios={"base": ["Consolidação em teste", "A defesa de 12.060–12.11
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 07/12/2026\nFonte: Fastmarkets, William Adams, 07/12, 09:37 GMT.\nPERGUNTA: O cobre está formando uma base ou apenas fazendo uma pausa antes de voltar a cair?\nCURTO: neutro; médio bullish; longo neutro (setas da fonte).\nFATOS: LME 340.650 t, SHFE 30.003 t, CIF Xangai US$ 275/t, TC −241,70/t em 04/12, Comex 820.997 tons em 04/12 (unidade original), CME/LME ~140/t. Estocásticos ~44.\nNÍVEIS US$/t: resistência 12.638, 12.780, 12.988, 13.926; suporte 12.060–12.111, 11.700, 11.571; risco 10.575–11.200.\nINTERPRETAÇÃO: queda pode ter excedido fundamentos, aperto chinês contrasta com estoques americanos elevados. TC melhora também por perda de créditos de subprodutos.\nHIPÓTESE: reposição fora dos EUA e defesa de suportes podem sustentar preço; bandeira pode preceder nova queda.\nHISTÓRICO: COT 27/11 1.834 lotes; Cash–3M 02/12 contango 32,65/t; projeção 03/12 déficit 2027 340 mil t. Não atualizados.\nLIMITES: sem novo preço exato, RSI, COT, spread ou balanço; datas de LME/SHFE/prêmio não explícitas; Comex sem conversão de unidade.\nACOMPANHAR: US$ 12.060–12.111/t continua defendido? | Preço rompe US$ 12.638/t e forma base? | SHFE continua caindo e prêmio Xangai se mantém? | Metal realmente sai da Comex ou o prêmio CME incentiva retenção? | TC continua melhorando e a reposição fora dos EUA se confirma?";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_07-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-07",
+  "title": "Copper prices consolidate – fundamentals mixed",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre está consolidando após uma queda que, na avaliação da Fastmarkets, pode ter excedido os fundamentos. A China volta a mostrar escassez regional, mas estoques americanos recordes e TCs menos negativos impedem uma leitura unilateral..."
+}
+</script>
+</body></html>

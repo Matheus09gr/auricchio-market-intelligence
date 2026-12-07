@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-07",
   "reports": [
+    {
+      "date": "2026-12-07",
+      "display_date": "07/12/2026",
+      "title": "Níquel consolida enquanto mercado aguarda quotas RKAB; momentum perde força",
+      "file": "./reports/2026-12-07.html",
+      "bias": "Curto neutral; médio neutral; longo neutral (William Adams 07/12); estocásticos bearish; expectativa qualitativa lateral a mais firme.",
+      "physical": "LME + SHFE 378.715 t em 07/12 (−1.101 t vs 03/12; +25,4% vs início 2026). Warrants cancelados LME 65.712 t com última observação em 01/12; Cash–3M não atualizado.",
+      "note": "RKAB 2027 225–250 mi t é rumor. O preço não tem cotação exata no PDF. Possível elevação de exportações filipinas de minério é risco, não fato realizado."
+    },
     {
       "date": "2026-12-03",
       "display_date": "03/12/2026",

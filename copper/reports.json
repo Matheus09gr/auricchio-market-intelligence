@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "reports": [
+    {
+      "date": "2026-12-07",
+      "display_date": "07/12/2026",
+      "title": "Copper prices consolidate – fundamentals mixed",
+      "file": "./reports/2026-12-07.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre está consolidando após uma queda que, na avaliação da Fastmarkets, pode ter excedido os fundamentos. A China volta a mostrar escassez regional, mas estoques americanos recordes e TCs menos negativos impedem uma leitura unilateral..."
+    },
     {
       "date": "2026-12-04",
       "display_date": "04/12/2026",

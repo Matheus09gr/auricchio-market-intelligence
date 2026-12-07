@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "reports": [
+    {
+      "date": "2026-12-07",
+      "display_date": "07/12/2026",
+      "title": "Tin MAs poised to complete bearish cross",
+      "file": "./reports/2026-12-07.html",
+      "bias": "Bearish / recuperação frágil",
+      "physical": "Apertado / regionalmente misto",
+      "note": "Estanho defende US$ 40.555/t, mas 100 DMA ameaça cruzar abaixo da 200 DMA. Backwardation de US$ 650/t em 04/12 oferece suporte; SOX cai 6,40% e Fed está no radar."
+    },
     {
       "date": "2026-12-04",
       "display_date": "04/12/2026",

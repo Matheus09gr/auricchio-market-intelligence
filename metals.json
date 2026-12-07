@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "metals": [
     {
       "id": "tin",
@@ -8,10 +8,10 @@
       "english": "Tin",
       "status": "available",
       "path": "./tin/",
-      "last_report": "04/12/2026",
-      "bias": "Bullish / recuperação técnica",
-      "physical": "Misto / estoques baixos",
-      "note": "Estanho consolida perto de US$ 41 mil/t; estocásticos bullish, mas reversão ampla não confirmada. LME em 3.455 t e SHFE sobe 5,1% na semana; dólar e juros limitam a recuperação."
+      "last_report": "07/12/2026",
+      "bias": "Bearish / recuperação frágil",
+      "physical": "Apertado / regionalmente misto",
+      "note": "Estanho defende US$ 40.555/t, mas 100 DMA ameaça cruzar abaixo da 200 DMA. Backwardation de US$ 650/t em 04/12 oferece suporte; SOX cai 6,40% e Fed está no radar."
     },
     {
       "id": "copper",
@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "04/12/2026",
+      "last_report": "07/12/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "A correção do cobre abre espaço para um repique técnico e possíveis compras sazonais, mas o momentum permanece baixista. A defesa de US$ 11.571/t, a recuperação da 20 DMA em US$ 12.754/t e uma mudança no posicionamento dos fundos são sin..."
+      "note": "O cobre está consolidando após uma queda que, na avaliação da Fastmarkets, pode ter excedido os fundamentos. A China volta a mostrar escassez regional, mas estoques americanos recordes e TCs menos negativos impedem uma leitura unilateral..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "04/12/2026",
+      "last_report": "07/12/2026",
       "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O zinco mantém suporte fundamental, mas o aperto para entrega imediata perdeu força. Estoques visíveis recuam e o concentrado continua escasso, enquanto o Cash–3M praticamente zerou. A Fastmarkets considera uma base em construção perto d..."
+      "note": "O zinco tem fundamentos de oferta favoráveis e espaço para uma recuperação sazonal, mas a reação atual ainda é frágil. O fechamento de posições vendidas e as compras na queda não comprovam uma nova tendência de alta. A recuperação precis..."
     },
     {
       "id": "nickel",
@@ -44,10 +44,10 @@
       "english": "Nickel",
       "status": "available",
       "path": "./nickel/",
-      "last_report": "03/12/2026",
-      "bias": "Curto bullish; médio bearish; longo neutral (William Adams 03/12). Andy Farida 02/12 mantinha leitura mensal bearish; divergência de autores/horizontes.",
-      "physical": "LME + SHFE 379.816 t em 03/12 (+25,8% vs início 2026); warrants cancelados LME 65.712 t em 01/12 (não são saídas comprovadas); Cash–3M não atualizado em 03/12.",
-      "note": "RKAB 225–250 milhões t para 2027 é rumor mencionado, não quota definitiva. A oferta HPAL pode crescer com enxofre menos caro e maior crédito de cobalto; embarques China não confirmados."
+      "last_report": "07/12/2026",
+      "bias": "Curto neutral; médio neutral; longo neutral (William Adams 07/12); estocásticos bearish; expectativa qualitativa lateral a mais firme.",
+      "physical": "LME + SHFE 378.715 t em 07/12 (−1.101 t vs 03/12; +25,4% vs início 2026). Warrants cancelados LME 65.712 t com última observação em 01/12; Cash–3M não atualizado.",
+      "note": "RKAB 2027 225–250 mi t é rumor. O preço não tem cotação exata no PDF. Possível elevação de exportações filipinas de minério é risco, não fato realizado."
     },
     {
       "id": "tungsten",
