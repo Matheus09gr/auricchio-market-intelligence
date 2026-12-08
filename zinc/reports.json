@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "display_date": "08/12/2026",
+      "title": "Observatório do Zinco — LME",
+      "file": "./reports/2026-12-08.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "O zinco voltou a testar suporte, mas a escassez de concentrado continua sustentando a hipótese de construção de uma base perto de US$ 3.400/t. O prêmio de Rotterdam subiu 41% entre 10/11 e 01/12, sinalizando pressão regional na Europa, e..."
+    },
     {
       "date": "2026-12-07",
       "display_date": "07/12/2026",

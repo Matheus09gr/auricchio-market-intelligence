@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "display_date": "08/12/2026",
+      "title": "Níquel em teste: base ou bear flag? Suporte em US$ 15 mil e fundos net short",
+      "file": "./reports/2026-12-08.html",
+      "bias": "Curto bearish; médio neutral; longo bearish (Andy Farida, 08/12); estocásticos rebounding. Base ainda não confirmada.",
+      "physical": "Sem nova leitura física em 08/12. Último estoque LME + SHFE de 378.715 t em 07/12; warrants cancelados LME 65.712 t em 01/12; Cash–3M do dia 30/11.",
+      "note": "Net short −1.302 lotes, ante net long +1.245 (mudança −2.547). RKAB 2027 não confirmada e o PDF não informa cotação exata de 08/12."
+    },
     {
       "date": "2026-12-07",
       "display_date": "07/12/2026",

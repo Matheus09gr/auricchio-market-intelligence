@@ -403,4 +403,15 @@ const scenarios={"base": ["Base em formação", "O preço tenta estabilizar acim
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 08/12/2026\nFonte: Fastmarkets, James Moore, 08/12/2026 08:46 GMT.\nPERGUNTA: Por que o dólar forte ainda pressiona o cobre mesmo com minas chilenas sofrendo interrupções?\nVIÉS: neutro/neutro/bullish (setas); texto aponta fraqueza de médio prazo.\nFATOS: LME 340.650 t; contango 62,29/t em 07/12; SHFE backwardation; 30.003 t repetidos de 07/12 (data 27/12 inconsistente); TC −241,70/t em 04/12; COT 1.834 lotes em 27/11. Clima afeta Caserones, Escondida e Quebrada Blanca.\nNÍVEIS US$/t: 12.535 (20 DMA), 12.693, 13.365, 13.557, 13.882; 11.700 (antiga mínima), 11.571 (mínima 2026), 11.104 (referência estrutural).\nINTERPRETAÇÃO: dólar forte e contango limitam recuperação; TC menos negativo não prova aumento de oferta.\nHIPÓTESES: possíveis novas perdas de oferta e rompimento de cunha; Fed em 09/12.\nPROJEÇÃO: superávit 150 mil t 2026; déficit 340 mil t 2027.\nHISTÓRICO: prêmio CIF 275/t e CME/LME ~140/t de 07/12; Comex em tons sem conversão.\nLIMITES: sem nova cotação exata, RSI, DXY, COT posterior a 27/11 ou volumes perdidos.\nACOMPANHAR: O cobre recupera e sustenta US$ 12.535/t (20 DMA)? | A mínima de US$ 11.571/t segue defendida? | O dólar e a decisão do Fed de 09/12 aliviam a pressão? | O contango LME recua e os estoques/prêmios chineses confirmam aperto? | As interrupções nas minas se prolongam ou geram perdas quantificadas?";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_08-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-08",
+  "title": "Dollar strength continues to weigh on copper sentiment",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O dólar forte e o contango crescente na LME limitam a recuperação, apesar de interrupções efetivas no Chile e aperto físico chinês. A defesa da mínima de US$ 11.571/t e a recuperação da 20 DMA de US$ 12.535/t são os primeiros testes. A d..."
+}
+</script>
+</body></html>

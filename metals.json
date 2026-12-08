@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "metals": [
     {
       "id": "tin",
@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "07/12/2026",
+      "last_report": "08/12/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "O cobre está consolidando após uma queda que, na avaliação da Fastmarkets, pode ter excedido os fundamentos. A China volta a mostrar escassez regional, mas estoques americanos recordes e TCs menos negativos impedem uma leitura unilateral..."
+      "note": "O dólar forte e o contango crescente na LME limitam a recuperação, apesar de interrupções efetivas no Chile e aperto físico chinês. A defesa da mínima de US$ 11.571/t e a recuperação da 20 DMA de US$ 12.535/t são os primeiros testes. A d..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "07/12/2026",
+      "last_report": "08/12/2026",
       "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O zinco tem fundamentos de oferta favoráveis e espaço para uma recuperação sazonal, mas a reação atual ainda é frágil. O fechamento de posições vendidas e as compras na queda não comprovam uma nova tendência de alta. A recuperação precis..."
+      "note": "O zinco voltou a testar suporte, mas a escassez de concentrado continua sustentando a hipótese de construção de uma base perto de US$ 3.400/t. O prêmio de Rotterdam subiu 41% entre 10/11 e 01/12, sinalizando pressão regional na Europa, e..."
     },
     {
       "id": "nickel",
@@ -44,10 +44,10 @@
       "english": "Nickel",
       "status": "available",
       "path": "./nickel/",
-      "last_report": "07/12/2026",
-      "bias": "Curto neutral; médio neutral; longo neutral (William Adams 07/12); estocásticos bearish; expectativa qualitativa lateral a mais firme.",
-      "physical": "LME + SHFE 378.715 t em 07/12 (−1.101 t vs 03/12; +25,4% vs início 2026). Warrants cancelados LME 65.712 t com última observação em 01/12; Cash–3M não atualizado.",
-      "note": "RKAB 2027 225–250 mi t é rumor. O preço não tem cotação exata no PDF. Possível elevação de exportações filipinas de minério é risco, não fato realizado."
+      "last_report": "08/12/2026",
+      "bias": "Curto bearish; médio neutral; longo bearish (Andy Farida, 08/12); estocásticos rebounding. Base ainda não confirmada.",
+      "physical": "Sem nova leitura física em 08/12. Último estoque LME + SHFE de 378.715 t em 07/12; warrants cancelados LME 65.712 t em 01/12; Cash–3M do dia 30/11.",
+      "note": "Net short −1.302 lotes, ante net long +1.245 (mudança −2.547). RKAB 2027 não confirmada e o PDF não informa cotação exata de 08/12."
     },
     {
       "id": "tungsten",

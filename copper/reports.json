@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "display_date": "08/12/2026",
+      "title": "Dollar strength continues to weigh on copper sentiment",
+      "file": "./reports/2026-12-08.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O dólar forte e o contango crescente na LME limitam a recuperação, apesar de interrupções efetivas no Chile e aperto físico chinês. A defesa da mínima de US$ 11.571/t e a recuperação da 20 DMA de US$ 12.535/t são os primeiros testes. A d..."
+    },
     {
       "date": "2026-12-07",
       "display_date": "07/12/2026",
