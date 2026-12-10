@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#2c918b" name="theme-color"/>
+<title>Auricchio | Observatório do Níquel — 09/12/2026 | LME</title>
+<style>
+  :root{
+    --ink:#243238; --ink2:#3f5158; --muted:#728086; --line:#dde4e5;
+    --paper:#f6f8f7; --white:#fff; --bear:#c85252; --bear-bg:#fff1ef;
+    --bull:#2b806b; --bull-bg:#edf8f4; --neutral:#708086; --nav:#263a3d;
+    --brand:#2c918b; --brand-dark:#23736f; --brand-soft:#e8f4f2; --metal:#8b979b;
+    --metal-light:#edf0f0; --gold:#9b7a3d; --gold-bg:#fff8e9; --blue-bg:#edf5f5;
+    --shadow:0 12px 30px rgba(38,58,61,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:inherit}
+  button{font:inherit}
+  .topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid #e1e7e7;box-shadow:0 4px 18px rgba(38,58,61,.035)}
+  .topbar .wrap{max-width:1240px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:34px;padding:10px 24px}
+  .brand-lockup{display:flex;align-items:center;gap:13px;flex:0 0 auto;text-decoration:none}
+  .brand-accent{width:5px;height:38px;border-radius:99px;background:linear-gradient(180deg,var(--brand) 0 68%,#9aa6a9 68% 100%)}
+  .brand-copy{display:flex;flex-direction:column;line-height:1}
+  .brand-name{font-size:19px;font-weight:900;letter-spacing:.105em;color:var(--brand-dark)}
+  .brand-sub{margin-top:7px;font-size:10px;font-weight:750;letter-spacing:.16em;color:#8a969a;text-transform:uppercase}
+  .nav-shell{display:flex;align-items:center;gap:18px;min-width:0}
+  .main-nav{display:flex;align-items:center;gap:4px;font-size:13.5px;overflow:visible}
+  .main-nav>a,.more-menu>summary{display:flex;align-items:center;text-decoration:none;color:#53666b;padding:9px 10px;border-radius:9px;white-space:nowrap;font-weight:650;cursor:pointer;list-style:none}
+  .main-nav>a:hover,.more-menu>summary:hover{color:var(--brand-dark);background:var(--brand-soft)}
+  .main-nav>a.primary-nav{color:var(--brand-dark);background:#f1f7f6;font-weight:800}
+  .more-menu{position:relative}
+  .more-menu>summary::-webkit-details-marker{display:none}
+  .more-menu>summary:after{content:"⌄";font-size:12px;margin-left:6px;color:#8b989b}
+  .more-menu[open]>summary{color:var(--brand-dark);background:var(--brand-soft)}
+  .more-dropdown{position:absolute;right:0;top:calc(100% + 10px);width:190px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);display:grid;gap:2px}
+  .more-dropdown a{text-decoration:none;color:#53666b;padding:10px 11px;border-radius:8px;font-size:13px;font-weight:650}
+  .more-dropdown a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .menu-toggle{display:none;border:1px solid #dce5e4;background:#fff;color:var(--brand-dark);border-radius:10px;padding:9px 11px;font-size:13px;font-weight:800}
+
+  .hero{background:linear-gradient(180deg,#edf5f4 0%,#f8faf9 72%,#ffffff 100%);border-bottom:1px solid var(--line)}
+  .hero .wrap{max-width:1180px;margin:auto;padding:54px 22px 40px}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--brand-dark);text-transform:uppercase}
+  h1{font-size:clamp(34px,5vw,62px);line-height:.98;margin:12px 0 14px;max-width:940px;letter-spacing:-.045em}
+  .lede{font-size:18px;line-height:1.6;color:#647378;max-width:900px}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  button,.pill{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:750;cursor:pointer}
+  button.primary{background:var(--brand);color:white;border-color:var(--brand)}
+  button:hover{transform:translateY(-1px)}
+
+  main{max-width:1180px;margin:auto;padding:22px}
+  section{margin:26px 0 48px}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}
+  .section-head h2{font-size:28px;margin:0;letter-spacing:-.025em;color:#2d4145;position:relative;padding-left:14px}.section-head h2:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:99px;background:var(--brand)}
+  .section-head p{margin:5px 0 0;color:var(--muted);line-height:1.5}
+  .grid{display:grid;gap:14px}
+  .columns{grid-template-columns:1fr 1fr}
+  .cards4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(16,37,63,.04)}
+  .card small{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#718292;font-weight:800}
+  .card .value{font-size:25px;font-weight:850;margin:7px 0 5px;letter-spacing:-.03em}
+  .card p{margin:0;color:#66798a;font-size:14px;line-height:1.5}
+  .bear{color:var(--bear)} .bull{color:var(--bull)}
+
+  .question{max-width:1180px;margin:26px auto 0;padding:0 22px}
+  .question-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+  .question-card h2{margin:0 0 5px;font-size:22px}
+  .question-card p{margin:0;color:var(--muted);line-height:1.5}
+  .tag{padding:8px 11px;border-radius:10px;background:#eef3f7;color:#3a566e;font-size:12px;font-weight:800}
+
+  .starter{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .starter-grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:18px;align-items:start}
+  .starter h3{margin:0 0 8px;font-size:23px}
+  .starter p{margin:0;color:var(--muted);line-height:1.6}
+  .four-blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .block{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fbfcfd}
+  .block b{display:block;margin-bottom:5px}
+  .block span{font-size:13px;color:var(--muted);line-height:1.45}
+  .block .num{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--brand-dark);color:#fff;font-size:12px;font-weight:900;margin-bottom:10px}
+
+  .guided{display:grid;grid-template-columns:240px 1fr;gap:16px}
+  .guided-menu{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;position:sticky;top:75px;height:max-content}
+  .guided-menu button{width:100%;border:0;border-radius:10px;text-align:left;padding:12px;background:transparent;font-weight:800;color:#496277}
+  .guided-menu button.active{background:#eef4f8;color:var(--ink)}
+  .guided-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;min-height:300px}
+  .guided-panel h3{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}
+  .guided-panel .intro{color:var(--muted);line-height:1.55;margin-bottom:18px}
+  .cause{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;gap:8px;align-items:center;margin:18px 0}
+  .cause .box{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcfd;text-align:center;font-weight:750}
+  .cause .arrow{text-align:center;color:#91a5b5;font-size:22px;font-weight:900}
+  .insight{padding:14px 16px;border-radius:12px;background:var(--blue-bg);color:#315d5a;line-height:1.55}
+  .mini-labels{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .label{font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 9px;border:1px solid}
+  .fact{color:#275b7a;background:#edf6fb;border-color:#b9d9ea}
+  .interp{color:#7b5d1c;background:var(--gold-bg);border-color:#ead69c}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  .memory3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .memory{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}
+  .memory strong{font-size:30px;display:block;color:#9cb0bf;margin-bottom:8px}
+  .memory b{font-size:18px;display:block;margin-bottom:7px}
+  .memory p{color:var(--muted);line-height:1.5;margin:0}
+
+  .controls{display:flex;gap:8px;flex-wrap:wrap}
+  .seg{padding:8px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:750;font-size:13px;cursor:pointer}
+  .seg.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+
+  .driver-list{display:grid;gap:10px;margin-top:12px}
+  .driver{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcfd;cursor:pointer}
+  .driver-top{display:flex;justify-content:space-between;gap:14px;align-items:center}
+  .driver-name{font-weight:800}
+  .driver .detail{display:none;color:#607486;font-size:13px;line-height:1.5;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+  .driver.open .detail{display:block}
+  .bar{height:7px;border-radius:99px;background:#e8eef3;margin-top:9px;overflow:hidden}
+  .bar > i{display:block;height:100%;border-radius:99px}
+  .bearbar{background:var(--bear)} .bullbar{background:var(--bull)}
+  .balance{display:grid;grid-template-columns:1fr 160px 1fr;gap:16px;align-items:center}
+  .scale{height:16px;border-radius:99px;background:linear-gradient(90deg,var(--bear),#e7c8a6 48%,#dceee8 52%,var(--bull));position:relative}
+  .needle{position:absolute;top:-7px;width:3px;height:30px;background:var(--ink);left:36%;border-radius:2px}
+  .scale-label{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;margin-top:7px}
+
+  .level-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+  .level-ladder{position:relative;padding:12px 0}
+  .level-line{position:absolute;left:18px;top:20px;bottom:20px;width:2px;background:#cbd8e2}
+  .level{position:relative;margin:10px 0 10px 34px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .level:before{content:"";position:absolute;left:-23px;top:50%;transform:translateY(-50%);width:12px;height:12px;border-radius:50%;background:#9fb2c2;border:3px solid white;box-shadow:0 0 0 1px #9fb2c2}
+  .level.critical{border-color:#e7abab;background:#fff5f3}.level.critical:before{background:var(--bear);box-shadow:0 0 0 1px var(--bear)}
+  .level.support{border-color:#abd4c9;background:#f2fbf8}.level.support:before{background:var(--bull);box-shadow:0 0 0 1px var(--bull)}
+  .level b{font-size:17px}
+  .level span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+
+  .mini-chart{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .metricbox{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+  .metricbox h3{margin:0 0 10px;font-size:16px}
+  .compare{display:grid;gap:8px}
+  .compare-row{display:grid;grid-template-columns:70px 1fr 70px;gap:10px;align-items:center;font-size:13px}
+  .track{height:12px;background:#eaf0f4;border-radius:8px;overflow:hidden}
+  .fill{height:100%;background:var(--neutral)}
+  .physical-note{margin-top:12px;padding:12px 14px;background:#edf5fa;border-radius:12px;color:#315d5a;font-weight:700;line-height:1.5}
+
+  .relation{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .relation-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px}
+  .relation-card h3{margin:0 0 10px;font-size:17px}
+  .relation-row{display:grid;grid-template-columns:1fr 34px 1fr;gap:8px;align-items:center}
+  .relation-box{padding:12px;border-radius:11px;text-align:center;background:#f7f9fb;border:1px solid var(--line);font-size:13px;font-weight:800}
+  .relation-arrow{text-align:center;color:#91a5b5;font-size:20px;font-weight:900}
+
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch}
+  .flow .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;position:relative}
+  .flow .step:not(:last-child):after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:#91a5b5;font-size:22px;font-weight:900;z-index:2}
+  .step b{display:block;margin-bottom:4px}.step span{font-size:13px;color:var(--muted)}
+
+  .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .event{border-top:4px solid #9aaebe;background:#fff;border-radius:10px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px}
+  .event.red{border-top-color:var(--bear)} .event.green{border-top-color:var(--bull)}
+  .event time{font-size:11px;color:var(--muted);font-weight:800}
+  .event b{display:block;margin:5px 0;font-size:14px}.event p{font-size:12px;color:var(--muted);margin:0;line-height:1.4}
+
+  .glossary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  summary{cursor:pointer;font-weight:800}
+  details p{color:var(--muted);font-size:13px;line-height:1.5}
+
+  .checklist{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .check{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;gap:10px;align-items:flex-start}
+  .check input{margin-top:3px}
+  .final{background:var(--brand-dark);color:#fff;border-radius:18px;padding:24px}
+  .final h2{margin:0 0 8px}.final p{margin:0;color:#dbe8f1;line-height:1.6}
+  .source{font-size:12px;color:#7d8b98;margin-top:12px}
+  footer{padding:30px 22px 50px;text-align:center;color:#7b8b99;font-size:12px}
+
+
+    .brand-rule{height:4px;background:linear-gradient(90deg,var(--brand) 0 58%,var(--metal) 58% 72%,transparent 72%);border-radius:99px;margin:0 0 20px;width:150px}
+  .auricchio-kicker{display:flex;align-items:center;gap:10px;color:var(--brand-dark);font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+  .auricchio-kicker:before{content:"";width:26px;height:3px;background:var(--brand);border-radius:99px}
+  .industrial-band{border:1px solid #d9e2e1;background:linear-gradient(135deg,#273b3d 0%,#3c5052 52%,#6f7d7f 52%,#889497 100%);border-radius:16px;padding:18px;color:white;position:relative;overflow:hidden}
+  .industrial-band:after{content:"";position:absolute;right:-30px;top:-55px;width:180px;height:180px;border:32px solid rgba(255,255,255,.07);transform:rotate(35deg)}
+  .industrial-band b{position:relative;z-index:2;font-size:18px}.industrial-band p{position:relative;z-index:2;color:#e5eeee;margin:6px 0 0;max-width:760px;line-height:1.5}
+  .card,.starter,.question-card,.guided-panel,.guided-menu,.metricbox,.relation-card,.path,.demand-card,.source-panel,.memory,.evidence{border-color:#dfe6e5}
+  .tag{background:var(--brand-soft);color:var(--brand-dark)}
+  .seg.active{background:var(--brand-dark);border-color:var(--brand-dark)}
+  .guided-menu button.active{background:var(--brand-soft);color:var(--brand-dark)}
+  .block .num{background:var(--brand)}
+  .physical-note,.insight{background:var(--brand-soft);color:#315d5a}
+  .final{background:linear-gradient(135deg,var(--brand-dark),#2e4648)}
+  .final p{color:#e8f3f2}
+  .level.support{border-color:#a8d5cf;background:#f0f9f7}
+  .level.critical{border-color:#e5b3ad;background:#fff4f2}
+  .fact{color:#256b67;background:#eaf7f5;border-color:#b9ddd9}
+  .interp{color:#6a5b2a;background:#fff8e8;border-color:#e7d79e}
+  .hyp{color:#7a3a3a;background:#fff1ef;border-color:#edc0ba}
+
+  @media(max-width:900px){
+    .cards4,.timeline,.memory3{grid-template-columns:repeat(2,1fr)}
+    .columns,.level-wrap,.balance,.starter-grid,.guided,.relation{grid-template-columns:1fr}
+    .guided-menu{position:static;display:flex;overflow:auto}
+    .guided-menu button{min-width:180px}
+    .flow{grid-template-columns:1fr 1fr}.flow .step:after{display:none}
+    .checklist,.glossary{grid-template-columns:1fr 1fr}
+    .four-blocks{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{align-items:flex-start;flex-direction:column;gap:8px}
+    .hero .wrap{padding-top:36px}
+    .cards4,.timeline,.flow,.checklist,.glossary,.mini-chart,.memory3,.four-blocks{grid-template-columns:1fr}
+    .question-card{grid-template-columns:1fr}
+    .cause{grid-template-columns:1fr}
+    .cause .arrow{transform:rotate(90deg)}
+  }
+  .impact-badge{font-size:11px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 8px;background:#eef3f7;color:#496277;border:1px solid #d7e1e8}
+  .driver-top-right{display:flex;align-items:center;gap:8px}
+  .evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .evidence{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .evidence h3{margin:0 0 8px;font-size:17px}
+  .evidence p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .big-callout{background:linear-gradient(180deg,#ffffff 0%,#f6f9fb 100%);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .big-callout h3{margin:0 0 10px;font-size:22px}
+  .big-callout p{margin:0;color:var(--muted);line-height:1.6}
+  .two-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .path{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .path h3{margin:0 0 10px;font-size:17px}
+  .path ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.65;font-size:13px}
+  .data-table{width:100%;border-collapse:collapse;font-size:13px}
+  .data-table th,.data-table td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .data-table th{color:#5b7184;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+  .data-table tr:last-child td{border-bottom:0}
+  .note-box{padding:13px 15px;border:1px dashed #b9c8d4;border-radius:12px;background:#fbfcfd;color:#5e7283;font-size:13px;line-height:1.55}
+  .source-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .source-panel summary{font-weight:850}
+  .source-panel p,.source-panel li{font-size:13px;color:var(--muted);line-height:1.55}
+  .signal-row{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;margin:9px 0}
+  .signal-name{font-weight:800;font-size:13px}
+  .signal-track{height:10px;background:#edf1f4;border-radius:99px;overflow:hidden}
+  .signal-fill{height:100%;border-radius:99px}
+  .signal-bear{background:var(--bear)} .signal-bull{background:var(--bull)} .signal-neutral{background:#8ca0b2}
+  .signal-label{text-align:right;font-size:12px;color:var(--muted);font-weight:800}
+  .demand-map{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .demand-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .demand-card h3{margin:0 0 6px;font-size:17px}
+  .demand-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+  .dot-red{background:var(--bear)} .dot-green{background:var(--bull)} .dot-gray{background:#8ca0b2}
+
+  @media(max-width:980px){
+    .topbar .wrap{min-height:70px;padding:10px 18px}
+    .menu-toggle{display:block}
+    .nav-shell{position:relative}
+    .main-nav{display:none;position:absolute;right:0;top:48px;width:230px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(38,58,61,.14);flex-direction:column;align-items:stretch;z-index:40}
+    .main-nav.open{display:flex}
+    .main-nav>a,.more-menu>summary{padding:11px 12px}
+    .more-dropdown{position:static;width:auto;margin:4px 0 0;box-shadow:none;border:0;border-left:2px solid var(--brand-soft);border-radius:0;padding:2px 0 2px 8px}
+  }
+  @media(max-width:560px){
+    .topbar .wrap{flex-direction:row;align-items:center;gap:12px}
+    .brand-name{font-size:17px}
+    .brand-sub{font-size:9px;letter-spacing:.12em}
+    .brand-accent{height:34px}
+    .main-nav{right:-2px;width:min(250px,calc(100vw - 28px))}
+  }
+
+
+/* Refinamentos do Observatório de Níquel preservando o design Auricchio v5 */
+html{scroll-padding-top:92px}
+.hero .wrap{padding-top:52px;padding-bottom:45px}
+.eyebrow{font-size:11px}
+.card .value{overflow-wrap:anywhere}
+.metric-large{font-size:clamp(29px,4vw,42px);font-weight:850;letter-spacing:-.035em;line-height:1.08;margin:8px 0}
+.sidenote{font-size:12px;color:var(--muted);line-height:1.5}
+.subhead{font-size:18px;color:#2d4145;margin:0 0 10px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat-panel{padding:18px;border:1px solid var(--line);background:white;border-radius:16px}
+.stat-panel .big{font-size:29px;font-weight:850;letter-spacing:-.025em;margin:5px 0 4px}
+.stat-panel span{font-size:12px;color:var(--muted);line-height:1.5}
+.viz-stack{display:grid;gap:15px;margin-top:14px}
+.viz-row{display:grid;grid-template-columns:minmax(125px,190px) minmax(0,1fr) 105px;gap:14px;align-items:center}
+.viz-row .lbl{font-size:13px;font-weight:750;color:#44585e}
+.viz-row .num{text-align:right;font-size:14px;font-weight:800;white-space:nowrap}
+.viz-track{height:16px;background:#eef2f2;border-radius:7px;overflow:hidden}
+.viz-fill{height:100%;border-radius:7px;background:#84959a;min-width:2px}
+.viz-fill.brand{background:var(--brand)}
+.viz-fill.bear{background:var(--bear)}
+.viz-fill.bull{background:var(--bull)}
+.viz-legend{font-size:12px;color:#75868a;line-height:1.5;margin-top:10px}
+.dual-balance{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.balance-block{border-radius:14px;border:1px solid var(--line);padding:17px;background:white}
+.balance-block .balance-number{font-size:34px;font-weight:880;letter-spacing:-.04em;margin:10px 0 7px}
+.balance-block .foot{font-size:13px;color:var(--muted);line-height:1.5}
+.balance-block .stripe{height:5px;margin-top:15px;border-radius:99px;background:#a7b5b7}
+.balance-block.surplus .stripe{background:var(--bear)}
+.balance-block.deficit .stripe{background:var(--bull)}
+.technical-path{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 18px}
+.technical-path div{border:1px solid var(--line);background:#fbfcfc;border-radius:12px;padding:12px}
+.technical-path small{display:block;color:var(--muted);margin-top:7px;font-size:12px;line-height:1.4}
+.technical-path b{font-size:18px}
+.technical-path .key{border-color:#b8dcd7;background:#f1f8f7}
+.technical-path .danger{border-color:#ead1cb;background:#fff7f5}
+.straight-note{display:flex;gap:12px;align-items:flex-start;border-left:4px solid var(--brand);background:#f3f8f7;padding:15px 17px;border-radius:0 12px 12px 0;color:#455f61;line-height:1.6}
+.straight-note b{color:var(--ink)}
+.grid-note{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid-note .note-box{height:100%}
+.rail{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.rail .label{font-weight:850}
+.rail .time{font-size:12px;color:var(--muted)}
+.driver .detail p{margin:5px 0 9px}
+.driver .detail b{color:#3a5a5b}
+.driver .detail .limitation{color:#79858a}
+.source-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.source-meta span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:12px;background:#f8faf9;color:#586a6d}
+.glossary details{align-self:start}
+.check input{accent-color:var(--brand);width:17px;height:17px}
+.check.completed{background:#f0f9f7;border-color:#a8d5cf}
+.hidden-when-empty:empty{display:none}
+@media(max-width:900px){.stat-grid{grid-template-columns:1fr 1fr}.dual-balance{grid-template-columns:1fr 1fr}.evidence-grid,.demand-map{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.stat-grid,.dual-balance,.grid-note,.technical-path,.evidence-grid,.demand-map{grid-template-columns:1fr}.viz-row{grid-template-columns:minmax(84px,108px) minmax(0,1fr) 92px;gap:9px}.viz-row .lbl{font-size:12px}.viz-row .num{font-size:12px}.card{padding:16px}.hero h1{line-height:1.03}.section-head{align-items:stretch;flex-direction:column}.section-head h2{font-size:24px}.guided-menu{overflow-x:auto;scrollbar-width:thin}.guided-menu button{min-width:165px} .flow{grid-template-columns:1fr} .topbar .wrap{padding:10px 13px}}
+@media print{.topbar,.hero-actions,.controls,.menu-toggle,.guided-menu{display:none!important}.guided{grid-template-columns:1fr}.guided-panel{min-height:auto}.card,.source-panel{break-inside:avoid}body{background:#fff}}
+
+
+/* Atualização 25/11: leitura mensal em primeiro plano, sem reestilizar o observatório anterior */
+.monthly-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:15px;align-items:stretch}
+.monthly-ladder{display:grid;gap:9px;margin:18px 0}
+.month-level{display:grid;grid-template-columns:minmax(0,1fr) 55px 134px;gap:12px;align-items:center;padding:6px 2px}
+.month-label{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.month-label b{font-size:22px;letter-spacing:-.02em;white-space:nowrap}
+.month-label span{font-size:12px;color:var(--muted)}
+.month-track{position:relative;height:1px;background:#b9c5c7}
+.month-dot{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);height:8px;width:8px;border-radius:50%;background:#84979b}
+.month-type{font-size:12px;color:#6a7c81;text-align:right}
+.month-band{display:grid;grid-template-columns:38px 1fr;align-items:center;gap:12px;padding:14px 15px;border:1px solid var(--line);border-radius:12px;background:#f8faf9;transition:background .18s,border-color .18s,box-shadow .18s}
+.month-band-icon{font-size:21px;font-weight:850;text-align:center;color:#819295}
+.month-band b{display:block;font-size:19px;letter-spacing:-.015em;margin-bottom:4px}
+.month-band span{display:block;color:#667679;font-size:13px;line-height:1.55}
+.month-band.month-active{box-shadow:0 0 0 2px rgba(44,145,139,.12);border-color:#77b9b2;background:#f2f9f7}
+.month-band.washout-band.month-active{border-color:#dfa39b;background:#fff5f3;box-shadow:0 0 0 2px rgba(200,82,82,.10)}
+.month-band.reversal-band.month-active{border-color:#9bcdbb;background:#f1f9f5}
+.month-band.washout-band .month-band-icon,.month-band.base-band .month-band-icon{color:var(--bear)}
+.month-band.reversal-band .month-band-icon{color:var(--bull)}
+.monthly-reading>.value{font-size:24px;line-height:1.2;margin:12px 0 10px}
+.monthly-reading>p{font-size:15px;line-height:1.7}
+.monthly-steps{display:grid;gap:10px;margin-top:13px}
+.monthly-steps>div{display:grid;grid-template-columns:27px 1fr;gap:10px;align-items:start;font-size:13px;line-height:1.5;color:#50666a}
+.monthly-steps b{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#e8f4f2;color:var(--brand-dark)}
+.divider-inline{height:1px;background:var(--line);margin:20px 0 16px}
+#mensal{scroll-margin-top:84px}
+#mensal .section-head{align-items:center}
+@media(max-width:900px){.monthly-grid{grid-template-columns:1fr}.month-level{grid-template-columns:minmax(0,1fr) 30px minmax(90px,120px)}}
+@media(max-width:560px){.month-level{grid-template-columns:minmax(0,1fr) 25px 90px;gap:7px}.month-label{gap:2px}.month-label b{font-size:19px}.month-label span{display:block;width:100%;font-size:11px}.month-type{font-size:10px}.month-band b{font-size:17px}.month-band{padding:12px}.monthly-steps{gap:8px}.hero .wrap{padding-top:35px}.monthly-reading .value{font-size:22px}}
+@media print{.monthly-grid{grid-template-columns:1.1fr .9fr}.month-band{break-inside:avoid}}
+
+/* Incremento de 26/11: alinhamento ao sistema visual existente */
+.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#atual,#estoque26{scroll-margin-top:88px}
+#atual .section-head{align-items:center}
+#atual .stat-panel .big{font-size:25px}
+#atual .level-ladder .level b{font-variant-numeric:tabular-nums}
+#estoque26 .metricbox p{font-size:14px;color:#66798a;line-height:1.6}
+@media(max-width:960px){.cards3{grid-template-columns:1fr 1fr}#atual .section-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.cards3{grid-template-columns:1fr}#atual .controls{width:100%}#atual .controls button{flex:1 1 auto}#estoque26 .relation-row{grid-template-columns:1fr 28px 1fr}#estoque26 .viz-row{grid-template-columns:80px 1fr 84px}}
+
+/* Melhoria incremental de acessibilidade/responsividade */
+section[id]{scroll-margin-top:94px}
+@media(max-width:560px){.viz-row{grid-template-columns:58px minmax(0,1fr) 75px!important}.viz-row .num{white-space:nowrap;font-size:11px}.controls{width:100%}.seg{white-space:normal}}
+
+/* Refinamentos incrementais de 01/12 */
+#fisico .viz-row{grid-template-columns:74px minmax(0,1fr) 105px}
+#fisico .viz-row .num{white-space:nowrap}
+#fisico .stat-panel .big{font-size:clamp(21px,2.7vw,29px)}
+#fisico .metricbox .viz-track{height:16px}
+#fisico .physical-explainer{padding:17px;border:1px solid #d5e6e2;background:#f5faf8;border-radius:12px;line-height:1.65;color:#36595a}
+#fisico .physical-explainer b{display:block;margin-bottom:6px}
+#fisico .physical-explainer p{margin:0;color:#597173;font-size:14px}
+#atual .value{line-height:1.22}
+#atual .stat-panel .big{font-size:clamp(21px,2.3vw,26px)}
+#mudancas .grid.cards4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+#linha-do-tempo .timeline{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+#oferta .stat-grid .big,#demanda .stat-grid .big{font-size:clamp(22px,2.6vw,30px)}
+@media(max-width:650px){#fisico .viz-row{grid-template-columns:55px minmax(0,1fr) 88px!important}#fisico .viz-row .num{font-size:11px}#mudancas .grid.cards4,#linha-do-tempo .timeline{grid-template-columns:1fr}}
+
+/* Atualização 02/12: RKAB, comparativos e acessibilidade; mantém identidade anterior */
+#rkab .viz-row{grid-template-columns:105px minmax(0,1fr) 100px}
+#rkab .viz-row .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+#rkab .relation-row{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr)}
+#rkab .relation-box{overflow-wrap:anywhere}
+.month-band.initial-band{background:#f5faf9;border-color:#c9dfdc}
+.month-band.initial-band .month-band-icon{color:var(--brand-dark)}
+#atual .card .level b{font-variant-numeric:tabular-nums}
+#atual .stat-panel .big{font-size:clamp(26px,3vw,34px)}
+#mudancas .value{font-size:22px}
+#rkab .controls{align-items:center}
+@media(max-width:760px){#rkab .controls{width:100%}#rkab .controls button{flex:1 1 auto}}
+@media(max-width:560px){#rkab .viz-row{grid-template-columns:76px minmax(0,1fr) 84px!important;gap:7px}#rkab .viz-row .lbl{font-size:11px}#rkab .viz-row .num{font-size:11px}#rkab .relation-box{font-size:11px;padding:9px 5px}#mudancas .card .value{font-size:21px}}
+
+/* Refinamentos específicos da atualização 03/12 */
+#atual .level-ladder{padding-right:4px}
+#atual .stat-panel .big{font-size:clamp(23px,3vw,30px)}
+#rkab .viz-row .lbl,#fisico .viz-row .lbl,#estoque30 .viz-row .lbl{min-width:0}
+@media(max-width:560px){
+ #atual .level-wrap{grid-template-columns:minmax(0,1fr)}
+ #fisico .metricbox,#estoque30 .metricbox{min-width:0}
+ #fisico .viz-row,#rkab .viz-row,#estoque30 .viz-row{grid-template-columns:64px minmax(0,1fr) 90px;gap:8px}
+ #fisico .viz-row .num,#rkab .viz-row .num,#estoque30 .viz-row .num{font-size:11px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap">
+<a aria-label="Auricchio Market Intelligence" class="brand-lockup" href="#comece">
+<span aria-hidden="true" class="brand-accent"></span>
+<span class="brand-copy">
+<span class="brand-name">AURICCHIO</span>
+<span class="brand-sub">Market Intelligence · Níquel</span>
+</span>
+</a>
+<div class="nav-shell">
+<button aria-controls="mainNav" aria-expanded="false" class="menu-toggle" type="button">Menu</button>
+<nav class="main-nav" id="mainNav">
+<a class="primary-nav" href="#guia">Visão geral</a>
+<a href="#macro">Macro</a>
+<a href="#atual">Técnico</a>
+<a href="#fisico">Físico</a>
+<a href="#oferta">Oferta</a>
+<a href="#demanda">Demanda</a>
+<details class="more-menu">
+<summary>Mais</summary>
+<div class="more-dropdown"><a href="#mensal">Tese mensal · 08/12</a><a href="#estoque30">Estoques · até 07/12</a><a href="#mudancas">Físico e warrants</a><a href="#niveis">Arquivo técnico · 18/11</a>
+<a href="#panorama">Panorama</a>
+<a href="#forcas">Forças</a>
+<a href="#posicionamento">Fundos</a>
+<a href="#balanco">Balanço</a>
+<a href="#linha-do-tempo">Linha do tempo</a>
+<a href="#glossario">Glossário</a>
+<a href="#checklist">Checklist</a>
+<a href="#fontes">Fontes e limites</a>
+</div>
+</details>
+</nav>
+</div>
+</div>
+</header>
+<div class="hero"><div class="wrap">
+<div class="brand-rule"></div><div class="eyebrow">AURICCHIO · MARKET INTELLIGENCE · NÍQUEL · 09 DEZ 2026</div>
+<h1>O níquel vai formar um fundo — ou confirmar uma nova queda?</h1>
+<div class="lede">O níquel está próximo da mínima de 2026, em <b>US$ 15.050/t</b>, e um possível <b>ombro-cabeça-ombro baixista</b> ameaça a estabilização. Se houver rompimento confirmado, a Fastmarkets aponta um objetivo técnico de <b>US$ 13.500/t</b>. Ao mesmo tempo, os fundos voltaram a ficar líquidos comprados — sobretudo por <b>short covering</b>, não por novas compras.</div>
+<div class="hero-actions"><button class="primary" onclick="document.querySelector('#guia').scrollIntoView()">Entender em 5 minutos</button><button onclick="document.querySelector('#atual').scrollIntoView()">Análise de 09/12</button><button onclick="document.querySelector('#posicionamento').scrollIntoView()">Fundos: por que viraram?</button><button onclick="document.querySelector('#fisico').scrollIntoView()">Estoques LME e SHFE</button><button onclick="exportResumo()">↓ Exportar resumo</button></div>
+</div></div>
+<div class="question"><div class="question-card"><div><h2>Pergunta central</h2><p>A base próxima de US$ 15 mil/t continuará resistindo ou um rompimento baixista confirmará o padrão técnico e abrirá espaço até US$ 13,5 mil/t?</p></div><div class="tag">RELATÓRIO-BASE · 09/12/2026</div></div></div>
+<main>
+<section id="verificacao-documental-1012" aria-label="Conferência documental de 10 de dezembro" style="margin:16px 0 20px">
+  <div class="note-box" style="background:#ffffff;border-left:4px solid var(--brand);padding:15px 18px">
+    <b>Conferência documental · 10/12/2026 — sem novo research</b>
+    <p style="margin:7px 0 0">O PDF recebido em 10/12 é uma nova exportação do relatório <b>publicado em 09/12/2026, às 07h54 GMT</b>, por James Moore (Fastmarkets). A comparação integral com a edição anterior identificou apenas a alteração da data no cabeçalho da página 1. <b>Não houve atualização dos preços, estoques, fundos, níveis ou conclusões.</b> Por isso, a data analítica e os metadados de publicação permanecem em <b>09/12/2026</b>, evitando registrar a mesma pesquisa duas vezes no histórico.</p>
+  </div>
+</section>
+<section style="margin-top:8px"><div class="industrial-band"><b>Inteligência de mercado: a confirmação vale mais do que o repique</b><p>Leitura do research de 09/12: suporte sob teste, padrão técnico em possível formação, nova posição dos fundos e dados LME/SHFE. RKAB, warrants e spreads de edições anteriores permanecem identificados como contexto histórico.</p></div></section>
+<section id="comece"><div class="starter"><div class="starter-grid"><div><div class="eyebrow">Antes de analisar os gráficos</div><h3>Um gráfico ameaçado por rompimento, fundos comprados e estoques elevados</h3><p>O relatório de 09/12 reúne sinais que não apontam todos na mesma direção. O suporte ainda não foi perdido, o posicionamento líquido mudou para comprado e os estoques continuam altos. Uma hipótese técnica não deve ser tratada como preço-alvo certo.</p></div><div class="four-blocks"><div class="block"><div class="num">1</div><b>Técnico</b><span>Risco de ombro-cabeça-ombro; mínima de US$ 15.050/t e resistência na 100 DMA de US$ 16.242/t.</span></div><div class="block"><div class="num">2</div><b>Macro</b><span>Research cita aversão a risco ligada a IA e expectativas monetárias; transmissão ao metal é indireta.</span></div><div class="block"><div class="num">3</div><b>Físico</b><span>LME em 281.046 t; SHFE em 100.705 t no dia 04/12. Datas diferentes: não construir um estoque global.</span></div><div class="block"><div class="num">4</div><b>Oferta e fundos</b><span>Riscos de produção indonésia coexistem com saldo comprado dos fundos, impulsionado por fechamento de shorts.</span></div></div></div></div></section>
+<section id="guia"><div class="section-head"><div><h2>Entenda este relatório em 5 minutos</h2><p>Leitura guiada do research de James Moore em 09/12/2026, com referências históricas claramente identificadas.</p></div></div><div class="guided"><div aria-label="Leitura guiada" class="guided-menu" role="tablist"><button aria-selected="true" class="active" data-step="0" role="tab">1. O que aconteceu?</button><button aria-selected="false" data-step="1" role="tab">2. Por que importa?</button><button aria-selected="false" data-step="2" role="tab">3. Qual o contrapeso?</button><button aria-selected="false" data-step="3" role="tab">4. O que confirmaria?</button><button aria-selected="false" data-step="4" role="tab">5. O que acompanhar?</button></div><div aria-live="polite" class="guided-panel" id="guidedPanel" role="tabpanel"></div></div></section>
+<section><div class="section-head"><div><h2>Se você lembrar de apenas 3 coisas</h2><p>Três mensagens centrais do research de 09/12.</p></div></div>
+<div class="memory3"><div class="memory"><strong>01</strong><b>Suporte está sob teste</b><p>O padrão baixista se aproxima de confirmação; US$ 13.500/t é projeção condicionada ao rompimento.</p></div><div class="memory"><strong>02</strong><b>Fundos comprados, mas por cobertura</b><p>Saldo de −1.302 para +2.196 lotes; o movimento veio principalmente do encerramento de 4.617 shorts.</p></div><div class="memory"><strong>03</strong><b>Oferta não resolveu o técnico</b><p>Indonésia oferece risco de restrição, mas estoque LME segue alto; recuperação precisa superar US$ 16.242/t.</p></div></div></section>
+<section id="atual"><div class="section-head"><div><h2>09/12: o padrão baixista está prestes a se confirmar?</h2><p>Fastmarkets · James Moore · 09/12/2026, 07:54 GMT. Preços em US$/t; o research não fornece cotação exata do dia.</p></div><div class="controls"><button class="seg active" data-day09="base">Cenário-base</button><button class="seg" data-day09="bear">Se perder suporte</button><button class="seg" data-day09="bull">Se recuperar</button></div></div>
+<div class="stat-grid"><div class="stat-panel"><small>Curto prazo · 09/12</small><div class="big bear">Baixista</div><span>Pressão na região das mínimas recentes; estocásticos cruzaram para baixo.</span></div><div class="stat-panel"><small>Médio prazo · 09/12</small><div class="big bear">Baixista</div><span>Risco de completar padrão de continuação de queda.</span></div><div class="stat-panel"><small>Longo prazo · 09/12</small><div class="big">Neutro</div><span>Seta lateral no quadro da fonte; não representa reversão altista confirmada.</span></div></div>
+<div class="level-wrap" style="margin-top:14px"><div class="card"><small>Escada técnica · 09/12 · US$/t</small><div class="level-ladder"><div class="level-line"></div><div class="level"><b>20.000</b><span>Resistência de referência distante.</span></div><div class="level"><b>17.031</b><span>Média móvel de 200 dias: objetivo após superação sustentada da 100 DMA.</span></div><div class="level critical"><b>16.242</b><span>Média móvel de 100 dias: resistência relevante para invalidar parte da pressão recente.</span></div><div class="level"><b>15.737</b><span>Média móvel de 40 dias: referência dinâmica acima da zona sob teste.</span></div><div class="level"><b>15.700</b><span>Média móvel de 20 dias: primeira referência técnica superior.</span></div><div class="level support"><b>15.050</b><span>Mínima de 2026, em 04/11, conforme o research de 09/12.</span></div><div class="level critical"><b>13.500</b><span>Alvo projetado APENAS se houver rompimento baixista confirmado do padrão.</span></div></div><div class="note-box"><b>Atenção à fonte:</b> a coluna “Support” do quadro repete quatro médias acima do preço, que também constam como resistências. A leitura utiliza a descrição técnica e a posição das médias, sem tratar essa duplicação como suporte validado. A mínima informada em 08/12 era US$ 15.070/t; em 09/12 a fonte cita US$ 15.050/t.</div></div>
+<div class="card"><small>Leitura do cenário selecionado</small><div class="value bear" id="day09Title">Suporte ainda não rompeu; risco aumentou</div><p id="day09Text">O níquel testa a região da mínima de 2026 e o desenho de ombro-cabeça-ombro está perto de se completar. O alvo de US$ 13.500/t depende de quebra confirmada; o documento não diz que ela ocorreu.</p><div class="mini-labels"><span class="label fact">Fato: níveis e cruzamento</span><span class="label interp">Interpretação: padrão técnico</span><span class="label hyp">Hipótese: alvo de queda</span></div>
+<div class="divider-inline"></div><small>Ombro-cabeça-ombro · esquema didático</small><svg aria-label="Desenho ilustrativo de ombro-cabeça-ombro com linha de pescoço; não representa preços reais" role="img" style="display:block;width:100%;max-width:580px;margin:10px auto" viewbox="0 0 580 260" xmlns="http://www.w3.org/2000/svg"><rect fill="#f7faf9" height="260" rx="14" width="580" x="0" y="0"></rect><line stroke="#ad5555" stroke-dasharray="8 6" stroke-width="2" x1="34" x2="546" y1="192" y2="192"></line><path d="M32 222 L72 184 L112 112 L162 188 L226 68 L292 187 L353 118 L403 195 L457 204 L525 234" fill="none" stroke="#2c918b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path><g fill="#496267" font-family="Arial,sans-serif" font-size="14"><text x="82" y="93">Ombro E</text><text x="206" y="42">Cabeça</text><text x="330" y="100">Ombro D</text><text x="335" y="183">Linha de pescoço (ilustrativa)</text><text fill="#9f3d3d" x="424" y="246">Quebra hipotética</text></g></svg><p class="viz-legend">Esquema ilustrativo, sem escala nem dados de preço. A Fastmarkets não quantifica o nível exato da linha de pescoço; a referência prática informada é a região do suporte recente e da mínima em US$ 15.050/t.</p><div class="note-box" style="margin-top:12px"><b>Por que esse padrão importa?</b> O desenho sugere tentativas de recuperação progressivamente mais fracas. É preciso confirmar a perda da zona de suporte antes de usar a projeção; padrões não produzem resultados garantidos.</div></div></div></section><section id="rkab">
+<div class="section-head"><div><h2>Indonésia: anúncio de quota não é corte de produção comprovado</h2><p>O research de 09/12 retoma o valor <b>inicial</b> de 260–270 mi t para 2026. O relatório de 01/12 descreveu uma <b>revisão</b> para ~290–300 mi t. Rumores de 225–250 mi t para 2027 aparecem em 03–07/12, mas nenhuma alocação vinculante de 2027 é demonstrada na documentação anexada.</p></div>
+<div class="controls"><button class="seg active" data-rkab03="rumor">O que está circulando</button><button class="seg" data-rkab03="execution">O que realmente importa</button><button class="seg" data-rkab03="capacity">Efeito das novas HPAL</button><button class="seg" data-rkab03="philippines">Risco Filipinas</button></div></div>
+<div class="grid columns"><div class="card"><small>Quotas de minério, não níquel refinado</small>
+<div class="viz-stack" style="margin-top:18px">
+<div class="viz-row"><div class="lbl">2026 inicial</div><div class="viz-track"><div class="viz-fill" style="width:90%"></div></div><div class="num">260–270 mi t</div></div>
+<div class="viz-row"><div class="lbl">2026 rev.*</div><div class="viz-track"><div class="viz-fill brand" style="width:100%"></div></div><div class="num">290–300 mi t</div></div>
+<div class="viz-row"><div class="lbl">2027 rumor</div><div class="viz-track"><div class="viz-fill" style="width:83.33%;background:var(--gold)"></div></div><div class="num">225–250 mi t</div></div></div>
+<div class="viz-legend">Escala pelos limites superiores, apenas para comparar quotas <b>nominais</b>. O PDF de 08/12 não informa uma quota final para 2027; a faixa de 225–250 mi t foi mencionada em 07/12, sem confirmação de execução.</div>
+<div class="note-box" style="margin-top:14px"><b>Fato x rumor:</b> a faixa de 225–250 mi t não foi confirmada como alocação publicada. Não calcule corte de produção a partir de diferença entre cotas nominais.</div></div>
+<div class="card"><small>O dilema do governo indonésio</small><div class="value" id="rkab03Title">A experiência de 2026 dificulta confiar apenas no discurso</div>
+<p id="rkab03Text">O governo elevou a quota inicialmente restritiva de 2026 para manter o abastecimento industrial. A dúvida de Farida é se conseguirá manter disciplina caso os preços melhorem, sem voltar a priorizar o uso das fundições.</p>
+<div class="divider-inline"></div><div class="relation-row"><div class="relation-box">Quota vinculante menor</div><div class="relation-arrow">→</div><div class="relation-box">Menor minério disponível?</div></div>
+<div class="relation-row" style="margin-top:8px"><div class="relation-box">HPAL com custos menores</div><div class="relation-arrow">→</div><div class="relation-box">Oferta processada pode ↑</div></div>
+<div class="mini-labels"><span class="label fact">Rumor e projetos citados</span><span class="label interp">Mecanismos econômicos</span><span class="label hyp">Resultados condicionais</span></div></div></div>
+<div class="straight-note" style="margin-top:14px"><b>Interpretação de 08/12:</b> expectativas sobre RKAB podem provocar short covering e compras de oportunidade sem que a produção total recue. O preço de US$ 18–19 mil/t aparece como teste hipotético da disciplina do governo, não como alvo confirmado.</div>
+</section><section id="fisico"><div class="section-head"><div><h2>Mercado físico: estoques altos, leitura de fluxo ainda incompleta</h2><p>O research de 09/12 atualiza LME e SHFE, mas a data da SHFE é 04/12. A última quantificação de warrants cancelados continua a de 01/12; não há Cash–3M atualizado em 09/12.</p></div><div class="controls"><button class="seg active" data-physical09="inventory">Estoques</button><button class="seg" data-physical09="availability">Disponibilidade</button></div></div>
+<div class="stat-grid"><div class="stat-panel"><small>ESTOQUE LME · RESEARCH 09/12</small><div class="big">281.046 t</div><span>Maior que as 275.604 t citadas para 30/11 (+5.442 t).</span></div><div class="stat-panel"><small>ESTOQUE SHFE · 04/12</small><div class="big">100.705 t</div><span>Comparação com 106.356 t em 13/11: −5.651 t, em datas distintas.</span></div><div class="stat-panel"><small>CANCELLED WARRANTS · 01/12</small><div class="big bull">65.712 t</div><span>Última quantidade documentada nos relatórios fornecidos; não é retirada confirmada.</span></div></div>
+<div class="grid columns" style="margin-top:14px"><div class="metricbox"><h3>Evolução do estoque LME · toneladas</h3><div class="viz-stack"><div class="viz-row"><div class="lbl">18/11</div><div class="viz-track"><div class="viz-fill" style="width:97.54%"></div></div><div class="num">274.140 t</div></div><div class="viz-row"><div class="lbl">30/11</div><div class="viz-track"><div class="viz-fill" style="width:98.06%"></div></div><div class="num">275.604 t</div></div><div class="viz-row"><div class="lbl">09/12*</div><div class="viz-track"><div class="viz-fill brand" style="width:100%"></div></div><div class="num">281.046 t</div></div></div><p class="viz-legend">*281.046 t são reportadas na edição de 09/12, sem data diária específica do boletim de estoque. As datas anteriores vêm dos respectivos reports. Inventário de bolsa é visível, não estoque global.</p></div><div class="metricbox"><h3>SHFE · últimas datas explicitadas</h3><div class="viz-stack"><div class="viz-row"><div class="lbl">13/11</div><div class="viz-track"><div class="viz-fill" style="width:100%"></div></div><div class="num">106.356 t</div></div><div class="viz-row"><div class="lbl">04/12</div><div class="viz-track"><div class="viz-fill brand" style="width:94.69%"></div></div><div class="num">100.705 t</div></div></div><div class="note-box" style="margin-top:12px">LME e SHFE usam <b>datas distintas</b> na pesquisa atual. Portanto, não é apropriado anunciar 381.751 t como total combinado observado em uma única data.</div><div class="physical-explainer" id="physical09Explain" style="margin-top:12px"><b>Estoque elevado não significa aperto generalizado</b><p>O estoque LME segue alto e cresceu frente a novembro; warrants cancelados podem indicar menor disponibilidade entregável, mas o PDF não fornece retirada física efetiva nem o novo spread.</p></div></div></div><div class="note-box" style="margin-top:12px"><b>Referência histórica de estrutura:</b> em 30/11 o desconto Cash–3M era US$ 130/t, conforme research de 01/12. Não há atualização numérica em 09/12, portanto não se pode afirmar que o contango tenha diminuído novamente.</div></section><section id="mensal">
+<div class="section-head"><div><h2>Horizonte mensal: tese histórica de 25/11, 02/12 e 08/12</h2><p>A tese baixista de longo prazo de Andy Farida permanece como <b>contexto histórico</b>. O research de 09/12, de James Moore, marca longo prazo neutro, apesar da ameaça técnica diária. Os gatilhos mensais abaixo são os dos relatórios anteriores, não novos níveis publicados em 09/12.</p></div><div class="controls"><button class="seg active" data-month="base">Tese mensal histórica</button><button class="seg" data-month="washout">Se romper suporte</button><button class="seg" data-month="reversal">Se reverter</button></div></div>
+<div class="monthly-grid">
+<div class="card month-levels">
+<div class="rail"><b>Mapa de referência · escala mensal</b><span class="time">Fastmarkets · 25/11/2026</span></div>
+<div class="monthly-ladder">
+<div class="month-level"><div class="month-label"><b>21.750</b><span>Máxima de 2024</span></div><div class="month-track"><div class="month-dot"></div></div><span class="month-type">Referência histórica</span></div><div class="month-band initial-band"><div class="month-band-icon">↗</div><div><b>US$ 17.000/t · fechamento mensal</b><span>02/12: a Fastmarkets só admite reconsiderar uma visão bullish após fechamento mensal forte acima desse patamar. Não equivale a reversão estrutural já confirmada.</span></div></div>
+<div class="month-level monthly-alt"><div class="month-label"><b>20.000</b><span>Máxima de 2026</span></div><div class="month-track"><div class="month-dot"></div></div><span class="month-type">Resistência</span></div>
+<div class="month-band reversal-band" data-band="reversal"><div class="month-band-icon">↑</div><div><b>US$ 19.000–20.000/t</b><span>Em 25/11, a força mensal sustentada nessa faixa, com melhor momentum e ruptura dos topos descendentes, começaria a desafiar a tese estrutural de baixa. O relatório de 02/12 (reafirmado em 08/12) introduz um gatilho anterior de avaliação em US$ 17.000/t.</span></div></div>
+<div class="month-band base-band month-active" data-band="base"><div class="month-band-icon">↓</div><div><b>US$ 14.000–15.000/t</b><span>Primeira zona de teste estrutural na visão da Fastmarkets. US$ 15.000 é também suporte psicológico.</span></div></div>
+<div class="month-band washout-band" data-band="washout"><div class="month-band-icon">!</div><div><b>US$ 10.000–12.000/t</b><span>Região estrutural mais profunda que entra no radar se o teste em US$ 14–15 mil/t falhar.</span></div></div>
+<div class="month-level"><div class="month-label"><b>10.865</b><span>Mínima da pandemia em 2020</span></div><div class="month-track"><div class="month-dot"></div></div><span class="month-type">Referência histórica</span></div>
+</div>
+<p class="sidenote">O research descreve zonas e condições de confirmação, mas não informa a cotação exata do dia 25/11. As barras acima representam <b>níveis</b>, não distâncias proporcionais, séries históricas ou probabilidades.</p>
+</div>
+<div class="card monthly-reading">
+<small>LEITURA DO CENÁRIO SELECIONADO</small>
+<div class="value bear" id="monthTitle">Ciclo de baixa reafirmado em 02/12</div>
+<p id="monthText">O analista considera que dois fechamentos mensais abaixo de US$ 16 mil/t favoreceram nova fase vendedora. O teste de US$ 14–15 mil/t permanece cenário; a região de US$ 10–12 mil/t é risco mais profundo, sem prazo nem probabilidade.</p>
+<div class="mini-labels"><span class="label fact">Researchs mensais · 25/11 e 02/12</span><span class="label hyp">Cenário condicional</span></div>
+<div class="divider-inline"></div>
+<small>O QUE MUDARIA A TESE?</small>
+<div class="monthly-steps"><div><b>1</b><span>Fechamento mensal forte acima de US$ 17.000/t: condição inicial citada em 02/12</span></div><div><b>2</b><span>Recuperação mensal de momentum, que segue descendente no estudo de hoje</span></div><div><b>3</b><span>Rompimento da estrutura de topos menores; 25/11 apontava US$ 19–20 mil/t como região estrutural importante</span></div></div>
+<div class="note-box" style="margin-top:16px">Não confundir critérios: US$ 16.328/t é a 100 DMA no diário de 02/12; US$ 17 mil/t é o gatilho de fechamento mensal forte citado hoje; US$ 19–20 mil/t é a região de força estrutural indicada em 25/11.</div>
+</div>
+</div>
+<div class="grid columns" style="margin-top:14px"><div class="card"><small>Como ler o gráfico de décadas</small><p>O painel histórico da página 1 percorre ciclos de alta extrema, correções prolongadas e recuperações. O analista utiliza essa estrutura para argumentar que um repique recente ainda pode ocorrer dentro de um ciclo baixista maior.</p><div class="mini-labels"><span class="label interp">Leitura da Fastmarkets</span></div></div><div class="card"><small>O que o PDF não determina</small><p>Nenhum dos relatórios oferece probabilidade ou data para chegar a US$ 10–12 mil/t. O PDF de 08/12 tampouco atualiza estoques, Cash–3M, produção efetiva, demanda ou COT. O quadro técnico contém US$ 14.250/t como mínima de dezembro de 2025; a conclusão arredonda a referência para US$ 14 mil/t.</p><div class="mini-labels"><span class="label fact">Limite documental</span></div></div></div>
+</section><section id="mudancas"><div class="section-head"><div><h2>O que mudou de 08/12 para 09/12?</h2><p>Ameaça técnica mais específica, posição especulativa novamente comprada e dados físicos atualizados — mas não sincronizados entre as bolsas.</p></div></div><div class="grid columns"><div class="card"><small>08 DEZ · ANDY FARIDA · HISTÓRICO</small><div class="value">Base ou bear flag?</div><p>Suporte psicológico de US$ 15.000/t ainda defendido; teto das recuperações em US$ 16.500/t. Fundos com saldo líquido vendido de 1.302 lotes. Curto e longo prazo bearish; médio neutral.</p><div class="mini-labels"><span class="label fact">Research anterior</span></div></div><div class="card"><small>09 DEZ · JAMES MOORE · RELATÓRIO-BASE</small><div class="value bear">Risco de ombro-cabeça-ombro</div><p>Mínima de 2026 em US$ 15.050/t está sendo testada. Se o padrão se completar com rompimento confirmado, o research projeta US$ 13.500/t. Curto e médio bearish, longo neutral.</p><div class="mini-labels"><span class="label interp">Leitura técnica atual</span></div></div><div class="card"><small>DADO NOVO · COT ATÉ 04/12</small><div class="value bull">Net long +2.196 lotes</div><p>O saldo passou de −1.302 para +2.196 lotes, sobretudo pelo fechamento de 4.617 shorts, enquanto foram encerrados 1.118 longs. Não é entrada líquida de novas posições compradas.</p></div><div class="card"><small>DADOS FÍSICOS · DATAS DIFERENTES</small><div class="value">LME 281.046 t</div><p>Leitura citada em 09/12; SHFE em 100.705 t em 04/12. Não somar como se fosse um estoque combinado da mesma data. O research não atualiza Cash–3M com valor numérico.</p></div></div><div class="note-box" style="margin-top:12px"><b>Conflito analítico:</b> melhora do saldo dos fundos pode coexistir com risco técnico de queda. Redução de shorts não equivale a nova demanda física ou a confirmação de reversão.</div></section>
+<section id="evidencias"><div class="section-head"><div><h2>Fato, interpretação e hipótese</h2><p>A análise de 09/12 inclui um padrão em formação: não confundir o desenho técnico com seu rompimento efetivo.</p></div></div><div class="evidence-grid"><div class="evidence"><div class="mini-labels" style="margin-top:0"><span class="label fact">Fato no research</span></div><h3>Estoques e posições reportados</h3><p>LME 281.046 t; SHFE 100.705 t (04/12); saldo de fundos +2.196 lotes na semana até 04/12. O autor observa pressão no preço e cruzamento baixista dos estocásticos.</p></div><div class="evidence"><div class="mini-labels" style="margin-top:0"><span class="label interp">Interpretação</span></div><h3>Um padrão pode se completar</h3><p>James Moore interpreta a geometria recente como um ombro-cabeça-ombro baixista próximo de confirmação. Fechamento de shorts explica a melhora de fundos sem entrada de novos longs.</p></div><div class="evidence"><div class="mini-labels" style="margin-top:0"><span class="label hyp">Hipótese / risco</span></div><h3>Ruptura e alvo ainda condicionais</h3><p>Se o suporte ceder com confirmação técnica, US$ 13.500/t aparece como alvo. Quotas indonésias só terão efeito sustentado se reduzirem efetivamente a produção.</p></div></div></section>
+<section id="panorama"><div class="section-head"><div><h2>Panorama por horizonte — pesquisa de 09/12</h2><p>Conforme o quadro técnico de James Moore: curto e médio baixistas, longo neutro. Estocásticos cruzaram para baixo; confirmar o rompimento do suporte é o teste central.</p></div><div class="controls"><button class="seg active" data-h="curto">Curto prazo</button><button class="seg" data-h="medio">Médio prazo</button><button class="seg" data-h="longo">Longo prazo</button></div></div><div class="grid cards4" id="horizonCards"></div></section>
+<section id="forcas"><div class="section-head"><div><h2>O que pressiona e o que pode sustentar o níquel?</h2><p>Drivers do relatório de 09/12 e contexto histórico datado; clique em cada fator para conferir fato, leitura e limitações.</p></div></div><div class="grid columns"><div class="card"><small>Pressões baixistas</small><div class="driver-list" id="bearDrivers"></div></div><div class="card"><small>Vetores de suporte</small><div class="driver-list" id="bullDrivers"></div></div></div>
+<div class="note-box">A classificação de impacto é analítica; não constitui score nem probabilidade de alta ou queda.</div><div class="relation"><div class="relation-card"><h3>Oferta indonésia: transmissão possível</h3><div class="relation-row"><div class="relation-box">Seca / menos energia disponível</div><div class="relation-arrow">→</div><div class="relation-box">Restrição em NPI e HPAL</div></div><div class="relation-row" style="margin-top:8px"><div class="relation-box">Menos oferta efetiva</div><div class="relation-arrow">→</div><div class="relation-box">Suporte potencial ao níquel</div></div><div class="mini-labels"><span class="label fact">Restrições relatadas</span><span class="label interp">Impacto interpretado</span></div></div><div class="relation-card"><h3>Por que o estoque não encerra a discussão?</h3><div class="relation-row"><div class="relation-box">Bolsas com Classe 1</div><div class="relation-arrow">≠</div><div class="relation-box">NPI / Classe 2</div></div><div class="relation-row" style="margin-top:8px"><div class="relation-box">Estoques ainda elevados</div><div class="relation-arrow">→</div><div class="relation-box">Aperto por classe ainda é possível</div></div><div class="mini-labels"><span class="label fact">Composição citada</span><span class="label interp">Risco interpretado</span></div></div></div></section>
+<section id="macro"><div class="section-head"><div><h2>Macro: aversão ao risco volta a pesar</h2><p>O research de 09/12 menciona pressão nas bolsas e incertezas sobre investimento em IA e regulamentação. O documento não informa DXY nem uma cotação do níquel para quantificar o efeito.</p></div></div><div class="grid columns"><div class="card"><small>REGISTRADO NO RESEARCH · 09/12</small><div class="value">Tecnologia / IA</div><p>Segundo a Fastmarkets, o sentimento de ações enfraqueceu diante de novas preocupações com investimentos em IA e risco regulatório.</p><div class="mini-labels"><span class="label fact">Relato da fonte</span></div></div><div class="card"><small>POLÍTICA MONETÁRIA · AFIRMAÇÃO DA FONTE</small><div class="value">Expectativas de juros</div><p>O texto menciona alta de 25 pontos-base pelo banco central da Nova Zelândia e expectativa de movimento semelhante pelo Fed no mesmo dia. Trata-se de uma afirmação do research, <b>não verificada aqui como decisão oficial</b>.</p><div class="mini-labels"><span class="label fact">Citado no relatório</span></div></div></div><div class="relation" style="margin-top:14px"><div class="relation-card"><h3>Canal financeiro: aversão a risco</h3><div class="relation-row"><div class="relation-box">Incerteza sobre tecnologia/juros</div><div class="relation-arrow">→</div><div class="relation-box">Apetite por metais pode cair</div></div><div class="mini-labels"><span class="label interp">Interpretação econômica</span></div></div><div class="relation-card"><h3>Canal físico: precisa de outro dado</h3><div class="relation-row"><div class="relation-box">Investimentos industriais menores</div><div class="relation-arrow">→</div><div class="relation-box">Consumo de níquel pode reagir depois</div></div><div class="mini-labels"><span class="label hyp">Hipótese, não medição</span></div></div></div></section>
+<section id="niveis"><div class="section-head"><div><h2>Arquivo técnico de 18/11 — médias históricas, não níveis atuais</h2><p>Os valores abaixo pertencem à pesquisa de 18/11. Para análise técnica de 09/12, utilize a escada principal: 20 DMA 15.700, 100 DMA 16.242 e 200 DMA 17.031 US$/t.</p></div><div class="controls"><button class="seg active" data-s="base">Cenário-base</button><button class="seg" data-s="bear">Perda de suporte</button><button class="seg" data-s="bull">Alta confirmada</button></div></div>
+<div class="technical-path"><div class="danger"><b>15.100</b><small>Referência de suporte mais profunda: mínimas de outubro.</small></div><div class="key"><b>15.901</b><small>20 DMA: suporte dinâmico a preservar no repique.</small></div><div class="key"><b>16.408</b><small>100 DMA: cruzada no fechamento de 17/11; confirmação requer sustentação.</small></div></div>
+<div class="level-wrap"><div class="card"><div class="level-ladder"><div class="level-line"></div><div class="level"><b>US$ 20.000/t</b><span>Resistência distante de referência — não é gatilho imediato.</span></div><div class="level critical"><b>US$ 17.169/t</b><span>200 DMA: resistência superior se houver continuidade da recuperação.</span></div><div class="level critical"><b>US$ 16.408/t</b><span>100 DMA: principal limiar discutido no relatório; fechamento de 17/11 acima dela.</span></div><div class="level support"><b>US$ 15.901/t</b><span>20 DMA: preço permanece acima segundo o research, apesar do recuo.</span></div><div class="level support"><b>US$ 15.830/t</b><span>40 DMA: suporte técnico adicional.</span></div><div class="level support"><b>~US$ 15.100/t</b><span>Mínimas de outubro: referência inferior caso a recuperação falhe.</span></div></div></div><div class="card"><small>Leitura do cenário selecionado</small><div class="value" id="scenarioTitle">Momentum melhora, sem reversão confirmada</div><p id="scenarioText">O fechamento de 17/11 acima da 100 DMA e o cruzamento dos estocásticos são favoráveis; a queda de 18/11 mostra que falta continuidade. A defesa da 20 DMA e uma nova sustentação acima da 100 DMA são sinais a acompanhar.</p><div class="mini-labels"><span class="label interp">Cenário condicional</span></div><div class="note-box" style="margin-top:16px"><b>Observação:</b> a coluna lateral do PDF lista médias também sob “Support”, mesmo quando estão acima do preço; a leitura foi organizada pela posição e função técnica descritas no texto, sem copiar classificações duplicadas.</div></div></div></section>
+<section id="estoque30">
+<div class="section-head"><div><h2>Estoques de bolsa: última observação em 07/12 (histórico)</h2><p>Observações pontuais em toneladas de níquel Classe 1 visível nas bolsas. Não representam os estoques globais ou toda a disponibilidade de Classe 2.</p></div></div>
+<div class="stat-grid"><div class="stat-panel"><small>Início de 2026</small><div class="big">301.932 t</div><span>Referência inicial informada na pesquisa.</span></div><div class="stat-panel"><small>03/12 · comparação</small><div class="big">379.816 t</div><span>Último relatório de William Adams antes do relatório de 07/12.</span></div><div class="stat-panel"><small>07/12 · última observação</small><div class="big">378.715 t</div><span>−1.101 t vs 03/12; +76.783 t (+25,4%) desde o início de 2026.</span></div></div>
+<div class="grid columns" style="margin-top:14px"><div class="metricbox"><h3>Evolução das observações combinadas</h3><div class="viz-stack">
+<div class="viz-row"><div class="lbl">Início/26</div><div class="viz-track"><div class="viz-fill" style="width:79.28%"></div></div><div class="num">301.932 t</div></div>
+<div class="viz-row"><div class="lbl">26/11</div><div class="viz-track"><div class="viz-fill" style="width:100%"></div></div><div class="num">380.846 t</div></div>
+<div class="viz-row"><div class="lbl">30/11</div><div class="viz-track"><div class="viz-fill" style="width:99.09%"></div></div><div class="num">377.380 t</div></div>
+<div class="viz-row"><div class="lbl">03/12</div><div class="viz-track"><div class="viz-fill" style="width:99.73%"></div></div><div class="num">379.816 t</div></div><div class="viz-row"><div class="lbl">07/12</div><div class="viz-track"><div class="viz-fill brand" style="width:99.44%"></div></div><div class="num">378.715 t</div></div></div>
+<div class="viz-legend">Barras proporcionais à maior observação (380.846 t em 26/11); são cinco pontos isolados, não uma série diária contínua.</div></div>
+<div class="metricbox"><h3>Por que Classe 1 ≠ Classe 2?</h3><div class="relation-row"><div class="relation-box">LME / SHFE: Classe 1</div><div class="relation-arrow">≠</div><div class="relation-box">NPI e rotas indonésias: Classe 2</div></div><p style="margin-top:12px">Estoques de bolsa podem amortecer certos choques, mas nem todos os produtos são perfeitamente intercambiáveis. Restrições de produção Classe 2 podem coexistir com volumes elevados de metal Classe 1.</p><div class="mini-labels"><span class="label fact">Distinção da fonte</span><span class="label interp">Mecanismo de mercado</span></div></div></div>
+<div class="note-box" style="margin-top:12px"><b>Limite:</b> na observação de 07/12 o relatório não separa o total de LME e SHFE por bolsa nem confirma aperto global. Mesmo com −1.101 t desde 03/12, o estoque combinado permanece 25,4% acima do início do ano. Warrants cancelados são uma medida separada.</div>
+</section>
+<section id="oferta"><div class="section-head"><div><h2>Oferta: risco operacional é real, intensidade da restrição ainda é incerta</h2><p>O research de 09/12 ressalta a Indonésia, riscos logísticos/energéticos, fiscalização e a parada de uma refinaria vinculada à cadeia cubana. Cotas de minério não são toneladas de níquel refinado.</p></div></div><div class="grid columns"><div class="card"><small>INDONÉSIA · FATO/RESTRIÇÃO</small><div class="value">Água e processamento</div><p>Segundo o research, baixa disponibilidade de água afetou a operação de algumas linhas RKEF no complexo Morowali e atrasou o avanço de um projeto HPAL. Mineração e logística de minério não tinham sofrido interrupção importante até a data da fonte.</p><div class="mini-labels"><span class="label fact">Efeitos operacionais relatados</span><span class="label hyp">Risco de maior impacto</span></div></div><div class="card"><small>INDONÉSIA · POLÍTICA</small><div class="value">RKAB 2027 incerta</div><p>O documento volta a citar 260–270 mi t como quota de 2026, mas a pesquisa de 01/12 registrou revisão para cerca de 290–300 mi t. É necessário distinguir quota inicial de quota revisada; a nova alocação de 2027 não está comprovada.</p><div class="mini-labels"><span class="label interp">Reconciliação entre relatórios</span></div></div><div class="card"><small>REFINO · AMÉRICA DO NORTE/CUBA</small><div class="value">Fort Saskatchewan</div><p>A Fastmarkets relata fechamento da refinaria da Sherritt International devido ao impacto de sanções dos EUA sobre a mineração de Moa, Cuba. Não informa nesta edição um volume de perda em toneladas.</p><div class="mini-labels"><span class="label fact">Notícia citada pela fonte</span></div></div><div class="card"><small>ALTERNATIVA DE OFERTA · HISTÓRICO</small><div class="value">HPAL e minério filipino</div><p>Relatórios de 03–07/12 mencionaram novas capacidades HPAL, créditos de cobalto e possibilidade de maior suprimento das Filipinas. O research de 09/12 não quantifica sua contribuição efetiva ao balanço.</p><div class="mini-labels"><span class="label hyp">Cenário de contexto</span></div></div></div><div class="flow" style="margin-top:14px"><div class="step"><b>Minério</b><span>RKAB e disponibilidade efetiva na Indonésia.</span></div><div class="step"><b>Processamento</b><span>Água, energia e insumos das rotas RKEF/HPAL.</span></div><div class="step"><b>Refino / comercialização</b><span>Oferta de classes e formatos diferentes de metal.</span></div><div class="step"><b>Mercado</b><span>Preço depende também de demanda, bolsas e expectativa financeira.</span></div></div></section>
+<section id="demanda"><div class="section-head"><div><h2>Demanda: aço inox ainda sem tração generalizada</h2><p>O research de 09/12 reafirma demanda global por aço inox fraca ou incerta. O aumento de prêmio europeu é específico a uma forma do produto e não equivale a melhora uniforme do consumo.</p></div></div><div class="demand-map"><div class="demand-card"><h3><span class="status-dot dot-gray"></span>Inox: demanda fraca</h3><p>Fastmarkets espera preços em faixa nas três regiões mencionadas; custos e política comercial sustentam pisos, mas a demanda não demonstra força suficiente para puxar valores generalizadamente para cima.</p><div class="mini-labels"><span class="label fact">Pesquisa de 09/12</span></div></div><div class="demand-card"><h3><span class="status-dot dot-green"></span>Cátodo europeu 4x4</h3><p>O prêmio desta forma específica de níquel refinado subiu em 08/12 por oferta limitada e negócios em níveis mais altos. Prêmios de outras formas permaneceram estáveis.</p><div class="mini-labels"><span class="label fact">Físico regional e específico</span></div></div><div class="demand-card"><h3><span class="status-dot dot-gray"></span>China · dado histórico</h3><p>Research de 01/12: produção de inox com níquel +3,62% a/a em outubro, porém consumo aparente −3,11%. Não há medição nova dessas taxas no PDF de 09/12.</p><div class="mini-labels"><span class="label fact">Histórico identificado</span></div></div></div><div class="note-box" style="margin-top:12px"><b>Preço maior ≠ demanda maior:</b> prêmio por restrição em um formato não demonstra aumento generalizado de consumo. Da mesma forma, fraqueza em ações ligadas à IA não mede diretamente compras físicas de níquel.</div></section>
+<section id="posicionamento"><div class="section-head"><div><h2>Fundos: voltaram a ficar comprados, mas não por novas apostas de alta</h2><p>Fastmarkets 09/12 · COT referente à semana até 04/12/2026. Comparação com o saldo líquido de −1.302 lotes informado no research de 08/12.</p></div><div class="controls"><button class="seg active" data-fund09="mechanism">Entender a virada</button><button class="seg" data-fund09="limit">O que não comprova</button></div></div><div class="stat-grid"><div class="stat-panel"><small>POSIÇÃO ANTERIOR</small><div class="big bear">−1.302 lotes</div><span>Saldo vendido líquido reportado na pesquisa de 08/12.</span></div><div class="stat-panel"><small>SEMANA ATÉ 04/12</small><div class="big bull">+2.196 lotes</div><span>Saldo comprado líquido reportado em 09/12.</span></div><div class="stat-panel"><small>MUDANÇA LÍQUIDA</small><div class="big bull">+3.498 lotes</div><span>Diferença aritmética entre os dois saldos publicados.</span></div></div><div class="grid columns" style="margin-top:14px"><div class="metricbox"><h3>Liquidação de posições brutas · lotes</h3><div class="viz-stack" style="margin-top:14px"><div class="viz-row"><div class="lbl">Longs −</div><div class="viz-track"><div class="viz-fill" style="width:24.21%"></div></div><div class="num">−1.118</div></div><div class="viz-row"><div class="lbl">Shorts −</div><div class="viz-track"><div class="viz-fill bull" style="width:100%"></div></div><div class="num">−4.617</div></div></div><p class="viz-legend">As barras representam <b>fechamento de posições</b>, não novos contratos abertos. A saída de shorts eleva a posição líquida mesmo com redução dos longs.</p></div><div class="metricbox"><h3>Mecanismo da virada</h3><div class="relation-row"><div class="relation-box"><b>−1.302</b><div>Vendido líquido</div></div><div class="relation-arrow">→</div><div class="relation-box"><b>+2.196</b><div>Comprado líquido</div></div></div><div class="physical-explainer" id="fund09Explain" style="margin-top:14px"><b>Short covering domina a mudança</b><p>Foram fechados 4.617 shorts e 1.118 longs. O fechamento dos shorts explica a maior parte da virada positiva: não houve entrada de novos longs brutos na semana relatada.</p></div></div></div><div class="note-box" style="margin-top:12px"><b>Ressalva de reconciliação:</b> 4.617 − 1.118 = 3.499 lotes, mas a diferença entre os saldos divulgados é 2.196 − (−1.302) = 3.498 lotes. Há divergência de <b>1 lote</b> nos valores publicados; mantivemos cada número como informado, sem ajuste arbitrário. COT não mede demanda física.</div></section>
+<section id="balanco"><div class="section-head"><div><h2>Balanço global: projeção repetida em 09/12</h2><p>O research atual reafirma números históricos do INSG para o primeiro semestre e a previsão Fastmarkets para 2026–27. São balanços de mercado, não saldos de armazém.</p></div></div><div class="stat-grid"><div class="stat-panel"><small>1º SEMESTRE DE 2026 · INSG</small><div class="big bear">+81.100 t</div><span>Superávit observado citado pela Fastmarkets.</span></div><div class="stat-panel"><small>ANO 2026 · FASTMARKETS</small><div class="big bear">+24.000 t</div><span>Superávit projetado para o ano completo.</span></div><div class="stat-panel"><small>ANO 2027 · FASTMARKETS</small><div class="big bull">−37.000 t</div><span>Déficit previsto para o próximo ano; não é resultado realizado.</span></div></div><div class="dual-balance" style="margin-top:14px"><div class="balance-block surplus"><small>2026 · excesso projetado</small><div class="balance-number">+24 mil t</div><div class="foot">Superávit anual estimado.</div><div class="stripe"></div></div><div class="balance-block deficit"><small>2027 · aperto projetado</small><div class="balance-number">−37 mil t</div><div class="foot">Depende da oferta e da demanda efetivas.</div><div class="stripe"></div></div></div><div class="note-box" style="margin-top:12px"><b>Limite:</b> um déficit projetado para 2027 não confirma escassez imediata, principalmente quando as bolsas ainda registram volumes elevados.</div></section>
+<section id="linha-do-tempo"><div class="section-head"><div><h2>Como a narrativa evoluiu até 09/12</h2><p>A posição líquida comprada dos fundos não elimina a ameaça técnica do ombro-cabeça-ombro identificada no relatório de 09/12.</p></div></div><div class="timeline"><div class="event"><time>13 NOV · diário</time><b>100 DMA é barreira</b><p>Superar a média móvel era condição para prolongar recuperação.</p></div><div class="event red"><time>17 NOV · diário</time><b>Recuperação perde ritmo</b><p>~US$ 15.955/t; contango de US$ 195/t e fraqueza macro.</p></div><div class="event green"><time>18 NOV · diário</time><b>Momentum reage</b><p>Estocásticos cruzam para cima; fechou 17/11 acima da 100 DMA.</p></div><div class="event red"><time>25 NOV · mensal</time><b>Risco bearish estrutural</b><p>Primeiro teste possível de US$ 14–15 mil/t, sem reversão mensal confirmada.</p></div><div class="event green"><time>26 NOV · diário</time><b>Base começa a segurar</b><p>Resiliência ao cobre; estoque combinado de 380.846 t.</p></div><div class="event green"><time>30 NOV · diário</time><b>Base segue defendida</b><p>Estoque de 377.380 t; estocásticos apoiam, risco regulatório ganha atenção.</p></div><div class="event green"><time>01 DEZ · diário</time><b>Warrants reforçam a base</b><p>Cancelados sobem para 19,3% do estoque LME, contango estreita para US$ 130/t; retiradas ainda não comprovadas.</p></div><div class="event red"><time>02 DEZ · diário/mensal</time><b>Credibilidade RKAB</b><p>Quotas de 2026 foram elevadas; fechamento mensal abaixo de US$ 16 mil/t mantém viés bearish. Confirmação acima de US$ 17 mil/t é condicional.</p></div><div class="event green"><time>03 DEZ · DIÁRIO</time><b>Base com estocásticos bullish</b><p>William Adams: curto bullish, médio bearish e longo neutral; rumor RKAB 225–250 mi t; warrants 65.712 t (01/12), estoques 379.816 t (03/12).</p></div><div class="event"><time>07 DEZ · DIÁRIO</time><b>Momentum enfraquece</b><p>Estocásticos bearish, três setas neutras, estoque LME+SHFE de 378.715 t; quotas 2027 seguem rumor e risco de mais minério filipino passa a ser explicitado.</p></div><div class="event red"><time>08 DEZ · ANDY FARIDA</time><b>Base ou bear flag?</b><p>Curto e longo prazo bearish; suporte US$ 15 mil/t, teto US$ 16,5 mil/t; fundos passam a net short de 1.302 lotes.</p></div><div class="event red"><time>09 DEZ · JAMES MOORE</time><b>O-C-O baixista quase completo</b><p>Preço testa a mínima de 2026 em US$ 15.050/t; alvo de US$ 13.500/t apenas se romper. Fundos voltam a net long +2.196 por short covering; LME 281.046 t.</p></div></div></section>
+<section id="glossario"><div class="section-head"><div><h2>Glossário para entender os sinais</h2><p>Termos utilizados no research mais recente e nas referências históricas: médias, fundos, warrants, RKAB e padrão ombro-cabeça-ombro.</p></div></div><div class="glossary"><details><summary>Cancelled warrants / warrants cancelados</summary><p>Estoque LME cujo warrant foi cancelado, indicando intenção de retirar metal. Ele pode continuar fisicamente no armazém enquanto aguarda saída; cancelamento não significa retirada já ocorrida.</p></details><details><summary>Rewarranting</summary><p>Reemissão de warrant para metal que antes estava marcado para retirada. Se acontecer, parte da redução de disponibilidade imediatamente entregável pode ser revertida.</p></details><details><summary>Disponibilidade entregável</summary><p>Parcela de metal acessível para entrega nos mecanismos da bolsa. Não é necessariamente igual ao estoque total nem à disponibilidade global em todos os produtos e locais.</p></details><details><summary>DMA / média móvel</summary><p>Média do preço dos últimos N dias de pregão. A 20 DMA é mais sensível que a 100 ou a 200 DMA; cruzamentos e fechamento acima não garantem tendência.</p></details><details><summary>Estocásticos</summary><p>Oscilador de momentum. Quando suas linhas cruzam para cima, pode indicar melhora do impulso comprador, mas não é confirmação isolada de alta.</p></details><details><summary>Sell the rally</summary><p>Vender o metal durante repiques de preço. O research sugere que esse comportamento pode estar diminuindo.</p></details><details><summary>Short covering</summary><p>Fechamento de posições vendidas por recompra. Pode elevar preços ou saldo líquido comprado sem representar entrada equivalente de novos longs.</p></details><details><summary>Net long</summary><p>Posição comprada líquida: número de posições long menos short. Não é a quantidade de metal físico comprada.</p></details><details><summary>Contango / Cash–3M</summary><p>Contango ocorre quando o preço imediato (cash) é menor que o preço de três meses. Em 30/11, segundo o research de 01/12, o desconto era de US$ 130/t, menor que os US$ 235/t de 24/11. Ainda é contango.</p></details><details><summary>RKAB</summary><p>Autorização/planejamento de produção de minério na Indonésia. Quotas de minério úmido não são equivalentes a toneladas de níquel refinado.</p></details><details><summary>RKEF e HPAL</summary><p>Rotas diferentes de processamento de minério de níquel: RKEF usa forno elétrico e HPAL utiliza lixiviação ácida sob alta pressão.</p></details><details><summary>Mercado físico vs futuro</summary><p>Estoques, entregas e compras reais não se confundem com oscilações de expectativa e posicionamento financeiro no contrato LME.</p></details><details><summary>Capitulação / washout</summary><p>Fase de venda intensa em que participantes desistem de posições, provocando quedas abruptas. O relatório cita um risco futuro, não um evento confirmado.</p></details><details><summary>Gráfico mensal</summary><p>Agrega a ação de preço por mês. Ajuda a avaliar ciclos mais longos; uma melhoria no gráfico diário pode não mudar sua tendência.</p></details><details><summary>Topos descendentes (lower highs)</summary><p>Sequência de recuperações que param em preços máximos cada vez menores. Romper essa sequência é um dos critérios citados para enfraquecer a tese baixista.</p></details><details><summary>Mean reversion</summary><p>Retorno do preço em direção a patamares mais comuns após movimentos extremos. Não define, por si só, quando nem a que preço a correção terminará.</p></details><details><summary>Crédito de cobalto / payable</summary><p>Receita ou valor recuperado pelo produtor a partir de cobalto como subproduto, que pode melhorar a economia da produção de níquel.</p></details><details><summary>Níquel Classe 1 e Classe 2</summary><p>Categorias com características e rotas de processamento distintas; inventários de Classe 1 não equivalem automaticamente à disponibilidade de NPI/Classe 2.</p></details><details><summary>Ombro-cabeça-ombro (OCO / H&amp;S)</summary><p>Padrão de reversão ou continuação, com dois picos laterais mais baixos e um pico central mais alto. A perda confirmada da linha de pescoço é usada por analistas para avaliar risco de queda; o desenho sozinho não comprova rompimento. A edição de 09/12 cita alvo condicional de US$ 13.500/t.</p></details></div></section>
+<section id="checklist"><div class="section-head"><div><h2>Checklist do analista</h2><p>Cinco verificações para não confundir sinal técnico, posicionamento e disponibilidade física.</p></div></div>
+<div class="checklist"><label class="check"><input type="checkbox"/><span>A região da mínima de 2026 em US$ 15.050/t foi rompida com confirmação?</span></label><label class="check"><input type="checkbox"/><span>O preço recuperou a 100 DMA (US$ 16.242/t) de modo sustentado?</span></label><label class="check"><input type="checkbox"/><span>O saldo de fundos permaneceu positivo por entrada de longs ou apenas short covering?</span></label><label class="check"><input type="checkbox"/><span>Warrants cancelados se transformaram em retiradas e existe nova leitura Cash–3M?</span></label><label class="check"><input type="checkbox"/><span>Quotas RKAB 2027 foram publicadas e afetaram produção efetiva?</span></label></div></section>
+<section id="fontes"><div class="section-head"><div><h2>Fontes, datas e limites</h2><p>Relatório-base: <b>09/12/2026</b>. Informações de 08/12 e anteriores permanecem identificadas como contexto, não como atualização da data atual.</p></div></div><details class="source-panel" open=""><summary>Fonte principal e rastreabilidade</summary><div class="source-meta"><span>Fastmarkets · James Moore</span><span>09/12/2026 · 07:54 GMT</span><span>Research diário · níquel LME 3M</span></div><p><b>Relatório-base:</b> “Nickel risks completing bearish technical pattern”, Fastmarkets, James Moore, 09/12/2026, pp. 1–2. É a fonte dos valores 15.700/15.737/16.242/17.031 US$/t, mínima de US$ 15.050/t, hipótese de OCO, projeção condicional 13.500 US$/t, estoques e posição dos fundos.</p><p><b>Contexto:</b> Andy Farida, 08/12/2026 (base ou bear flag e saldo net short −1.302); William Adams, 07/12 e 03/12 (estoques LME+SHFE, quotas e warrants); Rory Deng, 01/12 (Cash–3M, warrants e revisão da quota RKAB de 2026); Andy Farida, 25/11 e 02/12 (quadro mensal bearish).</p><ul><li><b>Preço:</b> o PDF não informa uma cotação textual exata de 09/12 nem o nível exato da linha de pescoço; US$ 13.500/t é projeção de rompimento confirmado, não preço observado.</li><li><b>Suportes:</b> o quadro do research apresenta sob “Support” as mesmas médias listadas sob “Resistances”. A análise textual situa o suporte próximo da mínima de US$ 15.050/t. O PDF de 08/12 citava US$ 15.070/t como mínima; diferença entre edições sinalizada.</li><li><b>Físico:</b> 281.046 t são LME citadas no research de 09/12; 100.705 t são SHFE de 04/12. Datas diferentes não autorizam somar os volumes como estoque combinado da mesma sessão. Sem nova leitura numérica de Cash–3M ou dos warrants cancelados.</li><li><b>Fundos:</b> posição líquida +2.196 lotes na semana até 04/12, ante −1.302. A diferença líquida é +3.498; os ajustes brutos citados na fonte (−1.118 longs e −4.617 shorts) implicam +3.499. Diferença residual de um lote não corrigida arbitrariamente.</li><li><b>RKAB:</b> 09/12 reproduz cota inicial de 260–270 milhões de toneladas para 2026; pesquisa de 01/12 informava revisão para aproximadamente 290–300 milhões. Rumores sobre 2027 não equivalem a quota aprovada nem corte comprovado de produção.</li><li><b>Política monetária:</b> afirmações sobre Nova Zelândia e Fed são atribuídas à Fastmarkets e não foram verificadas independentemente neste observatório.</li><li><b>Limite de método:</b> o desenho ilustrativo de OCO não usa série real, e os cenários não têm prazo nem probabilidade numérica fornecidos pela fonte.</li></ul></details></section>
+<section><div class="final"><h2>Mensagem final</h2><p>Em 09/12, o níquel testa a região da mínima de <b>US$ 15.050/t</b>. James Moore vê risco de um padrão de ombro-cabeça-ombro baixista: se o suporte romper com confirmação, a projeção técnica é <b>US$ 13.500/t</b>. Os fundos voltaram a net long <b>+2.196 lotes</b>, mas principalmente pelo encerramento de shorts; esse movimento não comprova demanda física nova. A pergunta decisiva é se o suporte resiste ou se a quebra ganha continuidade, diante dos estoques ainda elevados e das incertezas sobre a Indonésia.</p></div><div class="source">Fonte principal: Fastmarkets, Andy Farida, 08/12/2026. Dados de bolsas e de fundamentos anteriores identificados por data.</div></section>
+</main>
+<footer>AURICCHIO · Observatório do Níquel · edição 09/12/2026 · inteligência de mercado</footer>
+<script>
+const guidedSteps = [
+  {
+    "title": "1. O que aconteceu com o preço?",
+    "intro": "O novo research diz que o níquel fechou terça-feira (17/11) acima da média de 100 dias (US$ 16.408/t). Em 18/11, voltou a sofrer pressão junto aos metais básicos, mas seguiu acima da 20 DMA (US$ 15.901/t), segundo a fonte.",
+    "chain": [
+      "Fechamento > 100 DMA",
+      "Venda generalizada em 18/11",
+      "Momentum ainda mais construtivo"
+    ],
+    "insight": "O relatório não informa a cotação exata do níquel em 18/11. A leitura central é de melhora relativa, não de rompimento definitivamente confirmado.",
+    "labels": [
+      "Fato",
+      "Interpretação"
+    ]
+  },
+  {
+    "title": "2. Por que não houve continuidade imediata?",
+    "intro": "A pesquisa atribui a fraqueza à venda generalizada nos metais básicos. Bolsas operaram mistas e a melhora de sentimento ligada aos resultados da Nvidia apenas moderou incertezas com IA.",
+    "chain": [
+      "Pressão em metais",
+      "Recuperação perde sequência",
+      "Investidores ainda reavaliam risco"
+    ],
+    "insight": "Não se deve assumir que a oscilação das ações de tecnologia alterou na mesma proporção a demanda física por níquel.",
+    "labels": [
+      "Fato",
+      "Interpretação"
+    ]
+  },
+  {
+    "title": "3. O que sustenta a tentativa de recuperação?",
+    "intro": "Estocásticos cruzaram para cima; fundos registraram short covering e net long de 3.478 lotes; além disso, o governo da Indonésia mantém medidas para conter sobreoferta, e seca pressiona parte das operações.",
+    "chain": [
+      "Momento técnico melhora",
+      "Short covering reduz pressão",
+      "Oferta futura pode apertar"
+    ],
+    "insight": "O posicionamento de fundos é semanal, não intradiário, e as quotas de 2027 e impactos de capacidade ainda não foram quantificados no relatório.",
+    "labels": [
+      "Fato",
+      "Interpretação",
+      "Hipótese"
+    ]
+  },
+  {
+    "title": "4. O que mudaria a tese?",
+    "intro": "Sustentar a 100 DMA de US$ 16.408/t e progredir rumo à 200 DMA de US$ 17.169/t fortaleceria a recuperação. Perder a 20 DMA (US$ 15.901/t) e a 40 DMA (US$ 15.830/t) recolocaria em foco o suporte próximo de US$ 15.100/t.",
+    "chain": [
+      "Técnico ganha confirmação",
+      "Compras físicas se firmam",
+      "Tese de recuperação fica mais robusta"
+    ],
+    "insight": "O simples fechamento acima de uma média não prova mudança estrutural. Estoques e oferta efetiva precisam ser monitorados.",
+    "labels": [
+      "Hipótese",
+      "Interpretação"
+    ]
+  },
+  {
+    "title": "5. O que acompanhar daqui para frente?",
+    "intro": "Cinco verificações centrais para comparar a próxima edição com o research atual.",
+    "bullets": [
+      "O preço sustenta novos fechamentos acima da 100 DMA em US$ 16.408/t?",
+      "O recuo preserva a 20 DMA de US$ 15.901/t e a 40 DMA de US$ 15.830/t?",
+      "Os estoques LME de 274.140 t passam a recuar de forma consistente?",
+      "O novo Cash–3M confirma contango menor que o último dado de 17/11?",
+      "Quotas/cortes na Indonésia e compras de aço inox trazem quantificações verificáveis?"
+    ],
+    "insight": "Acompanhar preço, posicionamento e fluxo físico separadamente ajuda a distinguir rebound de mudança de fundamentos.",
+    "labels": [
+      "Checklist"
+    ]
+  }
+];
+function renderGuided(i){
+ const s=guidedSteps[i];let body=`<h3>${s.title}</h3><div class="intro">${s.intro}</div>`;
+ if(s.chain)body+=`<div class="cause"><div class="box">${s.chain[0]}</div><div class="arrow">→</div><div class="box">${s.chain[1]}</div><div class="arrow">→</div><div class="box">${s.chain[2]}</div></div>`;
+ if(s.bullets)body+=`<div class="card" style="box-shadow:none"><ol style="margin:0;padding-left:20px;color:#526779;line-height:1.8">${s.bullets.map(x=>`<li>${x}</li>`).join('')}</ol></div>`;
+ body+=`<div class="insight">${s.insight}</div><div class="mini-labels">${s.labels.map(x=>`<span class="label ${x==='Fato'?'fact':x==='Interpretação'?'interp':x==='Hipótese'?'hyp':'fact'}">${x}</span>`).join('')}</div>`;
+ document.getElementById('guidedPanel').innerHTML=body;
+}
+renderGuided(0);
+document.querySelectorAll('[data-step]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-step]').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+ btn.classList.add('active');btn.setAttribute('aria-selected','true');renderGuided(Number(btn.dataset.step));
+}));
+const horizonData={
+  "curto": [
+    [
+      "Viés",
+      "Neutro, mais construtivo",
+      "O momentum melhorou, embora o preço sofra com a venda nos metais.",
+      ""
+    ],
+    [
+      "Sinal de força",
+      "100 DMA cruzada",
+      "Fechamento de 17/11 acima de US$ 16.408/t, segundo o relatório.",
+      "bull"
+    ],
+    [
+      "Contrapeso",
+      "Metais pressionados",
+      "Não houve continuidade automática em 18/11.",
+      "bear"
+    ],
+    [
+      "Pergunta",
+      "Suporte resiste?",
+      "A 20 DMA em US$ 15.901/t continua sendo defendida?",
+      ""
+    ]
+  ],
+  "medio": [
+    [
+      "Viés",
+      "Recuperação condicional",
+      "É necessário sustentar as médias e buscar a 200 DMA.",
+      ""
+    ],
+    [
+      "Driver",
+      "Oferta indonésia",
+      "Quotas e seca podem restringir processamento.",
+      "bull"
+    ],
+    [
+      "Contrapeso",
+      "Estoque elevado",
+      "LME em 274.140 t e contango histórico ainda sugerem cautela.",
+      "bear"
+    ],
+    [
+      "Pergunta",
+      "Fluxo melhora?",
+      "Há redução de estoques e compras reais de níquel?",
+      ""
+    ]
+  ],
+  "longo": [
+    [
+      "Viés",
+      "Aperto projetado",
+      "A Fastmarkets espera déficit global em 2027.",
+      "bull"
+    ],
+    [
+      "2026",
+      "Superávit: 24 mil t",
+      "Ainda há excesso de oferta projetado para este ano.",
+      "bear"
+    ],
+    [
+      "2027",
+      "Déficit: 37 mil t",
+      "Projeção, não dado realizado.",
+      "bull"
+    ],
+    [
+      "Pergunta",
+      "Cortes se efetivam?",
+      "Produção e consumo confirmarão a mudança de balanço?",
+      ""
+    ]
+  ]
+};
+const bears=[
+  [
+    "Venda nos metais básicos",
+    "Alto",
+    "O research relata fraqueza generalizada no complexo de metais em 18/11.",
+    "A pressão entre ativos pode interromper altas mesmo quando sinais individuais melhoram.",
+    "Não permite medir quanto da oscilação do níquel decorreu desse fator isoladamente."
+  ],
+  [
+    "Estoques LME elevados",
+    "Alto",
+    "Armazéns LME somam 274.140 t, contra 164.028 t no início de 2025.",
+    "A maior disponibilidade visível limita a percepção de escassez imediata.",
+    "Estoques de bolsa não equivalem a disponibilidade global nem provam causalidade direta."
+  ],
+  [
+    "Demanda de inox incerta",
+    "Médio",
+    "A Fastmarkets espera preços laterais em três regiões do aço inox; custos e política comercial ajudam a formar pisos.",
+    "A falta de vigor nas compras finais reduz o impulso físico para o níquel.",
+    "O relatório não quantifica consumo global de níquel por aço inox."
+  ],
+  [
+    "Reversão técnica não confirmada",
+    "Médio",
+    "A terça fechou acima da 100 DMA, mas a quarta apresentou recuo.",
+    "Se faltar continuidade, o movimento pode permanecer como recuperação técnica.",
+    "O PDF não fornece preço exato de 18/11 nem confirma rompimento de múltiplas sessões."
+  ]
+];
+const bulls=[
+  [
+    "Estocásticos cruzam para cima",
+    "Alto",
+    "O indicador de momentum cruzou para cima e o preço é descrito como acima da 20 DMA de US$ 15.901/t.",
+    "Sinal de maior disposição compradora e menor padrão de venda nos repiques.",
+    "Osciladores são indicadores, não causas nem garantia de tendência."
+  ],
+  [
+    "Fechamento acima da 100 DMA",
+    "Alto",
+    "O research registra fechamento de 17/11 acima da média de 100 dias em US$ 16.408/t.",
+    "Superação de média relevante pode atrair interesse técnico e exigir resposta dos vendidos.",
+    "O recuo de 18/11 impede tratar a reversão como confirmada."
+  ],
+  [
+    "Short covering de fundos",
+    "Médio",
+    "COT: aumento semanal de 1.289 lotes para net long de 3.478 até 13/11, segundo a fonte.",
+    "Recompra de posições vendidas reduz parte da pressão especulativa.",
+    "Aumento de net long por short covering não é entrada equivalente de fresh longs; dado tem defasagem."
+  ],
+  [
+    "Riscos de redução da oferta",
+    "Médio",
+    "Quotas 2026 de 260–270 milhões t úmidas vs 379 milhões em 2025; seca já afeta algumas unidades RKEF e projeto HPAL.",
+    "Menor oferta efetiva poderia aproximar o mercado do déficit projetado para 2027.",
+    "Quotas futuras, efeitos líquidos em metal e duração dos cortes seguem incertos."
+  ]
+];
+function renderHorizon(h){document.getElementById('horizonCards').innerHTML=horizonData[h].map(x=>`<div class="card"><small>${x[0]}</small><div class="value ${x[3]}">${x[1]}</div><p>${x[2]}</p></div>`).join('')}
+function renderDrivers(id, data){document.getElementById(id).innerHTML=data.map(x=>`<div class="driver" role="button" tabindex="0" aria-expanded="false"><div class="driver-top"><span class="driver-name">${x[0]}</span><div class="driver-top-right"><span class="impact-badge">Impacto: ${x[1]}</span><span aria-hidden="true">+</span></div></div><div class="detail"><p><b>Fato:</b> ${x[2].replace(/^Fato:\s*/,'')}</p><p><b>Interpretação:</b> ${x[3].replace(/^Interpretação:\s*/,'')}</p><p class="limitation"><b>Limite:</b> ${x[4].replace(/^Limite:\s*/,'')}</p></div></div>`).join('')}
+renderHorizon('curto');renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+document.querySelectorAll('[data-h]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-h]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderHorizon(btn.dataset.h)}));
+function toggleDriver(el){const opened=el.classList.toggle('open');el.setAttribute('aria-expanded',String(opened))}
+document.addEventListener('click',e=>{const el=e.target.closest('.driver');if(el)toggleDriver(el)});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('driver')){e.preventDefault();toggleDriver(e.target)}});
+const scenarios={
+  "base": [
+    "Momentum melhora, sem reversão confirmada",
+    "O cruzamento ascendente dos estocásticos e o fechamento de 17/11 acima da 100 DMA são positivos. O recuo da quarta mostra que falta continuidade; preservar a 20 DMA é o teste de curto prazo."
+  ],
+  "bear": [
+    "A tentativa de recuperação perde apoio",
+    "Se o níquel perder de forma sustentada a 20 DMA (US$ 15.901/t) e a 40 DMA (US$ 15.830/t), aumentará a atenção às mínimas de outubro, em torno de US$ 15.100/t. São cenários, não níveis efetivamente rompidos hoje."
+  ],
+  "bull": [
+    "Sustentação acima de US$ 16.408/t",
+    "Novos fechamentos sustentados acima da 100 DMA e avanço rumo à 200 DMA (US$ 17.169/t), idealmente acompanhados por melhora dos fundamentos físicos, fortaleceriam a hipótese de recuperação mais ampla."
+  ]
+};
+document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const s=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=s[0];document.getElementById('scenarioText').textContent=s[1]}));
+document.querySelectorAll('.check input').forEach(input=>input.addEventListener('change',()=>input.closest('.check').classList.toggle('completed',input.checked)));
+function exportResumo(){
+ const content = "OBSERVATÓRIO AURICCHIO DO NÍQUEL — 18/11/2026\nRelatório-base: Fastmarkets, James Moore, “Nickel momentum holds despite base-metals sell-off”, 18/11/2026 às 08:59 GMT.\nContexto histórico: Rory Deng 17/11; James Moore 13/11 (PDF datado de 16/11).\n\nPERGUNTA CENTRAL\nO fechamento de 17/11 acima da média móvel de 100 dias será sustentado ou a recuperação continuará vulnerável ao ambiente de mercado e à disponibilidade física?\n\nCURTO PRAZO\nO relatório afirma que o níquel fechou 17/11 acima da 100 DMA (US$ 16.408/t), mas enfraqueceu em 18/11 na venda generalizada dos metais básicos. O estocástico cruzou para cima e o níquel permanece acima da 20 DMA (US$ 15.901/t), sugerindo momentum mais construtivo, não reversão confirmada. O preço exato de 18/11 não é informado.\n\nPRESSÕES\n- Venda generalizada de metais básicos e bolsas mistas.\n- Estoques LME em 274.140 t, contra 164.028 t no início de 2025 (+67,1%, cálculo).\n- Mercado de aço inox com demanda ainda fraca/incerta segundo a Fastmarkets.\n\nSUPORTES E HIPÓTESES\n- 100 DMA superada no fechamento de 17/11; stochastics cruzaram para cima.\n- Short covering: posição líquida comprada dos fundos em 3.478 lotes, +1.289 lotes na semana até 13/11, segundo a fonte.\n- Indonésia: quotas RKAB 2026 de ~260–270 milhões t úmidas vs 379 milhões t úmidas em 2025; quotas 2027 poderão ser mais restritas, sem valor final no research.\n- Seca em Sulawesi reduziu operações de algumas linhas RKEF e atrasou projeto HPAL. Não há quantificação de perda global de produção.\n\nNÍVEIS TÉCNICOS — US$/t\n20 DMA 15.901 — suporte dinâmico.\n40 DMA 15.830 — referência adicional abaixo.\n100 DMA 16.408 — média cruzada no fechamento de 17/11, requer sustentação.\n200 DMA 17.169 — resistência superior.\nMínimas de outubro ~15.100 — suporte mais profundo.\n20.000 — referência distante no quadro lateral do PDF.\n\nMERCADO FÍSICO\nLME: 274.140 t no research de 18/11; 272.682 t no research anterior, referentes a 16/11 (+1.458 t entre referências, cálculo). Frente a 164.028 t no início de 2025: +110.112 t (+67,1%).\nSHFE: 106.356 t em 13/11, reproduzido na edição de 18/11; não é atualização de 18/11.\nÚltimo Cash–3M informado foi −US$ 195/t na pesquisa de 17/11 (contango); não há novo spread no documento atual.\n\nBALANÇO E DEMANDA\nINSG: superávit de 81.100 t no primeiro semestre de 2026.\nFastmarkets: superávit global de 24.000 t projetado em 2026 e déficit de 37.000 t projetado em 2027.\nAço inox global: custos e política comercial sustentam pisos de preço, enquanto a demanda ainda é fraca/incerta.\n\nFATO / INTERPRETAÇÃO / HIPÓTESE\nFato da fonte: fechamento de 17/11 acima da 100 DMA; stochastics em alta; estoques LME elevados; posição líquida comprada dos fundos; seca em Sulawesi e algumas restrições operacionais.\nInterpretação: venda nos repiques pode estar perdendo força, mas a confirmação física não está presente no relatório.\nHipótese: redução efetiva da oferta em 2027 e compras mais firmes podem apoiar uma tendência de recuperação; magnitude e prazo não confirmados.\n\nPERGUNTA PARA A PRÓXIMA EDIÇÃO\nO preço sustentará a 100 DMA e avançará na direção da 200 DMA enquanto os estoques LME recuam e as restrições indonésias ganham efeito verificável?\n\nLIMITES\nO research não traz cotação exata de 18/11, Cash–3M atualizado, nova fotografia SHFE, prêmios físicos ou cancelled warrants. A comparação entre net long 2.188 e 3.478 sugere diferença aritmética de 1.290, ao passo que o relatório descreve ganho semanal de 1.289 lotes. Esses números não foram alterados ou conciliados artificialmente. Não é recomendação de investimento.";
+ const blob=new Blob([content],{type:'text/plain;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_18-11-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),500);
+}
+
+</script>
+<script>
+(function(){
+ const btn=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');if(!btn||!nav)return;
+ btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open))});
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}));
+ document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+})();
+</script>
+<script>
+// Pesquisa mensal de 25/11/2026: atualiza camadas dinâmicas sem substituir a arquitetura anterior.
+guidedSteps.splice(0,guidedSteps.length,
+ {title:'1. O que mudou em 25/11?',intro:'A nova pesquisa da Fastmarkets é um gráfico mensal do níquel, não uma atualização intradiária. Ela considera que o ciclo bearish pode não ter terminado, apesar da melhora de momentum descrita no relatório diário de 18/11.',chain:['Sinal diário melhora em 18/11','Estrutura mensal segue bearish em 25/11','Reversão longa ainda não confirmada'],insight:'Uma tendência maior pode continuar baixista durante repiques diários. Os dois relatórios usam horizontes e critérios diferentes.',labels:['Fato','Interpretação']},
+ {title:'2. Por que a leitura mensal permanece bearish?',intro:'Andy Farida destaca o histórico de booms extremos, reversões prolongadas e episódios de capitulação. A sequência de topos descendentes e o momentum mensal ainda não formam, na leitura do autor, uma reversão estrutural.',chain:['Topos descendentes persistem','Momentum mensal é bearish','Permanece risco de nova queda'],insight:'Esse é o argumento técnico do relatório. Ele não mede a probabilidade estatística de nova capitulação.',labels:['Fato','Interpretação']},
+ {title:'3. Onde o mercado seria testado?',intro:'O research define US$ 14.000–15.000/t como a primeira grande zona de teste estrutural. Se essa região falhar, o autor destaca o suporte mais profundo de US$ 10.000–12.000/t. O quadro lateral cita US$ 15.000 (psicológico) e US$ 10.865 (mínima de 2020).',chain:['Teste em 14–15 mil','Se falhar: 10–12 mil','Revisar estrutura de preço'],insight:'As duas faixas são condicionais. A fonte não informa cotação exata de 25/11 nem quando esses testes poderiam ocorrer.',labels:['Fato','Hipótese']},
+ {title:'4. O que desafia a tese de baixa?',intro:'Segundo a Fastmarkets, força mensal sustentada acima de aproximadamente US$ 19.000–20.000/t começaria a enfraquecer a leitura bearish, mas também seriam necessários melhora de momentum e rompimento da estrutura de topos descendentes.',chain:['Recuperar 19–20 mil no mensal','Momentum melhora','Topo descendente é rompido'],insight:'Um simples toque de preço no patamar não é igual a reversão mensal confirmada.',labels:['Fato','Hipótese']},
+ {title:'5. O que acompanhar agora?',intro:'Use os cinco pontos essenciais do relatório mensal e verifique, em pesquisas seguintes, se o mercado físico confirma ou contradiz a leitura técnica.',bullets:['Comportamento da zona estrutural US$ 14–15 mil/t.','Possível abertura de risco para US$ 10–12 mil/t apenas se o primeiro suporte falhar.','Fechamentos mensais sustentados sobre US$ 19–20 mil/t.','Evolução do estocástico mensal e da sequência de topos descendentes.','Novos estoques, spreads e demanda — ausentes no PDF de 25/11.'],insight:'Não apresente os dados físicos históricos de 18/11 como números atuais de 25/11.',labels:['Checklist']}
+);
+renderGuided(0);
+horizonData.curto=[['Leitura atual','Bearish (mensal)','O quadro direcional de 25/11 marca viés baixista também para o curto prazo; não apresenta cotação diária atual.','bear'],['Sinal histórico','Momentum em 18/11','O cruzamento ascendente dos estocásticos foi visto no research anterior.','bull'],['Limite','Sem preço em 25/11','O documento mensal não atualiza cotações nem médias diárias.',''],['Pergunta','Repique ou reversão?','Um sinal de curto prazo não basta para validar reversão de vários meses.','']];
+horizonData.medio=[['Viés mensal','Bearish','A Fastmarkets ainda não considera o ciclo de queda concluído.','bear'],['Primeiro teste','US$ 14–15 mil/t','Faixa de suporte estrutural indicada no texto de 25/11.','bear'],['Risco condicional','US$ 10–12 mil/t','Só ganha foco se o suporte inicial falhar; não é destino garantido.',''],['Pergunta','Suporte será defendido?','Observar o comportamento do preço ao testar a faixa.','']];
+horizonData.longo=[['Viés mensal','Bearish','A edição de 25/11 mostra seta baixista também para o longo prazo.','bear'],['Reversão','US$ 19–20 mil/t','Força mensal sustentada, momentum melhor e ruptura dos topos descendentes.','bull'],['Suporte profundo','US$ 10–12 mil/t','Área de risco, não projeção de probabilidade ou prazo.','bear'],['Contrapeso anterior','Déficit 2027 projetado','Projeção fundamentalista da edição de 18/11; não atualizada em 25/11.','']];
+renderHorizon('curto');
+bears.unshift(['Estrutura mensal ainda baixista','Alto','O relatório de 25/11 atribui viés bearish aos horizontes de curto, médio e longo prazo, com estocástico bearish.','Topos descendentes e risco de correção adicional dificultam tratar um repique como reversão estrutural.','Trata-se de análise técnica qualitativa; não informa probabilidade nem timing do movimento.']);
+bears.unshift(['Risco de perda do suporte estrutural','Alto','A Fastmarkets aponta US$ 14–15 mil/t como primeiro teste e US$ 10–12 mil/t como zona posterior se houver ruptura.','Perda consistente do primeiro suporte deslocaria o foco do mercado para níveis de longo prazo inferiores.','O cenário profundo é condicional, não preço confirmado nem previsão pontual.']);
+bulls.unshift(['Critérios para enfraquecer a tese bearish','Alto','O relatório de 25/11 exige força mensal sustentada acima de US$ 19–20 mil/t, momentum melhor e quebra dos topos descendentes.','A combinação modificaria a leitura de risco do ciclo, não apenas o impulso de curto prazo.','A edição de 25/11 não informa que essas condições tenham ocorrido.']);
+renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+// Cenários mensais ilustram consequências condicionais, nunca probabilidade numérica.
+const monthScenarios={
+ base:['Ciclo baixista ainda não encerrado','O gráfico mensal continua vulnerável na visão de Andy Farida. A primeira grande zona a observar é US$ 14–15 mil/t; a pesquisa não confirma que esse nível já tenha sido testado.','bear'],
+ washout:['Uma falha em US$ 14–15 mil/t abre risco adicional','Se houver perda sustentada da primeira faixa de suporte, a Fastmarkets direciona a atenção a US$ 10–12 mil/t, incluindo a referência histórica de US$ 10.865/t. Não há prazo nem probabilidade informados.','bear'],
+ reversal:['Mudança estrutural exige confirmação mensal','Força sustentada no mensal acima de aproximadamente US$ 19–20 mil/t, com momentum melhor e rompimento dos topos descendentes, começaria a desafiar a tese bearish.','bull']
+};
+document.querySelectorAll('[data-month]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-month]').forEach(b=>b.classList.toggle('active',b===btn));
+ const selected=btn.dataset.month;const sc=monthScenarios[selected];
+ const title=document.getElementById('monthTitle');title.textContent=sc[0];title.classList.remove('bear','bull');title.classList.add(sc[2]);
+ document.getElementById('monthText').textContent=sc[1];
+ document.querySelectorAll('[data-band]').forEach(el=>el.classList.toggle('month-active',el.dataset.band===selected));
+}));
+// Mantém o recurso de exportar TXT já existente, substituindo apenas o texto e a data.
+exportResumo=function(){
+ const content=`OBSERVATÓRIO AURICCHIO DO NÍQUEL — PESQUISA MENSAL 25/11/2026
+Relatório-base: Fastmarkets, Andy Farida, "Nickel monthly chart: Deep in bearish territory - November 2026", 25/11/2026 às 06:00 GMT.
+Contexto histórico: Fastmarkets James Moore 18/11; Rory Deng 17/11; James Moore 13/11 (PDF datado 16/11).
+
+PERGUNTA CENTRAL
+A melhora técnica diária de 18/11 significa uma reversão de longo prazo? O relatório mensal de 25/11 sugere que ainda não.
+
+LEITURA MENSAL — FATO DA FONTE
+- O research mensal classifica curto, médio e longo prazo como bearish; estocástico mensal bearish.
+- O analista não considera provado o encerramento do ciclo de baixa.
+- Resistências de referência: US$ 20.000/t (máxima de 2026) e US$ 21.750/t (máxima de 2024).
+- Suportes pontuais: US$ 15.000/t (psicológico) e US$ 10.865/t (mínima de 2020).
+
+CENÁRIOS CONDICIONAIS — NÃO SÃO FATOS REALIZADOS
+- US$ 14.000–15.000/t: primeira região importante de teste no longo prazo.
+- US$ 10.000–12.000/t: região estrutural mais profunda, somente se a primeira zona falhar.
+- Recuperação mensal sustentada acima de aproximadamente US$ 19.000–20.000/t, com melhoria de momentum e ruptura dos topos descendentes, começaria a questionar a tese de baixa.
+- O PDF não oferece prazo, probabilidade ou cotação exata em 25/11 para esses cenários.
+
+COMPARAÇÃO COM A ANÁLISE DIÁRIA ANTERIOR
+- O relatório de 18/11 registrou fechamento de 17/11 acima da média de 100 dias (US$ 16.408/t) e estocásticos cruzando para cima; esses dados são históricos, não atualizados em 25/11.
+- Um repique no diário pode coexistir com viés bearish no mensal. Os critérios de reversão de longo prazo são diferentes.
+
+PRESSÕES E CONTRAPESOS FUNDAMENTAIS — ÚLTIMA FOTOGRAFIA DE 17–18/11
+- Estoque LME de 274.140 t foi citado no relatório de 18/11; sem atualização de 25/11.
+- Último contango Cash–3M citado: US$ 195/t no research de 17/11; não atualizado em 25/11.
+- COT de 18/11: posição líquida comprada de 3.478 lotes, semana até 13/11; não atualizado em 25/11.
+- Projeção Fastmarkets no relatório de 18/11: superávit de 24.000 t em 2026 e déficit de 37.000 t em 2027; não reestimada no research mensal.
+
+FATO / INTERPRETAÇÃO / HIPÓTESE
+Fato: a edição de 25/11 declara viés mensal bearish e informa níveis históricos, zonas de teste e critérios de reversão.
+Interpretação: a tendência mensal pode continuar fraca apesar da melhora técnica descrita em 18/11.
+Hipótese: suporte entre US$ 14–15 mil/t pode falhar e expor a faixa US$ 10–12 mil/t; a hipótese não tem probabilidade calculada.
+
+A ACOMPANHAR
+1. Reação perto do primeiro suporte mensal US$ 14–15 mil/t.
+2. Relevância eventual da região US$ 10–12 mil/t se houver ruptura.
+3. Recuperação mensal sustentada acima de US$ 19–20 mil/t.
+4. Melhoria de momentum e ruptura de topos descendentes.
+5. Novos dados físicos (estoques, Cash–3M e demanda), ausentes em 25/11.
+
+LIMITES
+O research de 25/11 não traz preço exato na data, estoques, spreads, COT ou novos dados físicos. O mapa visual é um esquema de patamares, não série de cotações nem previsão probabilística. Sem recomendações de negociação ou de investimento.`;
+ const blob=new Blob([content],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_25-11-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),500);
+};
+</script><script>// Research diário de 30/11/2026. Mantém a arquitetura do observatório e a tese mensal histórica.
+guidedSteps.splice(0,guidedSteps.length,
+ {title:'1. O que aconteceu com o níquel?',intro:'A Fastmarkets relata que o níquel resistiu à fraqueza de outros metais, particularmente do cobre, e voltou a negociar acima de linhas técnicas anteriormente perdidas em 30/11. A base acima de US$ 15 mil/t continua em observação.',chain:['Defesa da zona dos US$ 15 mil','Preço volta acima de referências','Base diária ainda em teste'],insight:'A fonte não publica cotação exata da sessão nem afirma que a reversão esteja concluída.',labels:['Fato','Interpretação']},
+ {title:'2. Por que a sustentação chama atenção?',intro:'A pesquisa atribui parte da sustentação à resistência do níquel à venda generalizada e cita restrições de água e energia no processamento indonésio, além de possíveis cortes e incerteza sobre quotas.',chain:['Problemas operacionais e quotas','Oferta pode ficar limitada','Preço pode receber apoio'],insight:'O elo final é hipótese: faltam números sobre perdas de produção e quotas finais de 2027.',labels:['Fato','Hipótese']},
+ {title:'3. O que ainda contraria a tese de alta?',intro:'Os estoques LME + SHFE somaram 377.380 t em 30/11, contra 301.932 t no início de 2026. Embora tenham recuado desde 26/11, permanecem 25,0% maiores no ano; a classe do metal é crucial.',chain:['Estoques de bolsa elevados','Predomínio de Classe 1','Cortes indonésios atingem Classe 2'],insight:'Estoques altos reduzem parte do risco de escassez, mas não oferecem equivalência imediata a NPI/Classe 2. O PDF não traz Cash–3M atualizado.',labels:['Fato','Interpretação']},
+ {title:'4. O que pode mudar o cenário?',intro:'A defesa sustentada de US$ 15 mil/t e a superação de US$ 16.545 e US$ 16.690/t fortaleceriam o caso técnico. Anúncios efetivos de quotas/cortes e novas quedas de estoques por classe adicionariam evidência fundamental.',chain:['Base sustenta o suporte','Resistências são superadas','Oferta física confirma aperto'],insight:'A pesquisa mensal de 25/11 segue bearish e requer critérios diferentes para reversão estrutural.',labels:['Hipótese','Interpretação']},
+ {title:'5. O que acompanhar agora?',intro:'Cinco perguntas objetivas para avaliar a próxima atualização.',bullets:['A região de US$ 15.000–15.360/t continua sustentada?','O preço supera US$ 16.545 e depois US$ 16.690/t?','Há quotas indonésias oficiais ou cortes confirmados e quantificados?','O estoque LME + SHFE segue abaixo de 377.380 t e há sinais por classe?','O movimento diário muda o padrão bearish do gráfico mensal?'],insight:'O objetivo é reconhecer mudança de tese, não inferir decisão de investimento.',labels:['Checklist']}
+);
+renderGuided(0);
+horizonData.curto=[['Viés','Neutro, com apoio','Pesquisa de 30/11 espera preços laterais a mais firmes; estocásticos favoráveis.','bull'],['Suporte','~US$ 15 mil/t','A base só ganha credibilidade se a região continuar sendo defendida.','bull'],['Contrapeso','Estoque ainda alto','377.380 t em LME + SHFE, acima da base anual.','bear'],['Pergunta','Rompimento ou lateralidade?','O topo de US$ 16.545/t será superado?','']];
+horizonData.medio=[['Viés','Baixista no painel','Seta de prazo intermediário permanece de baixa no research diário.','bear'],['Driver','Indonésia','Água, eletricidade, quotas e fiscalização podem limitar oferta.','bull'],['Contrapeso','Cortes incertos','Nem todos os cenários regulatórios são atos implementados.',''],['Pergunta','Qual a perda efetiva?','Confirmar volumes, duração e tipos de níquel atingidos.','']];
+horizonData.longo=[['Quadro 30/11','Neutro','No relatório diário, o indicador de longo prazo é lateral.',''],['Mensal 25/11','Bearish','Andy Farida mantém risco de teste estrutural entre US$ 14–15 mil/t.','bear'],['Oferta futura','Investimento pode reagir','Discussão de participação estatal pode alterar decisão de projetos; hipótese.',''],['Pergunta','Há reversão mensal?','Força sustentada acima de US$ 19–20 mil/t + momentum e topos descendentes.','']];
+renderHorizon('curto');
+bears.splice(0,bears.length,
+ ['Estoques combinados elevados','Alto','LME + SHFE somaram 377.380 t em 30/11; 301.932 t no início do ano.','O colchão de Classe 1 reduz a narrativa de escassez imediata para alguns usos.','O estoque de bolsa não é global nem representa todos os produtos Classe 2.'],
+ ['Cortes de produção não quantificados','Alto','O research cita possíveis cortes coordenados por perdas operacionais, sem confirmação de sua execução.','A alta pode perder fundamento se a redução efetiva de oferta não se materializar.','Faltam volumes, duração, datas e distribuição por produtos.'],
+ ['Viés mensal bearish','Médio','Relatório mensal de 25/11 identifica estrutura ainda baixista, com risco condicional de teste em US$ 14–15 mil/t.','Repiques diários podem permanecer dentro de tendência maior desfavorável.','Tese mensal é de outra data e outro autor; não foi recalculada em 30/11.'],
+ ['Demanda final sem atualização','Médio','O documento de 30/11 não traz medidas novas de pedidos efetivos de aço inox ou baterias.','Sem confirmação do consumo, é difícil atribuir força de preço a uma aceleração física da demanda.','Ausência de dado não significa prova de queda ou de demanda fraca.']
+);
+bulls.splice(0,bulls.length,
+ ['Defesa da base técnica','Alto','A Fastmarkets relata preço acima de referências recuperadas e estocásticos favoráveis, resistindo ao sell-off dos metais.','Uma defesa persistente dos US$ 15 mil/t pode prolongar consolidação lateral a mais firme.','A fonte não informa preço exato nem confirma uma reversão.'],
+ ['Água e energia na Indonésia','Alto','O relatório menciona limitações de água em NPI e HPAL e realocação de capacidade elétrica para alumínio.','Restrições efetivas em produtos Classe 2 poderiam apoiar preços em determinadas rotas industriais.','Perda agregada de produção não quantificada; não é equivalente a menos Classe 1 em bolsa.'],
+ ['Quotas e controle regulatório','Médio','Quotas futuras e possíveis atrasos são pauta; participação estatal de 70% segue em discussão, sem definição de formato.','Política mais restritiva pode frear projetos e limitar risco futuro de sobreoferta.','Nenhum resultado final de quota ou adoção da regra de 70% aparece na pesquisa.'],
+ ['Estoque recua desde 26/11','Médio','A soma de 30/11 (377.380 t) é 3.466 t menor que a de 26/11 (380.846 t).','A direção do dado é menos negativa que uma acumulação contínua, mas precisa persistir.','Mesmo após a queda, o estoque permanece +25,0% acima do início de 2026.'],
+ ['Possível maior fiscalização','Baixo','O research menciona relatos de investigação de lavagem de dinheiro e risco de maior controle do setor.','Maior fiscalização poderia afetar transações e fluxos de mineração.','Não há confirmação de interrupções ou volumes diretamente afetados por essa investigação.']
+);
+renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+const currentScenarios={
+ base:['Base em construção; ainda sem confirmação','O preço mostrou resiliência à fraqueza de outros metais e recebeu apoio quando eles reagiram. A Fastmarkets mantém viés lateral a mais firme, condicionado à defesa de US$ 15 mil/t.',''],
+ bull:['Superar US$ 16.545/t fortaleceria a recuperação','Com suporte preservado e avanço acima do topo recente de US$ 16.545/t, o mercado poderia voltar a desafiar US$ 16.690/t. Resistências superiores: US$ 17.500 e US$ 18.185/t. São referências condicionais, não projeção certa.','bull'],
+ bear:['Perda consistente de US$ 15 mil/t enfraquece a base','Uma queda persistente sob a região US$ 15.070–15.170/t e US$ 15.000/t colocaria sob risco a formação de base diária. A pesquisa mensal anterior já discutia US$ 14–15 mil/t como faixa estrutural, mas não é um alvo confirmado.','bear']
+};
+document.querySelectorAll('[data-current]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-current]').forEach(b=>b.classList.toggle('active',b===btn));
+ const x=currentScenarios[btn.dataset.current];const title=document.getElementById('currentTitle');
+ title.textContent=x[0];title.classList.remove('bear','bull');if(x[2])title.classList.add(x[2]);
+ document.getElementById('currentText').textContent=x[1];
+}));
+exportResumo=function(){
+ const content=`OBSERVATÓRIO AURICCHIO — NÍQUEL | 30/11/2026
+FONTE PRINCIPAL: Fastmarkets, William Adams, "Indonesian supply risks and quota uncertainty offer support to nickel prices", 30/11/2026, 09:15 GMT, pp. 1–2.
+CONTEXTO HISTÓRICO: William Adams 26/11; mensal Andy Farida 25/11; James Moore 18/11; Rory Deng 17/11.
+
+PERGUNTA CENTRAL
+O níquel sustentará uma base acima de US$ 15 mil/t mesmo com estoques altos e tese mensal bearish?
+
+FATOS DO REPORT DE 30/11
+- Preço descrito como acima de antigas referências rompidas, com estocásticos favoráveis e resiliência relativa à fraqueza do cobre.
+- Painel de viés: curto neutro, médio bearish, longo neutro; expectativa lateral a mais firme.
+- Suportes/referências: 15.360 (SL), 15.093 (antiga DTL), 15.170 (mínima de 30/10), 15.150 (mínima recente), 15.070 (mínima de 15/10) e 15.000/t (nível psicológico descrito no texto).
+- Resistências: 16.545, 16.690, 17.500, 18.185 e 20.000/t; 15.093 também aparece na coluna de resistência, em aparente duplicidade.
+- Estoques LME + SHFE: 377.380 t em 30/11, ante 301.932 t no início de 2026. Não são estoques globais.
+- Problemas de água e energia são descritos no setor indonésio, especialmente NPI e HPAL.
+- Possíveis cortes, quotas e atrasos seguem incertos; governo estuda participação de 70% em capital/lucros, formato indefinido.
+- O texto relata outra investigação de lavagem de dinheiro que pode aumentar o controle do setor, sem perdas de produção quantificadas.
+
+CÁLCULOS DO OBSERVATÓRIO
+- Frente a 26/11 (380.846 t), o estoque combinado caiu 3.466 t, ou 0,91%.
+- Frente ao início de 2026 (301.932 t), o estoque ainda aumentou 75.448 t, ou 25,0%.
+
+INTERPRETAÇÃO E CONTRAPESOS
+- A base é possível, mas falta comprovação do rompimento de 16.545/t.
+- Estoques de bolsas são predominantemente Classe 1; choques indonésios afetam principalmente Classe 2. Não há equivalência automática entre estoques e material industrial.
+- A resiliência ao sell-off é interpretada pelo autor como sinal de compras subjacentes, não como estatística de demanda física.
+
+CENÁRIOS, NÃO FATOS
+- Defesa de US$ 15 mil/t e superação de US$ 16.545–16.690/t favoreceriam continuidade do repique diário.
+- Perda sustentada de US$ 15 mil/t enfraqueceria a base. No mensal de 25/11, US$ 14–15 mil/t é primeira zona de teste e US$ 10–12 mil/t é risco adicional condicional.
+- O mensal de 25/11 indica que somente força mensal sustentada acima de US$ 19–20 mil/t, com momentum e rompimento de topos descendentes, começaria a contrariar a tese bearish estrutural.
+
+HISTÓRICO NÃO ATUALIZADO
+- Cash–3M de US$ 195/t de contango: relatório de 17/11.
+- COT e projeção de balanço global: relatório de 18/11. Não foram atualizados em 30/11.
+
+O QUE ACOMPANHAR
+1. Suporte entre 15.000 e 15.360/t.
+2. Resistências 16.545 e 16.690/t.
+3. Quotas efetivas 2027, cortes confirmados e atrasos em autorizações.
+4. Estoques por bolsa/classe e spreads com novas datas.
+5. Estrutura mensal de topos descendentes.
+
+LIMITES
+A pesquisa não fornece cotação numérica atual, novas medidas de Cash–3M, COT ou perdas agregadas de produção. Propostas e riscos não devem ser tratados como implementação confirmada. Isto não é recomendação de investimento.`;
+ const blob=new Blob([content],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_30-11-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),500);
+};</script><script>// Research 01/12/2026 — atualização incremental, mantendo componentes da versão anterior.
+guidedSteps.splice(0,guidedSteps.length,
+ {title:'1. O que aconteceu com o níquel?',intro:'A Fastmarkets registrou o LME 3M próximo de US$ 15.770/t em 01/12. O preço reage repetidamente à região dos US$ 15 mil/t, mas ainda não consolidou topos e fundos ascendentes; a 20/50 DMA na faixa US$ 15.790–15.835/t é o teste imediato.',chain:['Suportes recentes defendidos','Preço tenta 20/50 DMA','Base horizontal se desenvolve'],insight:'Uma base em formação é uma hipótese técnica; não equivale a fundo confirmado nem à reversão do gráfico mensal.',labels:['Fato','Interpretação']},
+ {title:'2. Por que o físico dá mais suporte?',intro:'Warrants cancelados saltaram de 14.544 t (5,3% do estoque) em 25/11 para 53.190 t (19,3%) em 30/11. O desconto Cash–3M diminuiu de US$ 235 para US$ 130/t. Isso indica menor disponibilidade para entrega imediata.',chain:['Warrants cancelados ↑','Metal para entrega imediata ↓','Suporte físico potencial ↑'],insight:'O total LME não caiu: 275.604 t em 30/11. Cancelação não significa retirada. O contango diminuiu, mas permanece.',labels:['Fato','Interpretação']},
+ {title:'3. O que ainda limita a alta?',intro:'O dólar próximo de 104,45 e a expectativa de juros maiores nos EUA pressionam metais. Na China, a produção de inox com níquel avançou 3,62% a/a em outubro, mas o consumo aparente caiu 3,11%; o PMI oficial de novembro ficou em 49,4.',chain:['Dólar / juros pesam','Consumo aparente de inox cai','Recuperação exige confirmação'],insight:'Melhora das ações de tecnologia é sentimento financeiro, não evidência de demanda física maior por níquel.',labels:['Fato','Interpretação']},
+ {title:'4. O que pode mudar a tese?',intro:'A recuperação tática precisaria superar US$ 15.790–15.835/t, US$ 16 mil/t e depois a área US$ 16.300–16.500/t. O fundamento físico ganharia força se os warrants se convertessem em retiradas e se a Indonésia impusesse limites de produção realmente restritivos.',chain:['Fechamentos acima das médias','Saídas efetivas da LME','Produção indonésia limitada'],insight:'Quotas futuras, nova bolsa e proposta de 70% ainda não configuram cortes realizados. No mensal, a leitura de 25/11 continua bearish.',labels:['Hipótese','Interpretação']},
+ {title:'5. O que acompanhar agora?',intro:'Cinco perguntas testáveis para os próximos relatórios.',bullets:['O preço recupera e sustenta US$ 15.790–15.835/t, depois US$ 16 mil/t?','Há avanço sustentado acima de US$ 16.300–16.500/t?','As 53.190 t de warrants cancelados se transformam em retiradas ou em rewarranting?','A quota de 2027 restringe a produção real, ou permanece sem efeito vinculante?','A demanda chinesa de aço inox melhora em pedidos/consumo, e não só em produção?'],insight:'Procure sinais observados, não apenas notícias ou expectativas.',labels:['Checklist']}
+);renderGuided(0);
+horizonData.curto=[['Viés','Neutro → ligeiramente altista','A fonte favorece lateral a mais firme enquanto US$ 15.000–15.300/t sustentar.','bull'],['Gatilho próximo','15.790–15.835/t','Confluência de médias de 20/50 dias que precisa ser recuperada.',''],['Contrapeso','Dólar ~104,45','Macroeconomia ainda dificulta avanço sustentado.','bear'],['Pergunta','Rompimento verdadeiro?','Preço precisa superar médias e US$ 16 mil/t com continuidade.','']];
+horizonData.medio=[['Viés','Baixista no painel','Médias 100/200 dias seguem descendentes e estrutura de topos menores não mudou.','bear'],['Suporte fundamental','Warrants cancelados','19,3% do estoque LME marcado para retirada em 30/11.','bull'],['Resistência','16.300–16.500/t','100 DMA + máximas de novembro.',''],['Pergunta','Retirada efetiva?','O cancelamento se converte em menor estoque total?','']];
+horizonData.longo=[['Fonte diária','Neutro','Viés direcional de longo prazo no quadro de 01/12.',''],['Fonte mensal 25/11','Bearish','Risco estrutural de teste em US$ 14–15 mil/t persiste.','bear'],['Oferta indonésia','Quotas 2027 em aberto','Impacto só se a restrição for efetiva e vinculante.','bull'],['Pergunta','Demanda absorverá?','Consumo físico e política de oferta precisam confirmar reequilíbrio.','']];renderHorizon('curto');
+bears.splice(0,bears.length,
+ ['Tendência maior ainda descendente','Alto','O research de 01/12 aponta preços abaixo das médias declinantes de 100 e 200 dias e falta de topos/fundos ascendentes.','O repique pode perder força sem superar US$ 16.300–16.500/t.','Análise técnica não determina prazo nem probabilidade de queda.'],
+ ['Macro / dólar forte','Médio','A Fastmarkets cita índice do dólar próximo de 104,45 e expectativas restritivas sobre juros.','A força do dólar e o custo financeiro podem limitar o apetite por metais.','Indicadores macro são reportados pela fonte, sem confirmação independente.'],
+ ['Consumo final de inox fraco','Alto','Na China, consumo aparente de inox caiu 3,11% enquanto produção de inox com níquel cresceu 3,62% a/a em outubro.','Maior produção não garante absorção do estoque pelo consumo.','São séries diferentes; não é possível deduzir estoques apenas dessa comparação.'],
+ ['Rewarranting e quotas sem efeito','Médio','A LME mantinha 275.604 t no total em 30/11, apesar de warrants cancelados. Quotas 2027 não estavam definidas.','Retornos de warrants à condição ativa ou quotas não vinculantes tirariam força dos argumentos bullish.','São cenários futuros, não fatos confirmados.']
+);
+bulls.splice(0,bulls.length,
+ ['Warrants cancelados aumentam','Alto','Cancelamentos LME sobem de 14.544 t (25/11) para 53.190 t (30/11), 5,3% → 19,3% do estoque.','Menor volume imediatamente disponível para entrega pode sustentar o preço.','O total de 275.604 t na LME não diminuiu até 30/11.'],
+ ['Contango diminui','Médio','Desconto Cash–3M recua de US$ 235/t (24/11) para US$ 130/t (30/11).','A estrutura ainda em contango indica menor folga relativa da disponibilidade imediata.','Não é backwardation nem demonstra escassez global.'],
+ ['Base acima de US$ 15 mil/t','Alto','Múltiplos repiques da região outubro–novembro e perda de força vendedora segundo a análise de 01/12.','A estabilidade pode permitir nova tentativa contra US$ 16.300–16.500/t.','Faltam rompimento e topos/fundos ascendentes sustentados.'],
+ ['Possível limitação da oferta indonésia','Médio','RKAB 2026 foi revisto para 290–300 milhões t, acima dos 260–270 milhões t iniciais; 2027 segue indefinido.','Cortes realmente vinculantes de 2027 poderiam elevar custos e reduzir produção efetiva.','Regulação e quotas não equivalem automaticamente a perda de produção.']
+);renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+const decScenarios={
+ base:['Base horizontal; recuperação tática','O preço perto de US$ 15.770/t está junto às 20/50 DMAs. O apoio físico relativo aumentou, mas faltam novos topos e fundos ascendentes. O cenário-base é lateral a mais firme enquanto a base de US$ 15.000–15.300/t sustentar.',''],
+ bull:['Recuperar médias abre teste de US$ 16.300–16.500/t','Se sustentar acima de US$ 15.790–15.835/t e superar US$ 16 mil/t, o próximo desafio é a 100 DMA e as máximas de novembro. Retiradas reais e queda consistente dos estoques dariam sustentação adicional.','bull'],
+ bear:['Perda de US$ 15.000–15.300/t invalida estabilização','Uma ruptura sustentada do piso da consolidação recolocaria a pressão de baixa e poderia expor US$ 14.800/t. A tese mensal de novembro continua com riscos mais profundos, mas não há prazo nem probabilidade informados.','bear']
+};
+document.querySelectorAll('[data-day]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',b===btn));
+ const x=decScenarios[btn.dataset.day],ttl=document.getElementById('dayTitle');ttl.textContent=x[0];ttl.classList.remove('bull','bear');if(x[2])ttl.classList.add(x[2]);
+ document.getElementById('dayText').textContent=x[1];
+}));
+const physicalPanels={
+ now:'<b>Warrants cancelados ↑ → metal marcado para retirada ↑ → disponibilidade imediatamente entregável ↓</b><p>Até 30/11, a Fastmarkets informa que o estoque total da LME permaneceu em 275.604 t. Cancelamento não equivale a saída física concluída.</p>',
+ next:'<b>Retirada efetiva → estoque total LME ↓ → suporte físico mais convincente</b><p>É preciso verificar se o volume cancelado realmente sai dos armazéns ou se ocorre <i>rewarranting</i> (reversão da marcação). A continuidade da queda do desconto Cash–3M e compras reais também ajudariam a confirmar a mudança, sem garanti-la.</p>'
+};
+document.querySelectorAll('[data-phys]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-phys]').forEach(b=>b.classList.toggle('active',b===btn));
+ document.getElementById('physicalExplainer').innerHTML=physicalPanels[btn.dataset.phys];
+}));
+exportResumo=function(){
+ const content=`OBSERVATÓRIO AURICCHIO · NÍQUEL · 01/12/2026
+FONTE PRINCIPAL: Fastmarkets, Rory Deng, "Nickel builds a base as warrant cancellations support recovery", 01/12/2026, 05:52 GMT, pp. 1-3.
+HISTÓRICO: Fastmarkets 30/11 (William Adams), 26/11 (William Adams), mensal 25/11 (Andy Farida), 18/11 (James Moore), 17/11 (Rory Deng).
+
+PERGUNTA CENTRAL
+O aumento de warrants cancelados sinaliza retirada efetiva e recuperação sustentada, ou apenas queda temporária da disponibilidade entregável?
+
+FATOS DO RELATÓRIO DE 01/12
+- LME níquel 3M perto de US$ 15.770/t na data da pesquisa.
+- 20/50 DMA em US$ 15.790-15.835/t, resistência psicológica 16.000/t, 100 DMA + topos de novembro 16.300-16.500/t.
+- Suportes US$ 15.600-15.650/t, base US$ 15.000-15.300/t, suporte inferior 14.800/t.
+- RSI perto de 50, estocásticos em recuperação, mas médias de 100/200 dias ainda declinantes.
+- Warrant cancelado: 14.544 t / 5,3% em 25/11 para 53.190 t / 19,3% em 30/11.
+- Estoque LME total: 275.604 t, inalterado em 30/11. Cancelamento não significa metal já retirado.
+- Desconto Cash–3M: US$ 235/t em 24/11 para US$ 130/t em 30/11. Ainda é contango.
+- DXY citado ~104,45; expectativa citada de aumento de juros do Fed de 25 pb em dezembro.
+- RKAB de minério indonésio 2026: faixa inicial 260-270 milhões t, revisão 290-300 milhões t; quotas 2027 ainda em aberto.
+- Bolsa indonésia: início previsto janeiro/2027; estanho citado anteriormente como primeiro produto. Inclusão do níquel não confirmada.
+- Participação estatal mínima de 70% nos benefícios da mineração: proposta, com desenho indefinido.
+- China: produção de inox com níquel +3,62% a/a (outubro); consumo aparente de inox -3,11%; PMI oficial novembro 49,4, privado 51,6 ante 52,0.
+
+CÁLCULOS DO OBSERVATÓRIO
+- Cancelados: +38.646 t, +14,0 pontos percentuais na participação do estoque.
+- Desconto cash–3M: redução de US$ 105/t, mas ainda em contango.
+
+INTERPRETAÇÕES E LIMITES
+- Menos warrants ativos implica menor disponibilidade imediatamente entregável; não comprova saída física dos armazéns.
+- Rewarranting poderia reverter o sinal. Retiradas físicas e estoque total menor confirmariam melhor o aperto.
+- Quotas 2027 só alteram oferta global se efetivamente limitarem produção, não apenas alocarem uma permissão menor porém não utilizada.
+- Produção de inox não equivale a consumo aparente; recuperação do setor consumidor ainda é irregular.
+- Os estoques combinados LME+SHFE de 377.380 t são de 30/11 no relatório anterior; não representam estoques globais.
+- O relatório mensal de 25/11 ainda é bearish, com teste estrutural condicional em US$ 14-15 mil/t.
+
+CENÁRIOS (NÃO FATOS)
+- Manter a base de US$ 15.000-15.300/t e retomar 15.790-15.835/t e 16.000/t abre caminho para teste de US$ 16.300-16.500/t.
+- Perder a base de 15.000-15.300/t enfraquece estabilização e poderia expor US$ 14.800/t.
+- Recuperação sustentada rumo a 2027 exige saídas de estoque e restrição indonésia efetiva, além de demanda mais firme.
+
+CHECKLIST
+1. Preço recupera médias 20/50 dias e 16.000/t?
+2. Preço supera 16.300-16.500/t com continuidade?
+3. Warrants cancelados viram retiradas ou rewarranting?
+4. RKAB 2027 limita a produção real?
+5. Compras finais na China absorvem produção e estoques?
+
+NOTA
+Isto é inteligência de mercado baseada em fontes datadas, não recomendação de investimento.`;
+ const blob=new Blob([content],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_01-12-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+</script><script>// Research 02/12/2026 · atualização incremental preservando o observatório de 01/12.
+(function(){
+'use strict';
+const newSteps=[
+ {title:'1. O que aconteceu com o preço?',intro:'O níquel atraiu compradores em meio a comentários sobre uma quota RKAB mais restrita para 2027. O research de Andy Farida considera que a recuperação pode estar relacionada a fechamento de posições vendidas, sem prova de aperto físico equivalente.',chain:['Expectativa de RKAB menor','Reação compradora / short covering','Alta que ainda exige confirmação'],insight:'Fato: o autor relata reação ao rumor. Interpretação: a reação pode ser temporária; a fonte não mede o fluxo de shorts em 02/12.',labels:['Fato','Interpretação']},
+ {title:'2. Por que o relatório segue baixista?',intro:'A credibilidade da disciplina de produção é questionada porque a Indonésia elevou as quotas de 2026 para alimentar as fundições. No técnico, dois fechamentos mensais abaixo de US$ 16 mil/t e indicadores mensais descendentes reforçam o risco.',chain:['Quota 2026 ampliada','Corte de 2027 ainda incerto','Tese de oferta restrita não comprovada'],insight:'Quota autorizada não é produção efetiva. O efeito real depende de limites que sejam vinculantes.',labels:['Fato','Interpretação','Hipótese']},
+ {title:'3. O que oferece contrapeso?',intro:'No relatório anterior, warrants cancelados subiram e o contango diminuiu, indicando menor disponibilidade imediatamente entregável. Isso não foi atualizado em 02/12. Em paralelo, estocásticos diários reagem.',chain:['Warrants cancelados (30/11)','Disponibilidade entregável menor','Retiradas físicas ainda não provadas'],insight:'Uma leitura bearish de preço e um sinal físico de possível aperto podem coexistir — mas não têm a mesma data.',labels:['Fato','Interpretação']},
+ {title:'4. O que mudaria a história?',intro:'O estudo de hoje condiciona uma visão altista a um fechamento mensal forte acima de US$ 17 mil/t. Para a tese de oferta, é indispensável confirmar quotas 2027 e queda da produção efetiva.',chain:['RKAB efetivamente restritiva','Produção ou entregas menores','Fundamento físico mais convincente'],insight:'US$ 10–12 mil/t é risco extremo defendido pelo analista, não um destino inevitável. Os dados não trazem prazo nem probabilidade.',labels:['Hipótese','Interpretação']},
+ {title:'5. O que acompanhar?',intro:'Concentre o acompanhamento nos sinais que podem confirmar ou refutar a tese.',bullets:['RKAB 2027 publicada e restritiva em relação à produção efetiva?','Preço segura US$ 15.000–15.070/t e recupera a 100 DMA (US$ 16.328/t)?','Há fechamento mensal forte acima de US$ 17 mil/t?','Produção indonésia cai ou quotas seguem sendo revisadas para cima?','Warrants cancelados se convertem em retiradas reais e melhora de demanda?'],insight:'Não confundir movimentos de preço, anúncios de quota e oferta física realizada.',labels:['Checklist']}
+];
+guidedSteps.splice(0,guidedSteps.length,...newSteps);renderGuided(0);
+const horizons={
+ curto:[['Viés','Baixista','Classificação de 02/12, apesar do rebote dos estocásticos.','bear'],['Driver','Rumor RKAB','Recompras de shorts podem ter contribuído para a reação.',''],['Contrapeso','Warrants (01/12)','Maior cancelamento de warrants é dado anterior, sem atualização hoje.','bull'],['Pergunta','Suporte permanece?','US$ 15.000–15.070/t e resistência 100 DMA de US$ 16.328/t.','']],
+ medio:[['Viés','Neutro','Quadro técnico de 02/12 não aponta viés intermediário forte.',''],['Resistência','US$ 16.328/t','100 DMA da edição atual.',''],['Risco','Quotas não vinculantes','A oferta pode permanecer elevada apesar dos anúncios.','bear'],['Pergunta','Produção efetiva?','RKAB 2027 reduzirá volumes ou será novamente ampliada?','']],
+ longo:[['Viés','Baixista','RSI e estocásticos mensais seguem caindo, segundo a fonte.','bear'],['Risco profundo','US$ 10–12 mil/t','Cenário extremo, não previsão central confirmada.','bear'],['Gatilho inicial','Fechamento > US$ 17 mil/t','Critério de reconsideração indicado em 02/12.',''],['Histórico 25/11','US$ 19–20 mil/t','Zona estrutural mais exigente para desafiar a tendência maior.','']]
+};
+Object.assign(horizonData,horizons);renderHorizon('curto');
+const negative=[
+ ['Credibilidade RKAB 2027','Alto','A quota inicial de 2026 (260–270 mi t) foi revisada para 290–300 mi t de minério.','O mercado pode antecipar cortes que serão flexibilizados para preservar as fundições.','Quotas 2027 não foram definidas; histórico não prova revisão futura.'],
+ ['Tendência mensal descendente','Alto','A fonte aponta dois fechamentos mensais abaixo de US$ 16 mil/t e RSI/estocásticos mensais ainda em queda.','O repique diário pode ocorrer sem encerrar o ciclo de baixa.','Risco US$ 10–12 mil/t não tem probabilidade nem prazo fornecidos.'],
+ ['Risco de suporte perdido','Médio','US$ 15.070/t é mínima de 2026; US$ 15 mil/t é referência psicológica.','Perda sustentada reforçaria a pressão vendedora em direção à mínima de dez/2025.','Rompimento e percurso posterior são cenários, não eventos já ocorridos.'],
+ ['Mercado físico e demanda não confirmam em 02/12','Médio','O PDF não atualiza volumes de produção, estoques, warrants ou demanda.','Não é possível concluir que o repique resultou de escassez efetiva.','A falta de atualização não significa ausência de mudanças reais.']
+];
+const positive=[
+ ['Reação compradora ao rumor','Médio','A Fastmarkets associa o dip-buying às discussões sobre RKAB.','A expectativa pode sustentar preços temporariamente, inclusive por short covering.','O relatório não quantifica o fechamento de shorts nem prova novas compras físicas.'],
+ ['Quotas realmente restritivas','Alto','RKAB é o canal direto para limitar minério quando as alocações vinculam produção real.','Um corte efetivo de 2027 poderia pressionar custos e limitar oferta.','Ainda é hipótese: não há quota definitiva nem redução realizada no PDF.'],
+ ['Warrants cancelados (01/12)','Médio','A pesquisa anterior registrou 53.190 t canceladas em 30/11 e contango de US$ 130/t.','Menor disponibilidade para entrega pode apoiar preço.','É histórico: 02/12 não atualiza o dado nem comprova retirada efetiva.'],
+ ['Gatilho de revisão da tese','Médio','O autor só consideraria uma visão bullish após fechamento mensal forte acima de US$ 17 mil/t.','Se ocorrer, enfraqueceria a tese bearish atual.','Não ocorreu no documento; 19–20 mil/t segue zona estrutural histórica de 25/11.']
+];
+bears.splice(0,bears.length,...negative);bulls.splice(0,bulls.length,...positive);
+renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+const dayScenarios={
+ base:['Rali por expectativa; viés bearish','O research considera possível que a reação ao anúncio RKAB tenha sido principalmente short covering. Com dois fechamentos mensais abaixo de US$ 16 mil/t, o autor mantém a leitura de pressão vendedora.','bear'],
+ bull:['Fechamento mensal acima de US$ 17 mil/t','Um fechamento mensal forte acima desse nível permitiria reavaliar o viés do relatório de 02/12. A 100 DMA em US$ 16.328/t é obstáculo anterior no gráfico diário; restrições físicas reais fortaleceriam o argumento.','bull'],
+ bear:['Perda de suporte abre faixa US$ 14 mil/t','Falha persistente em US$ 15.000–15.070/t colocaria a mínima de dezembro de 2025 (US$ 14.250/t no quadro técnico) no radar. US$ 10–12 mil/t seria cenário estrutural ainda mais profundo, sem prazo informado.','bear']
+};
+document.querySelectorAll('[data-day]').forEach(btn=>btn.addEventListener('click',(e)=>{
+ e.stopImmediatePropagation();document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',b===btn));
+ let s=dayScenarios[btn.dataset.day];let t=document.getElementById('dayTitle');t.textContent=s[0];t.classList.remove('bear','bull');if(s[2])t.classList.add(s[2]);document.getElementById('dayText').textContent=s[1];
+},true));
+const monthSc={
+ base:['Ciclo bearish reafirmado','Em 02/12, o autor considera que dois fechamentos mensais abaixo de US$ 16.000/t reforçam uma nova onda vendedora. US$ 14.250/t é a referência pontual de dezembro de 2025; não há evidência de que tenha sido atingida hoje.','bear'],
+ washout:['Risco extremo continua condicionado','Caso a região de US$ 14–15 mil/t perca sustentação, a visão mensal preserva a possibilidade de US$ 10–12 mil/t. Trata-se de cenário técnico sem prazo nem chance quantificada.','bear'],
+ reversal:['O gatilho de 02/12 é US$ 17 mil/t no mensal','O autor admite reconsiderar a visão bullish após um fechamento mensal forte acima de US$ 17.000/t. Em 25/11, o desafio estrutural mais amplo era força sustentada acima de US$ 19–20 mil/t, com melhor momentum.','bull']
+};
+document.querySelectorAll('[data-month]').forEach(btn=>btn.addEventListener('click',(e)=>{
+ e.stopImmediatePropagation();document.querySelectorAll('[data-month]').forEach(b=>b.classList.toggle('active',b===btn));let m=monthSc[btn.dataset.month];let t=document.getElementById('monthTitle');t.textContent=m[0];t.classList.remove('bear','bull');t.classList.add(m[2]);document.getElementById('monthText').textContent=m[1];document.querySelectorAll('[data-band]').forEach(el=>el.classList.toggle('month-active',el.dataset.band===btn.dataset.month));
+},true));
+const rk={
+ headline:['Do rumor à produção efetiva','Em 2026, a faixa inicial de quotas de 260–270 milhões t foi ampliada para aproximadamente 290–300 milhões t. O research usa o histórico como alerta, não como garantia de que 2027 repetirá o movimento.'],
+ proof:['O que confirmaria restrição real?','Publicação de alocações RKAB 2027 efetivamente vinculantes, menor produção física e entregas reduzidas — não apenas uma quota nominal menor que a anterior. A relação com estoques, preços e consumo precisaria ser observada.'],
+ risk:['Quando o argumento de suporte enfraquece?','Se a Indonésia ampliar novamente as alocações, preservar a produção das fundições ou mantiver quotas superiores à extração real, o anunciado “corte” poderá não diminuir a oferta. Short covering sem consumo adicional também pode perder impulso.']
+};
+document.querySelectorAll('[data-rkab]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-rkab]').forEach(b=>b.classList.toggle('active',b===btn));const v=rk[btn.dataset.rkab];document.getElementById('rkabTitle').textContent=v[0];document.getElementById('rkabText').textContent=v[1];
+}));
+exportResumo=function(){
+ const content=`OBSERVATÓRIO AURICCHIO · NÍQUEL · 02/12/2026
+FONTE PRINCIPAL: Fastmarkets, Andy Farida, "Nickel catches a bid as Indonesia plays the RKAB card", 02/12/2026, 06:00 GMT, pp. 1-2.
+CONTEXTO HISTÓRICO: Rory Deng 01/12; William Adams 30/11 e 26/11; Andy Farida 25/11 (mensal); James Moore 18/11 e 13/11; Rory Deng 17/11.
+
+PERGUNTA CENTRAL
+A recuperação vem de uma redução efetiva da oferta indonésia ou da expectativa sobre RKAB e short covering?
+
+FATOS E POSICIONAMENTO DA FONTE DE 02/12
+- Quadro técnico da pesquisa: curto bearish, médio neutral, longo bearish; estocásticos diários rebounding.
+- Resistências: 100 DMA US$ 16.328/t; máxima de junho US$ 19.395/t; nível psicológico US$ 20.000/t.
+- Suportes: mínima 2026 US$ 15.070/t; psicológico US$ 15.000/t; mínima dez/2025 US$ 14.250/t (o texto da conclusão cita aprox. US$ 14 mil/t).
+- A pesquisa afirma que dois fechamentos mensais abaixo de US$ 16 mil/t sustentam nova onda baixista.
+- Apenas fechamento mensal forte acima de US$ 17 mil/t permitiria considerar tese bullish, segundo a conclusão.
+- Quota RKAB 2026 de minério: inicialmente 260-270 milhões t; revisão para cerca de 290-300 milhões t.
+- Quotas RKAB 2027 ainda não definidas; efeito deve ser medido sobre produção REAL, não quotas autorizadas não usadas.
+
+INTERPRETAÇÃO DO AUTOR
+- Rumores RKAB podem estimular dip-buying e short covering sem configurar escassez persistente.
+- Governo pode priorizar uso das fundições novamente caso preços subam; isto é hipótese, não decisão implementada.
+- Indicadores mensais permanecem descendentes; repique diário não significa fim de ciclo.
+
+RISCOS E CENÁRIOS — NÃO FATOS REALIZADOS
+- Falha em US$ 15.000–15.070/t pode expor a referência US$ 14.250/t (o texto cita ~US$ 14 mil/t).
+- O autor mantém risco extremo US$ 10–12 mil/t, sem prazo/probabilidade.
+- Fechamento mensal acima de US$ 17 mil/t seria gatilho de reavaliação; em 25/11 a zona US$ 19–20 mil/t era referência estrutural mais forte.
+
+DADOS ANTERIORES NÃO ATUALIZADOS EM 02/12
+- 01/12: LME 3M ~US$ 15.770/t; pesquisa de 02/12 não informa cotação exata.
+- Warrants cancelados na LME de 14.544 t (25/11) para 53.190 t (30/11), com total de 275.604 t inalterado na referência; isto não comprova retirada física.
+- Cash–3M descontado de US$ 235/t em 24/11 para US$ 130/t em 30/11 (contango ainda positivo como desconto).
+- China: consumo aparente de inox -3,11% e PMI oficial 49,4, dados de pesquisa anterior.
+
+CHECKLIST
+1. RKAB 2027 publicada e limitante contra a produção efetiva?
+2. Preço sustenta US$ 15 mil/t ou rompe?
+3. Fechamento mensal forte acima de US$ 17 mil/t?
+4. Retiradas físicas reais seguem warrants cancelados?
+5. Demanda física absorve oferta ou novo preço é sustentado por posicionamento?
+
+LIMITAÇÕES
+Pesquisa baseada em arquivo fechado; não representa cotação em tempo real. Não foram inventados números, probabilidades nem cortes de produção. Não constitui recomendação de investimento.`;
+ const blob=new Blob([content],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_02-12-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+})();</script><script>// Research 08/12/2026 — camada editorial vigente do Observatório do Níquel.
+(function(){
+'use strict';
+const guided=[
+ {title:'1. O que aconteceu?',intro:'O níquel não apresentou rompimento sustentado abaixo de US$ 15.000/t em 2026, mas recuperações sucessivas ficaram limitadas a cerca de US$ 16.500/t. A estrutura pode ser base em formação ou bear flag.',chain:['Piso em US$ 15 mil/t','Repiques limitados a US$ 16,5 mil/t','Direção permanece sem confirmação'],insight:'O suporte resistiu até agora; Farida ainda avalia risco de uma nova mínima. Observação e projeção são diferentes.',labels:['Fato','Interpretação','Hipótese']},
+ {title:'2. O que sugere a análise técnica?',intro:'O quadro de 08/12 indica curto bearish, médio neutral e longo bearish, embora estocásticos estejam se recuperando. A alta tática só ganharia consistência acima de US$ 16.500/t.',chain:['Estocásticos reagem','Preço continua abaixo do teto','Reversão maior não confirmada'],insight:'Um indicador de momentum em recuperação não equivale a tendência altista. O autor preferiria vender os repiques.',labels:['Fato','Interpretação']},
+ {title:'3. Por que os fundos importam?',intro:'A posição especulativa líquida mudou de +1.245 lotes para −1.302, uma queda de 2.547 lotes. Entraram +3.200 shorts brutos contra +653 longs brutos.',chain:['Mais novos shorts','Saldo líquido fica negativo','Apetite vendedor aumenta'],insight:'O próprio relatório diz que a posição permanece perto do neutro; não é um trade bearish excessivamente congestionado.',labels:['Fato','Interpretação']},
+ {title:'4. O que pode mudar o cenário?',intro:'Rompimento limpo acima de US$ 16.500/t poderia mirar US$ 17–17,5 mil/t. Falha dos US$ 15 mil/t aumentaria risco da região de US$ 14 mil/t. Quotas RKAB só apoiam estruturalmente se limitarem produção efetiva.',chain:['Rompe acima de 16,5k?','Ou perde 15k?','Confirmar com preço e oferta real'],insight:'Essas zonas são condições e cenários; o relatório não informa que qualquer rompimento já ocorreu.',labels:['Hipótese','Interpretação']},
+ {title:'5. O que acompanhar?',intro:'Cinco verificações objetivas para separar base, bandeira de baixa e choque de oferta.',bullets:['O preço supera US$ 16.500/t com sequência de máximas mais altas?','US$ 15.000/t permanece defendido?','Os fundos continuam aumentando posições shorts?','A Indonésia publica RKAB 2027 e a produção efetiva realmente cai?','Há dados novos de estoques, warrants e Cash–3M após suas últimas datas?'],insight:'Evite decidir apenas pela narrativa sobre RKAB; busque preço confirmado, dados físicos e mudança de comportamento dos fundos.',labels:['Checklist']}
+];
+guidedSteps.splice(0,guidedSteps.length,...guided);renderGuided(0);
+Object.assign(horizonData,{
+ curto:[['Viés','Baixista','Seta bearish em 08/12, apesar dos estocásticos em recuperação.','bear'],['Barreira','US$ 16.500/t','Quebra limpa necessária para cenário tático mais favorável.',''],['Suporte','US$ 15.000/t','Defendido até aqui; rompimento abaixo enfraquece a tese de base.','bull'],['Pergunta','Base ou bear flag?','Sem rompimento, a trajetória permanece ambígua.','']],
+ medio:[['Viés','Neutro','Seta de médio prazo neutral no quadro de 08/12.',''],['Alta condicional','US$ 17–17,5 mil/t','Objetivos somente se superar a região de US$ 16,5 mil/t.','bull'],['Pressão','Fundos net short','O saldo líquido de especuladores virou negativo.','bear'],['Pergunta','Sustenta máximas?','Uma sequência de topos mais altos é necessária.','']],
+ longo:[['Viés','Baixista','Seta de longo prazo bearish; análise mensal continua vulnerável.','bear'],['Revisão necessária','Fechamento mensal > US$ 17 mil','Condição explicitada pelo analista para reconsiderar viés altista.','bull'],['Risco','~US$ 14 mil/t','Teste potencial se a base de US$ 15 mil/t falhar.','bear'],['Pergunta','RKAB vira corte real?','Quota nominal não garante menor metal produzido.','']]
+});renderHorizon('curto');
+const negative=[
+ ['Tendência ainda baixista','Alto','Quadro de 08/12: curto bearish, médio neutral e longo bearish.','Se o preço não superar a faixa superior, os repiques podem continuar sendo vendidos.','A formação de base é possível; não há rompimento de suporte confirmado.'],
+ ['Fundos agora net short','Médio','Saldo líquido foi de +1.245 a −1.302 lotes, com +3.200 shorts e +653 longs.','Pode expressar aumento relativo de convicção vendedora.','O próprio autor diz que a posição está perto do neutro; não é operação bearish extremamente concentrada.'],
+ ['Credibilidade limitada da RKAB','Alto','Em 2026, quota inicial de 260–270 mi t foi ampliada para aproximadamente 290–300 mi t.','O mercado pode precificar corte futuro que não reduz oferta real.','2027 ainda não tem produção efetivamente reduzida demonstrada no research.'],
+ ['Suporte de US$ 15 mil/t vulnerável','Alto','O autor ainda considera a possibilidade de perda de US$ 15 mil/t.','Rompimento sustentado exporia aproximadamente US$ 14–14,25 mil/t.','É um cenário condicional, não cotação atingida nem probabilidade definida.']
+];
+const positive=[
+ ['Suporte de US$ 15 mil/t preservado','Alto','Ainda não houve continuidade vendedora que colocasse o preço abaixo de US$ 15 mil/t no relato.','A defesa recorrente pode permitir formação gradual de base.','O autor adverte que isso pode ser somente bear flag.'],
+ ['Estocásticos se recuperam','Médio','Stochastics classificados como rebounding no quadro de 08/12.','Momentum de curto prazo pode apoiar um novo teste de resistência.','Setas de curto e longo prazo continuam bearish.'],
+ ['Rompimento altista possível','Médio','US$ 16.500/t é a barreira descrita no relatório; US$ 17–17,5 mil/t são objetivos condicionais.','Um rompimento limpo poderia abrir espaço para recuperação mais ampla.','A fonte não diz que US$ 16.500/t foi rompido.'],
+ ['Expectativa de quotas mais rígidas','Médio','Indonésia reafirma intenção de restrição, mas a revisão de 2026 mostrou limites de execução.','Cortes vinculantes poderiam sustentar o preço por menor oferta.','Nenhuma redução efetiva de produção via quotas 2027 foi verificada no documento.']
+];
+bears.splice(0,bears.length,...negative);bulls.splice(0,bulls.length,...positive);
+renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+const day={
+ base:['O risco de bear flag permanece','O suporte de US$ 15.000/t foi preservado até agora, porém altas limitadas perto de US$ 16.500/t não bastam para confirmar fundo. Farida permanece mais confortável com a tese baixista.','bear'],
+ bull:['A recuperação precisaria romper a resistência','Uma quebra limpa acima de US$ 16.500/t permitiria projetar novo teste de US$ 17.000 e eventualmente US$ 17.500/t. Para revisar visão de maior prazo, o autor pede fechamento mensal forte acima de US$ 17.000/t.','bull'],
+ bear:['Perda de US$ 15.000/t sinalizaria nova perna de queda','Um rompimento baixista sustentado do suporte psicológico levaria atenção à região de ~US$ 14.000–14.250/t. A fonte não afirma que a perda já ocorreu.','bear']
+};
+document.querySelectorAll('[data-day03]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-day03]').forEach(x=>x.classList.toggle('active',x===b));const a=day[b.dataset.day03],t=document.getElementById('day03Title');t.textContent=a[0];t.classList.remove('bear','bull');if(a[2])t.classList.add(a[2]);document.getElementById('day03Text').textContent=a[1]}));
+const rk={
+ rumor:['Quota 2027 permanece incerta','O research de 08/12 não divulga valor oficial RKAB 2027. A faixa 225–250 mi t foi mencionada em 07/12 como rumor. A faixa de 2026 foi elevada de 260–270 para ~290–300 mi t.'],
+ execution:['Redução vinculante de produção é o teste','Uma quota precisa ser restritiva em relação ao uso e à produção efetiva, não apenas parecer menor no papel. A continuidade da operação das fundições disputará prioridade com a sustentação do preço.'],
+ capacity:['Oferta futura pode voltar a crescer','Os relatórios anteriores mencionaram novas HPAL, redução de custo de enxofre e maior crédito de cobalto. O research de 08/12 não atualiza esses valores; servem de contrapeso histórico.'],
+ philippines:['Minério filipino é hipótese de 07/12','O relatório anterior citou possível aumento de exportações filipinas para abastecer usinas indonésias. Em 08/12 não há novo volume, contrato ou embarque comprovado.']
+};
+document.querySelectorAll('[data-rkab03]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-rkab03]').forEach(x=>x.classList.toggle('active',x===b));const a=rk[b.dataset.rkab03];document.getElementById('rkab03Title').textContent=a[0];document.getElementById('rkab03Text').textContent=a[1]}));
+const ph={
+ observed:'<b>Últimas leituras: 378.715 t (LME+SHFE em 07/12) e 65.712 t canceladas (LME em 01/12)</b><p>Esses dados não foram atualizados em 08/12. O estoque combinado está +25,4% ante o início de 2026 e o volume cancelado não significa automaticamente retirada.</p>',
+ unknown:'<b>Aperto físico ainda requer evidência de retirada e consumo</b><p>Não há nova medida Cash–3M em 08/12 nem confirmação de embarque à China, queda efetiva de produção por quota ou conversão de warrants cancelados em metal retirado.</p>'
+};
+document.querySelectorAll('[data-physical03]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-physical03]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('physical03Explain').innerHTML=ph[b.dataset.physical03]}));
+const funds={
+ mechanism:'<b>Novos shorts superaram o aumento dos longs</b><p>Longs brutos: +653; shorts brutos: +3.200. Portanto, a posição líquida mudou em 653 − 3.200 = −2.547 lotes, de +1.245 para −1.302.</p>',
+ limit:'<b>Net short não confirma uma grande tendência de baixa</b><p>O autor classifica o saldo como modestamente vendido, ainda próximo da neutralidade. O PDF tampouco informa a data de corte exata das posições nem demonstra rompimento de US$ 15.000/t.</p>'
+};
+document.querySelectorAll('[data-fund08]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-fund08]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('fund08Explain').innerHTML=funds[b.dataset.fund08]}));
+exportResumo=function(){
+const content=`OBSERVATÓRIO AURICCHIO · NÍQUEL · 08/12/2026
+Fonte principal: Fastmarkets, Andy Farida, "Nickel base building or bear flagging?", 08/12/2026, 06:00 GMT, pp. 1–2.
+Contexto histórico: William Adams 07 e 03/12, Rory Deng 01/12, Andy Farida 02/12 e 25/11, James Moore 18/11.
+
+PERGUNTA CENTRAL
+O suporte de US$ 15.000/t está construindo um fundo duradouro ou um bear flag antes de nova queda?
+
+LEITURA ATUAL
+- Quadro 08/12: curto bearish, médio neutral, longo bearish; estocásticos rebounding.
+- Suporte preservado em torno de US$ 15.000/t; repiques limitados perto de US$ 16.500/t.
+- O autor mantém preferência analítica bearish, mas não afirma que houve rompimento do suporte.
+
+NÍVEIS E CENÁRIOS (US$/t)
+- 16.328: 100 DMA; 16.500: barreira para recuperação tática.
+- Se superar 16.500: espaço condicional para 17.000 e 17.500.
+- Fechamento MENSAL forte acima de 17.000: critério do autor para rever a visão bullish.
+- Se perder 15.000: risco de queda à região de ~14.000–14.250 (mínima de dezembro/2025 em 14.250).
+- Resistências superiores do quadro: 19.395 e 20.000.
+- Não há preço exato de 08/12 no texto da fonte.
+
+FUNDOS — DADO NOVO DE 08/12 (LOTES)
+- Saldo anterior: net long +1.245.
+- Saldo reportado: net short −1.302.
+- Variação semanal: −2.547.
+- Longs brutos: +653; shorts brutos: +3.200.
+- A fonte considera o saldo ainda próximo do neutro; não comprova trade bearish extremamente congestionado.
+- Data de corte exata da série não informada no corpo do PDF.
+
+INDONÉSIA — RKAB
+- Quota inicialmente indicada para 2026: 260–270 milhões t de minério; revisada para ~290–300 milhões t.
+- Quota restritiva para 2027 ainda não se converteu em redução efetiva comprovada de produção na fonte.
+- Faixa 225–250 milhões t para 2027 é rumor HISTÓRICO de 07/12, não dado confirmado por 08/12.
+- A Fastmarkets questiona se uma recuperação até US$ 18–19 mil/t faria o governo priorizar novamente as fundições.
+
+FÍSICO — ÚLTIMAS OBSERVAÇÕES HISTÓRICAS
+- LME + SHFE: 378.715 t em 07/12, +25,4% vs início 2026.
+- Warrants cancelados LME: 65.712 t em 01/12. Sem comprovação de retirada física.
+- Cash–3M: último desconto informado US$ 130/t em 30/11; não atualizado em 08/12.
+
+FATO / INTERPRETAÇÃO / RISCO
+Fato: mudança líquida dos fundos e suporte ainda não rompido segundo o texto.
+Interpretação: Farida teme bear flag; estocásticos se recuperam mas estrutura ainda frágil.
+Hipótese: rompimento abaixo de 15.000 pode levar perto de 14.000; acima de 16.500 pode mirar 17–17,5 mil.
+
+O QUE MUDOU EM RELAÇÃO A 07/12
+Adams: setas neutral/neutral/neutral e visão lateral a mais firme.
+Farida em 08/12: bearish/neutral/bearish, risco de nova mínima e novo dado net short −1.302 lotes.
+Leituras de autores diferentes não são evento de preço confirmado.
+
+CHECKLIST
+1. US$ 15.000/t continua defendido?
+2. US$ 16.500/t foi rompido com continuidade?
+3. Saldo dos fundos segue net short ou se reequilibra?
+4. RKAB 2027 vira limitação de produção efetiva?
+5. Estoques, warrants e spreads têm leituras novas após seus últimos dias informados?
+
+LIMITES
+O PDF de 08/12 não atualiza estoque, cash-3M, cotação exata do dia ou volume de produção afetado. Cenários condicionais sem probabilidade ou data definida. Não constitui recomendação de investimento.`;
+const blob=new Blob([content],{type:'text/plain;charset=utf-8'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='resumo_observatorio_niquel_08-12-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);
+};
+})();</script><script>// Research de 09/12/2026 · camada editorial vigente; preserva arquitetura e histórico.
+(function(){
+'use strict';
+const nextSteps=[
+ {title:'1. O que aconteceu com o preço?',intro:'O níquel LME 3M segue pressionado e testa a região da mínima de 2026 de US$ 15.050/t, segundo o relatório de 09/12. A fonte não informa uma cotação exata da sessão.',chain:['Suporte da mínima sob teste','Ombro-cabeça-ombro se aproxima','Quebra ainda não confirmada'],insight:'O desenho técnico sinaliza risco; não é evidência de que o alvo já tenha sido atingido.',labels:['Fato','Interpretação','Hipótese']},
+ {title:'2. Por que a pressão aumentou?',intro:'O relatório destaca estocásticos cruzando para baixo, resistência técnica da 100 DMA e fraqueza de ações ligada a incertezas de investimento em IA e regulamentação.',chain:['Momentum enfraquece','Preço encontra resistência nas médias','Risco baixista ganha força'],insight:'A relação entre bolsa de tecnologia e preço do níquel é um canal de sentimento, não prova de queda de consumo físico.',labels:['Fato','Interpretação']},
+ {title:'3. O que impede um diagnóstico simples de queda?',intro:'O suporte ainda está sendo testado, fundos voltaram a saldo comprado por short covering e existem riscos de restrição operacional da oferta indonésia. Entretanto, o estoque LME permanece elevado.',chain:['Shorts fecham 4.617 lotes','Net position volta a +2.196','Novo apetite por compra não comprovado'],insight:'Saldo líquido comprado pode subir mesmo que investidores encerrem posições compradas; fluxos de fundos e disponibilidade física não são sinônimos.',labels:['Fato','Interpretação']},
+ {title:'4. O que mudaria a leitura?',intro:'Um rompimento confirmado da região da mínima em US$ 15.050/t fortaleceria o padrão baixista, com projeção condicional de US$ 13.500/t. No sentido contrário, superação sustentada de US$ 16.242/t (100 DMA) abriria caminho até a 200 DMA de US$ 17.031/t.',chain:['Suporte cede?','Breakdown confirmado?','Alvo técnico torna-se referência'],insight:'O research não quantifica a linha de pescoço nem probabilidade do movimento. A ordem das condições importa.',labels:['Interpretação','Hipótese']},
+ {title:'5. O que acompanhar?',intro:'Acompanhe cinco sinais que ajudam a distinguir quebra real, repique técnico e mudanças no balanço físico.',bullets:['Suporte próximo de US$ 15.050/t resiste?', 'Preço recupera US$ 16.242/t de modo sustentado?', 'Os fundos entram com novos longs ou apenas fecham shorts?', 'Há retirada física após cancelamentos e atualização do Cash–3M?', 'RKAB de 2027 altera de fato a produção indonésia?'],insight:'O objetivo é atualizar a tese apenas quando surgirem evidências que a confirmem ou invalidem.',labels:['Checklist']}
+];
+if(typeof guidedSteps !== 'undefined'){ guidedSteps.splice(0,guidedSteps.length,...nextSteps); renderGuided(0); }
+if(typeof horizonData !== 'undefined'){
+ Object.assign(horizonData,{
+ curto:[['Viés','Bearish / suporte sob teste','Estocásticos para baixo; risco de padrão OCO.','bear'],['Barreira','US$ 16.242/t','100 DMA; superação sustentada melhora cenário.',''],['Risco','US$ 13.500/t','Projeção apenas após breakdown confirmado.','bear'],['Pergunta','Suporte segura?','Mínima de US$ 15.050/t ainda não foi perdida na fonte.','']],
+ medio:[['Viés','Baixista','Seta de médio prazo da pesquisa de 09/12.','bear'],['Contrapeso','Fundos net long','+2.196 lotes por short covering dominante.','bull'],['Estoque','LME elevado','281.046 t no research de 09/12.',''],['Teste','Sustentar 100 DMA','US$ 16.242/t separa alívio de maior recuperação.','']],
+ longo:[['Viés','Neutro na pesquisa atual','O quadro de 09/12 marca seta lateral no longo prazo.',''],['Oferta','Restrição possível','Indonésia ainda sem corte RKAB 2027 comprovado.','bull'],['Balanço 2027','Déficit projetado','Fastmarkets mantém previsão de −37 mil t.','bull'],['Pergunta','Corte real ou apenas expectativa?','Produção precisa reagir a limites vinculantes.','']]
+ });renderHorizon('curto');
+}
+if(typeof bears !== 'undefined' && typeof bulls !== 'undefined'){
+ bears.splice(0,bears.length,
+  ['Ombro-cabeça-ombro ameaçando o suporte','Alto','A Fastmarkets descreve o padrão perto de completar-se e o níquel testando região da mínima de US$ 15.050/t.','Uma quebra confirmada poderia intensificar a venda e colocar US$ 13.500/t como alvo técnico.','Rompimento e alvo ainda não confirmados; sem probabilidade ou prazo.'],
+  ['Estocásticos cruzaram para baixo','Médio','O research registra cruzamento descendente dos estocásticos.','Momentum comprador perdeu força no curto prazo.','Osciladores não causam quedas nem determinam sozinhos a tendência.'],
+  ['Estoque LME ainda elevado','Médio','Pesquisa de 09/12 traz 281.046 t em LME, acima de 275.604 t em 30/11.','Disponibilidade visível pode dificultar sustentação de preços.','Estoque de bolsa não mede todo o mercado; forma e região importam.'],
+  ['Demanda por inox pouco convincente','Médio','Research de 09/12 relata demanda global de aço inox fraca ou incerta.','Sem melhora do consumo, recuperação do metal pode perder tração.','Prêmio europeu do cátodo 4x4 subiu, mas outros formatos ficaram estáveis.']
+ );
+ bulls.splice(0,bulls.length,
+  ['Suporte ainda não perdido','Alto','O report descreve teste de suporte à frente da mínima US$ 15.050/t; não registra quebra confirmada.','Defesa da região pode preservar a tentativa de estabilização.','Um rompimento futuro mudaria o diagnóstico.'],
+  ['Fundos voltaram a net long','Médio','Saldo de −1.302 foi para +2.196 lotes, principalmente por 4.617 shorts fechados.','Cobertura de vendidos pode aliviar pressão financeira.','Não é compra nova: 1.118 longs também foram encerrados.'],
+  ['Cancelamentos de warrants','Médio','A última medição numérica fornecida é 65.712 t em 01/12; 09/12 cita aumento de cancelamentos sem quantidade.','Menos metal imediatamente entregável pode sustentar prêmio físico.','Não há comprovação de retiradas efetivas nem Cash–3M novo.'],
+  ['Restrições em partes da cadeia indonésia','Médio','Research relata redução de operação de algumas linhas RKEF e dificuldade de expansão de HPAL por falta de água.','Limitações localizadas podem diminuir oferta marginal.','Corte agregado de produção ou quota vinculante ainda não quantificados.']
+ );
+ renderDrivers('bearDrivers',bears);renderDrivers('bullDrivers',bulls);
+}
+const day={
+ base:['Suporte testado; risco de rompimento ainda condicional','O níquel está em região de suporte perto da mínima do ano de US$ 15.050/t e o padrão de OCO pode se completar. A fonte não diz que a quebra ocorreu.','bear'],
+ bear:['Rompimento confirmado elevaria risco de queda','Se a região de suporte ceder com confirmação, a Fastmarkets projeta US$ 13.500/t como objetivo do padrão baixista. Não é preço realizado nem alvo com prazo definido.','bear'],
+ bull:['Reação precisaria superar a média de 100 dias','Uma superação sustentada de US$ 16.242/t (100 DMA) reduziria pressão e abriria a possibilidade de teste de US$ 17.031/t (200 DMA).','bull']
+};
+document.querySelectorAll('[data-day09]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-day09]').forEach(x=>x.classList.toggle('active',x===b));const v=day[b.dataset.day09],el=document.getElementById('day09Title');el.textContent=v[0];el.classList.remove('bear','bull');el.classList.add(v[2]);document.getElementById('day09Text').textContent=v[1];}));
+const funds={
+ mechanism:'<b>Short covering explica a maior parte</b><p>4.617 posições short foram encerradas, enquanto 1.118 longs também foram encerrados. Sem entrada de novos longs brutos nessa variação, a posição líquida passou a +2.196 lotes.</p>',
+ limit:'<b>Saldo net long não garante reversão bullish</b><p>O relatório também observa risco de rompimento baixista; fundos não medem consumo físico. Existe divergência de 1 lote entre a variação implícita dos brutos (+3.499) e a diferença entre líquidos (+3.498).</p>'
+};
+document.querySelectorAll('[data-fund09]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-fund09]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('fund09Explain').innerHTML=funds[b.dataset.fund09];}));
+const phy={
+ inventory:'<b>Estoque LME continua alto</b><p>A LME registra 281.046 t segundo a edição de 09/12; SHFE 100.705 t em 04/12. Não é válido apresentar a soma como fotografia do mesmo dia.</p>',
+ availability:'<b>Cancelamento não é retirada</b><p>A fonte de 09/12 menciona mais cancelamentos sem informar quantidade; o último dado numérico é 65.712 t em 01/12. Retirada efetiva, spread novo e destino final exigem documentação adicional.</p>'
+};
+document.querySelectorAll('[data-physical09]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-physical09]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('physical09Explain').innerHTML=phy[b.dataset.physical09];}));
+exportResumo=function(){
+ const report=`OBSERVATÓRIO AURICCHIO · NÍQUEL · 09/12/2026
+VERIFICAÇÃO DE 10/12/2026: o arquivo recebido em 10/12 foi comparado ao de 09/12; apenas a data impressa no cabeçalho foi alterada. Nenhum dado ou análise novos.
+
+Fonte principal: Fastmarkets, James Moore, "Nickel risks completing bearish technical pattern", 09/12/2026, 07:54 GMT, pp. 1-2.
+Contexto datado: Farida 08/12 e 02/12; Adams 07/12 e 03/12; Deng 01/12; Farida 25/11.
+
+PERGUNTA CENTRAL
+A base perto da mínima de 2026 vai resistir ou será confirmado o padrão de ombro-cabeça-ombro baixista?
+
+LEITURA ATUAL
+Curto e médio prazos bearish; longo neutral. Estocásticos cruzaram para baixo.
+Suporte testado perto de US$ 15.050/t (mínima de 2026 citada em 09/12).
+OCO pode se completar, mas NÃO há ruptura confirmada no texto.
+
+NÍVEIS E CENÁRIOS · US$/t
+15.700 = 20 DMA; 15.737 = 40 DMA; 16.242 = 100 DMA; 17.031 = 200 DMA.
+15.050 = mínima do ano citada pela fonte; 13.500 = objetivo condicional se houver breakdown confirmado.
+Acima de 16.242 de forma sustentada pode abrir teste de 17.031.
+Coluna de suportes do PDF duplica médias listadas como resistências: inconsistência editorial. 08/12 citava mínima 15.070.
+
+FUNDOS · SEMANA ATÉ 04/12
+Net short anterior −1.302 lotes → net long +2.196; variação aritmética +3.498 lotes.
+Short covering de 4.617 contratos; longs também reduziram 1.118.
+4.617−1.118=3.499, 1 lote acima da diferença entre os saldos: inconsistência da fonte.
+Saldo positivo não representa entrada de novos longs nessa semana nem demanda física.
+
+ESTOQUES E DISPONIBILIDADE
+LME 281.046 t na pesquisa de 09/12 (data individual do dado não especificada).
+SHFE 100.705 t em 04/12. Não somar como inventário combinado da mesma data.
+Últimos warrants cancelados quantificados: 65.712 t em 01/12.
+Último desconto Cash–3M quantificado: US$ 130/t em 30/11 (research de 01/12).
+Sem nova medição de retiradas efetivas, de contango ou de warrants em 09/12.
+
+INDONÉSIA / OFERTA
+09/12 cita quota inicial 2026 de 260–270 mi t; 01/12 informa que foi revisada a cerca de 290–300 mi t.
+RKAB 2027 e impacto físico ainda não confirmados. Riscos hídricos e energia afetam partes da cadeia RKEF/HPAL.
+Relatório menciona encerramento da refinaria Sherritt em Fort Saskatchewan por efeito das sanções sobre Moa, Cuba; sem perda ton declarada.
+
+DEMANDA / MACRO
+Pesquisa cita pressão em ações diante de dúvidas sobre IA e regulação; isso não mede consumo físico de níquel.
+Demanda por aço inox segue fraca/incerta; prêmio europeu de cátodo 4x4 subiu em 08/12, outras formas ficaram estáveis.
+Afirmações monetárias da Fastmarkets não foram verificadas independentemente.
+
+FATO, INTERPRETAÇÃO, HIPÓTESE
+Fato: valores de média, estoques e posição líquida informados pela pesquisa.
+Interpretação: padrão baixista próximo de completar; short covering sustenta saldo comprado.
+Hipótese: quebra confirmada levaria foco à projeção US$ 13.500/t.
+
+PRÓXIMOS SINAIS
+1. A mínima perto de 15.050 resiste?
+2. Preço recupera a 100 DMA em 16.242?
+3. Fundos abrem longs novos, ou só fecham shorts?
+4. Warrants viram retiradas; há Cash–3M novo?
+5. RKAB de 2027 reduz de fato produção?
+
+LIMITES
+Sem preço exato de 09/12, linha de pescoço quantificada ou prazo/probabilidade para cenários. Estoque SHFE e LME têm datas distintas. Não é recomendação de investimento.`;
+ const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='resumo_observatorio_niquel_09-12-2026.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+})();</script><script id="report-meta" type="application/json">{
+  "metal": "nickel",
+  "date": "2026-12-09",
+  "title": "Níquel testa mínima de 2026; risco de OCO baixista, fundos voltam a net long por short covering",
+  "bias": "Curto bearish; médio bearish; longo neutral (James Moore, 09/12); stochastics crossed lower. Alvo condicional US$ 13.500/t se houver breakdown confirmado.",
+  "physical": "LME 281.046 t reportado em 09/12; SHFE 100.705 t em 04/12 (datas diferentes). Último warrant quantificado: 65.712 t em 01/12; Cash–3M histórico de 30/11.",
+  "note": "Fundos net long +2.196 lotes semana até 04/12, sobretudo 4.617 shorts encerrados e 1.118 longs encerrados (diferença residual de 1 lote). Mínima do ano citada US$ 15.050/t. Risco OCO não confirmado.",
+  "file_checked_on": "2026-12-10",
+  "file_comparison": "Mesmo conteúdo analítico do research de 09/12; apenas a data do cabeçalho foi atualizada no PDF reexportado em 10/12."
+}</script></body>
+</html>
