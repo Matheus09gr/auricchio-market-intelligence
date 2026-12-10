@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "reports": [
+    {
+      "date": "2026-12-10",
+      "display_date": "10/12/2026",
+      "title": "Copper configuration still warns of downside continuation",
+      "file": "./reports/2026-12-10.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre permanece vulnerável a novo rompimento baixista, embora o momentum tenha melhorado. A resistência de US$ 12.393/t e a mínima de US$ 11.571/t são testes decisivos. O contango na LME e a atividade spot limitada contrastam com restr..."
+    },
     {
       "date": "2026-12-08",
       "display_date": "08/12/2026",

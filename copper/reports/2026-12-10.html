@@ -399,4 +399,15 @@ const scenarios={"base": ["Consolidação vulnerável", "Triângulo não confirm
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 10/12/2026\nFonte: Fastmarkets, James Moore, 07:42 GMT.\nPERGUNTA: Por que o cobre ainda ameaça cair se a oferta das minas está sob pressão?\nVIÉS: bearish / neutro / bullish.\nFATOS: LME 336.525 t; contango 48,27/t (data divergente); SHFE 30.003 t (data inválida), backwardation; TC −241,70/t em 04/12; minas chilenas afetadas.\nNÍVEIS US$/t: 12.393 (20 DMA), 12.693 (máxima 2025), 13.260 (40 DMA), 13.546 (200 DMA), 13.851 (100 DMA), 11.571 (mínima 2026), 11.104 (suporte potencial).\nINTERPRETAÇÃO: físico regional dividido, tendência ainda vulnerável.\nHIPÓTESES: triângulo pode romper para baixo; clima pode agravar oferta. Déficit 2027 projetado 340 mil t.\nFUNDOS: 10/12 repete 1.834 lotes de 27/11; 09/12 publicou 1.075 sem data exata; não inferir alta.\nLIMITES: sem cotação exata, RSI, DXY, prêmio atualizado, perdas de produção. Spread atribuído a 07/12 diverge de 62,29/t; SHFE 27/12 é data futura.\nACOMPANHAR: O preço recupera a 20 DMA de US$ 12.393/t? | O triângulo rompe para baixo ou sustenta a mínima de US$ 11.571/t? | Estoques LME seguem caindo e o contango diminui? | As perdas de produção nas minas são quantificadas? | Novos dados de fundos e compras físicas confirmam estabilização?";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_10-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-10",
+  "title": "Copper configuration still warns of downside continuation",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre permanece vulnerável a novo rompimento baixista, embora o momentum tenha melhorado. A resistência de US$ 12.393/t e a mínima de US$ 11.571/t são testes decisivos. O contango na LME e a atividade spot limitada contrastam com restr..."
+}
+</script>
+</body></html>

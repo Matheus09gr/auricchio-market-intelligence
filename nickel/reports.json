@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "reports": [
+    {
+      "date": "2026-12-09",
+      "display_date": "09/12/2026",
+      "title": "Níquel testa mínima de 2026; risco de OCO baixista, fundos voltam a net long por short covering",
+      "file": "./reports/2026-12-09.html",
+      "bias": "Curto bearish; médio bearish; longo neutral (James Moore, 09/12); stochastics crossed lower. Alvo condicional US$ 13.500/t se houver breakdown confirmado.",
+      "physical": "LME 281.046 t reportado em 09/12; SHFE 100.705 t em 04/12 (datas diferentes). Último warrant quantificado: 65.712 t em 01/12; Cash–3M histórico de 30/11.",
+      "note": "Fundos net long +2.196 lotes semana até 04/12, sobretudo 4.617 shorts encerrados e 1.118 longs encerrados (diferença residual de 1 lote). Mínima do ano citada US$ 15.050/t. Risco OCO não confirmado."
+    },
     {
       "date": "2026-12-08",
       "display_date": "08/12/2026",

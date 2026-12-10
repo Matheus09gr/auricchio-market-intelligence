@@ -1,8 +1,17 @@
 {
   "metal": "Zinco",
   "symbol": "Zn",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "reports": [
+    {
+      "date": "2026-12-09",
+      "display_date": "09/12/2026",
+      "title": "Observatório do Zinco — LME",
+      "file": "./reports/2026-12-09.html",
+      "bias": "Neutro",
+      "physical": "Apertado",
+      "note": "O zinco continua sustentado por restrições de oferta, mas o mercado financeiro e o aperto imediato não confirmam uma alta sustentável. O net long aumentou por fechamento de shorts, enquanto o settlement Cash–3M recuou 97% desde 01/12. El..."
+    },
     {
       "date": "2026-12-08",
       "display_date": "08/12/2026",

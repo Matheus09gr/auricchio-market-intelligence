@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-10",
   "reports": [
+    {
+      "date": "2026-12-10",
+      "display_date": "10/12/2026",
+      "title": "Tin prices consolidate after sell-off continues - supply remains tight",
+      "file": "./reports/2026-12-10.html",
+      "bias": "Bullish / recuperação técnica",
+      "physical": "Misto / curva quase plana",
+      "note": "Research de 09/12 republicado no PDF de 10/12. SOX reage e chips de IA crescem; Fed sobe juros. LME 3.440 t e Cash–3M +US$ 10/t indicam alívio imediato."
+    },
     {
       "date": "2026-12-07",
       "display_date": "07/12/2026",
