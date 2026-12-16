@@ -1,8 +1,17 @@
 {
   "metal": "Cobre",
   "symbol": "Cu",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-16",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "display_date": "16/12/2026",
+      "title": "Copper tests $11,500 support as macro pressure outweighs emerging supply risks",
+      "file": "./reports/2026-12-16.html",
+      "bias": "Bearish / vulnerável",
+      "physical": "Misto",
+      "note": "O cobre permanece sob pressão após perder 11.700–11.750/t. A possível divergência altista e o fechamento de shorts favorecem um repique, mas não confirmam reversão. O teste é a defesa de 11.450–11.500/t, a recuperação de resistências e a..."
+    },
     {
       "date": "2026-12-10",
       "display_date": "10/12/2026",

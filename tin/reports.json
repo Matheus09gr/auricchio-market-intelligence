@@ -1,8 +1,17 @@
 {
   "metal": "Estanho",
   "symbol": "Sn",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-16",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "display_date": "16/12/2026",
+      "title": "Tin prices consolidate after the sell-off - supply remains tight",
+      "file": "./reports/2026-12-16.html",
+      "bias": "Neutro / consolidação",
+      "physical": "Misto / estoques baixos",
+      "note": "Estanho consolida perto de US$ 40,5 mil/t, com estocásticos baixistas. Estoques LME e SHFE recuam, mas o spread imediato estreita; dólar forte e redução da posição líquida dos fundos limitam a recuperação."
+    },
     {
       "date": "2026-12-10",
       "display_date": "10/12/2026",

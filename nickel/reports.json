@@ -1,8 +1,17 @@
 {
   "metal": "Níquel",
   "symbol": "Ni",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-16",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "display_date": "16/12/2026",
+      "title": "Níquel abaixo de US$ 15.000/t; suporte rompido e risco de continuidade apesar de expectativas RKAB",
+      "file": "./reports/2026-12-16.html",
+      "bias": "Curto bearish, médio neutral, longo neutral (William Adams, 16/12); stochastics bearish. Suporte 15.215 rompido, mínima recente 14.930 US$/t; suporte histórico 14.235.",
+      "physical": "Estoques combinados LME+SHFE 376.132 t em 16/12 (Classe 1), versus 378.715 t em 07/12; warrants cancelados 54.084 t em 16/12 versus 65.712 t em 01/12. Sem novo Cash–3M.",
+      "note": "Rumor RKAB 2027 225–250 mi t, sem quota confirmada; enxofre mais barato, créditos de cobalto maiores e potencial ramp-up de HPAL podem sustentar oferta. Demanda/COT/balanço históricos, não atualizados."
+    },
     {
       "date": "2026-12-09",
       "display_date": "09/12/2026",

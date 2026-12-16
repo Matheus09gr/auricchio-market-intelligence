@@ -396,4 +396,15 @@ const scenarios={"base": ["Baixa com sinais de exaustão", "A perda de 11.700–
 document.querySelectorAll('[data-s]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const d=scenarios[btn.dataset.s];document.getElementById('scenarioTitle').textContent=d[0];document.getElementById('scenarioText').textContent=d[1];}));
 function exportResumo(){const txt="OBSERVATÓRIO AURICCHIO DO COBRE — 16/12/2026\nFonte: Fastmarkets, Rory Deng, 03:43 GMT.\nPERGUNTA: Por que testa 11.500/t mesmo com riscos de oferta?\nVIÉS: curto baixista na conclusão, neutro na seta; médio baixista, longo altista.\nFATOS: suporte 11.700–11.750 rompido; 50/200 death cross; RSI ~32; DXY 105,80; LME 338.250 t em 15/12; SHFE 40.060 t em 11/12; contango 69,50/t; CIF Xangai 260/t; TC −231,80/t.\nFUNDOS: LME 3.514 lotes, +2.439, predominantemente short covering; Comex 11.814 contratos.\nOFERTA: proposta de cortes ≥10% capacidade nominal; RDC retém exportações de 45 empresas.\nINTERPRETAÇÃO: macro e reposição de estoques dominam; divergência altista e riscos de oferta favorecem repique.\nHIPÓTESE: cortes efetivos podem reduzir refinado; retenções podem atrasar fluxos.\nNÍVEIS (US$/t): suporte 11.450–11.500, 11.250–11.300, 11.000; resistência 11.700–11.750, 12.000–12.160, confirmação 12.150–12.200, 12.400–12.500.\nLIMITES: sem cotação exata, perda de produção quantificada ou nova projeção global. Projeção histórica de 10/12: +150 mil t 2026; −340 mil t 2027.\nPERGUNTA: defesa de 11.500 e retomada de resistências serão confirmadas por compras físicas e fundos?";const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resumo_observatorio_cobre_16-12-2026.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 (function(){const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn.addEventListener('click',()=>{const on=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(on));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');document.querySelector('.more-menu').open=false;}));document.addEventListener('click',e=>{if(window.innerWidth<=980&&!e.target.closest('.nav-shell')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});})();
-</script></body></html>
+</script>
+<script id="report-meta" type="application/json">
+{
+  "metal": "copper",
+  "date": "2026-12-16",
+  "title": "Copper tests $11,500 support as macro pressure outweighs emerging supply risks",
+  "bias": "Bearish / vulnerável",
+  "physical": "Misto",
+  "note": "O cobre permanece sob pressão após perder 11.700–11.750/t. A possível divergência altista e o fechamento de shorts favorecem um repique, mas não confirmam reversão. O teste é a defesa de 11.450–11.500/t, a recuperação de resistências e a..."
+}
+</script>
+</body></html>

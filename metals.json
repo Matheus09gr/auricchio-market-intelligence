@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-16",
   "metals": [
     {
       "id": "tin",
@@ -8,10 +8,10 @@
       "english": "Tin",
       "status": "available",
       "path": "./tin/",
-      "last_report": "10/12/2026",
-      "bias": "Bullish / recuperação técnica",
-      "physical": "Misto / curva quase plana",
-      "note": "Research de 09/12 republicado no PDF de 10/12. SOX reage e chips de IA crescem; Fed sobe juros. LME 3.440 t e Cash–3M +US$ 10/t indicam alívio imediato."
+      "last_report": "16/12/2026",
+      "bias": "Neutro / consolidação",
+      "physical": "Misto / estoques baixos",
+      "note": "Estanho consolida perto de US$ 40,5 mil/t, com estocásticos baixistas. Estoques LME e SHFE recuam, mas o spread imediato estreita; dólar forte e redução da posição líquida dos fundos limitam a recuperação."
     },
     {
       "id": "copper",
@@ -20,10 +20,10 @@
       "english": "Copper",
       "status": "available",
       "path": "./copper/",
-      "last_report": "10/12/2026",
+      "last_report": "16/12/2026",
       "bias": "Bearish / vulnerável",
       "physical": "Misto",
-      "note": "O cobre permanece vulnerável a novo rompimento baixista, embora o momentum tenha melhorado. A resistência de US$ 12.393/t e a mínima de US$ 11.571/t são testes decisivos. O contango na LME e a atividade spot limitada contrastam com restr..."
+      "note": "O cobre permanece sob pressão após perder 11.700–11.750/t. A possível divergência altista e o fechamento de shorts favorecem um repique, mas não confirmam reversão. O teste é a defesa de 11.450–11.500/t, a recuperação de resistências e a..."
     },
     {
       "id": "zinc",
@@ -32,10 +32,10 @@
       "english": "Zinc",
       "status": "available",
       "path": "./zinc/",
-      "last_report": "09/12/2026",
+      "last_report": "16/12/2026",
       "bias": "Neutro",
       "physical": "Apertado",
-      "note": "O zinco continua sustentado por restrições de oferta, mas o mercado financeiro e o aperto imediato não confirmam uma alta sustentável. O net long aumentou por fechamento de shorts, enquanto o settlement Cash–3M recuou 97% desde 01/12. El..."
+      "note": "O suporte mensal de US$ 3.500/t continua relevante, mas a defesa desse nível não elimina a hipótese de um topo cíclico. Restrições de oferta podem sustentar novas altas antes de uma eventual reversão em 2027–2028. A perda de suporte dire..."
     },
     {
       "id": "nickel",
@@ -44,10 +44,10 @@
       "english": "Nickel",
       "status": "available",
       "path": "./nickel/",
-      "last_report": "09/12/2026",
-      "bias": "Curto bearish; médio bearish; longo neutral (James Moore, 09/12); stochastics crossed lower. Alvo condicional US$ 13.500/t se houver breakdown confirmado.",
-      "physical": "LME 281.046 t reportado em 09/12; SHFE 100.705 t em 04/12 (datas diferentes). Último warrant quantificado: 65.712 t em 01/12; Cash–3M histórico de 30/11.",
-      "note": "Fundos net long +2.196 lotes semana até 04/12, sobretudo 4.617 shorts encerrados e 1.118 longs encerrados (diferença residual de 1 lote). Mínima do ano citada US$ 15.050/t. Risco OCO não confirmado."
+      "last_report": "16/12/2026",
+      "bias": "Curto bearish, médio neutral, longo neutral (William Adams, 16/12); stochastics bearish. Suporte 15.215 rompido, mínima recente 14.930 US$/t; suporte histórico 14.235.",
+      "physical": "Estoques combinados LME+SHFE 376.132 t em 16/12 (Classe 1), versus 378.715 t em 07/12; warrants cancelados 54.084 t em 16/12 versus 65.712 t em 01/12. Sem novo Cash–3M.",
+      "note": "Rumor RKAB 2027 225–250 mi t, sem quota confirmada; enxofre mais barato, créditos de cobalto maiores e potencial ramp-up de HPAL podem sustentar oferta. Demanda/COT/balanço históricos, não atualizados."
     },
     {
       "id": "tungsten",
